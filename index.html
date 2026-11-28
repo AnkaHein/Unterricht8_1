@@ -310,6 +310,67 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
 #site-de .send-status[hidden]{display:none;}
 #site-de footer{padding-block:24px; text-align:center; color:var(--text-muted); font-size:.82rem;}
 
+/* ===== Expressionismus: Weg, Poster, Übung ===== */
+#site-de .weg{list-style:none;margin:22px auto 0;padding:0 0 0 34px;max-width:680px;position:relative;display:grid;gap:12px}
+#site-de .weg::before{content:"";position:absolute;left:13px;top:10px;bottom:34px;border-left:3px dashed var(--teal);opacity:.55}
+#site-de .weg .st{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 16px;display:grid;gap:2px}
+#site-de .weg .st::before{content:"";position:absolute;left:-30px;top:16px;width:18px;height:18px;border-radius:50%;background:var(--surface);border:3px solid var(--teal);box-sizing:border-box}
+#site-de .weg .st .dt{font-size:.82rem;color:var(--teal);font-weight:700;letter-spacing:.02em}
+#site-de .weg .st .tx{font-size:1.05rem;font-weight:700;color:var(--text)}
+#site-de .weg .st .bd{display:none;justify-self:start;margin-bottom:4px;font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:3px 10px;background:var(--teal);color:#fff}
+#site-de .weg .st.done{opacity:.62}
+#site-de .weg .st.done::before{background:var(--teal);content:"\2713";color:#fff;font-size:11px;line-height:12px;text-align:center;font-weight:800}
+#site-de .weg .st.now,#site-de .weg .st.next{border:2px solid var(--teal);background:var(--surface-alt);box-shadow:0 6px 18px rgba(0,99,100,.18)}
+#site-de .weg .st.now::before{background:var(--teal);width:26px;height:26px;left:-34px;top:12px;box-shadow:0 0 0 6px rgba(0,99,100,.22)}
+#site-de .weg .st.next::before{background:var(--surface);width:22px;height:22px;left:-32px;top:14px;box-shadow:0 0 0 5px rgba(0,99,100,.16)}
+#site-de .weg .st.now .bd,#site-de .weg .st.next .bd{display:inline-block}
+#site-de .weg .st.next .bd{background:var(--teal-deep)}
+#site-de .weg .st.ausfall,#site-de .weg .st.ferien{border-style:dashed;background:transparent}
+#site-de .weg .st.ausfall .tx,#site-de .weg .st.ferien .tx{font-weight:600;color:var(--text-muted)}
+#site-de .weg .st.ferien::before{border-style:dotted}
+#site-de .weg .st.test .tx,#site-de .weg .st.ka .tx{color:var(--teal-deep)}
+#site-de .weg .st.test,#site-de .weg .st.ka{border-left:5px solid var(--teal)}
+#site-de .weg .st .tag{display:inline-block;margin-left:8px;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;background:var(--teal-soft-2);color:var(--teal-deep);border-radius:999px;padding:2px 9px;vertical-align:middle}
+@media (prefers-reduced-motion:no-preference){#site-de .weg .st.now::before{animation:wegpuls 2.4s ease-in-out infinite}}
+@keyframes wegpuls{0%,100%{box-shadow:0 0 0 5px rgba(0,99,100,.22)}50%{box-shadow:0 0 0 11px rgba(0,99,100,.06)}}
+#site-de .exp-stack{display:grid;gap:12px;margin-top:16px}
+#site-de .exp-h{font-family:var(--display);margin:22px 0 -4px;font-size:1.2rem;color:var(--teal-deep)}
+#site-de details.exp-det{background:var(--surface);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+#site-de details.exp-det>summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:700;font-size:1.05rem;color:var(--teal-deep);display:flex;gap:10px;align-items:center;justify-content:space-between}
+#site-de details.exp-det>summary::-webkit-details-marker{display:none}
+#site-de details.exp-det>summary::after{content:"\25BE";font-size:1.1rem;transition:transform .2s}
+#site-de details.exp-det[open]>summary::after{transform:rotate(180deg)}
+#site-de details.exp-det .autor{font-weight:400;color:var(--text-muted);font-size:.92rem;margin-left:8px}
+#site-de details.exp-det .inh{padding:0 18px 18px;display:grid;gap:12px}
+#site-de details.exp-det .inh img{width:100%;max-width:640px;height:auto;border-radius:12px;display:block;margin:0 auto;border:1px solid var(--border)}
+#site-de details.exp-det .inh p{margin:0;line-height:1.55;max-width:62ch}
+#site-de .exp-poster{display:grid;gap:22px;margin-top:20px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+#site-de .exp-poster h3{font-family:var(--display);font-size:1.1rem;color:var(--teal-deep);margin:0 0 10px;border-bottom:2px solid var(--teal);padding-bottom:4px;display:inline-block}
+#site-de .exp-notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:16px 14px}
+#site-de .pi{font-family:"Caveat","Comic Sans MS","Bradley Hand",cursive;font-size:1.28rem;line-height:1.12;color:#3b3320;background:#fff2a0;border:0;border-radius:3px;padding:14px 12px 16px;min-height:112px;text-align:left;box-shadow:0 5px 10px rgba(0,0,0,.18);transform:rotate(var(--rot,0deg));position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;width:100%}
+#site-de .pi::before{content:"";position:absolute;top:-6px;left:50%;width:38px;height:12px;margin-left:-19px;background:rgba(255,255,255,.55);transform:rotate(-2deg)}
+#site-de button.pi{cursor:pointer}
+#site-de button.pi:hover,#site-de button.pi:focus-visible{transform:rotate(0) scale(1.03);outline:2px solid var(--teal)}
+#site-de .pi.leer{background:#f1ead0;color:#8a7f58;align-items:center;font-size:2rem;font-weight:700;box-shadow:0 3px 6px rgba(0,0,0,.12);cursor:default}
+#site-de .pi .nr{position:absolute;right:8px;top:4px;font-size:.9rem;opacity:.55}
+#site-de .exp-modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:grid;place-items:center;padding:16px;z-index:200}
+#site-de .exp-modal[hidden]{display:none}
+#site-de .exp-modal .box{background:var(--surface);color:var(--text);border-radius:16px;max-width:520px;width:100%;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.4);display:grid;gap:10px;max-height:90vh;overflow:auto}
+#site-de .exp-modal h4{margin:0;font-family:var(--display);font-size:1.2rem;color:var(--teal-deep)}
+#site-de .exp-modal p{margin:0;line-height:1.5}
+#site-de .exp-modal .beleg{background:var(--surface-alt);border-radius:10px;padding:10px 12px;font-style:italic}
+#site-de .exp-quiz .q-count{color:var(--text-muted);font-size:.9rem;margin-bottom:6px}
+#site-de .exp-quiz .q-text{font-size:1.02rem;margin:0 0 6px;line-height:1.5;border-left:4px solid var(--teal);padding-left:12px;font-style:italic}
+#site-de .exp-quiz .q-frage{font-weight:700;margin:6px 0 12px}
+#site-de .exp-quiz .opts{display:grid;gap:10px}
+#site-de .exp-quiz .opt{font:inherit;text-align:left;background:var(--surface-alt);color:var(--text);border:2px solid var(--border);border-radius:12px;padding:12px 14px;cursor:pointer}
+#site-de .exp-quiz .opt:hover:not(:disabled){border-color:var(--teal)}
+#site-de .exp-quiz .opt.ok{border-color:#2e8b57;background:rgba(46,139,87,.18)}
+#site-de .exp-quiz .opt.no{border-color:#c0392b;background:rgba(192,57,43,.16)}
+#site-de .exp-quiz .fb{margin:12px 0 0;font-weight:700}
+#site-de .exp-quiz .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+#site-de .exp-quiz ul{margin:8px 0 0;padding-left:20px}
+
 /* ===== Englisch ===== */
 .nd-list{list-style:none;margin:0 auto;padding:0 0 0 22px;max-width:640px;border-left:3px solid var(--teal);display:grid;gap:14px}
 .nd-item{position:relative;background:#fff;border:1px solid rgba(0,150,124,.25);border-radius:14px;padding:14px 18px;display:grid;gap:2px}
@@ -1394,7 +1455,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   <div id="site-de" hidden>
     <div class="wrap">
   <section class="panel" id="dpanel-start" role="tabpanel">
-    <div class="hub-grid"><button class="hub-tile" data-goto="aufgaben"><span class="hub-ico"><img src="images/tile-de-aufgaben_1.png" alt="" onerror="this.onerror=null;this.src='assets/b22f8b6625.jpg'"></span><span class="hub-txt"><b>Aktuelle Aufgaben</b><span>Was gerade dran ist – auf einen Blick.</span></span></button><a class="hub-tile" id="koffer-kachel" href="koffer/index.html" style="text-decoration:none;color:inherit"><span class="hub-ico"><img src="images/tile-de-koffer_1.png" alt="" onerror="this.onerror=null;this.src='koffer/images/koffer-zu.png'"></span><span class="hub-txt"><b>Der Koffer von 1914</b><span>Escape Room &ndash; Löse die Rätsel und öffne den Koffer!</span></span></a><button class="hub-tile" data-goto="klassenarbeiten"><span class="hub-ico"><img src="assets/b05a8353ef.jpg" alt=""></span><span class="hub-txt"><b>Klassenarbeiten</b><span>Termine und Themen deiner Klassenarbeiten.</span></span></button><button class="hub-tile" data-goto="printmedien"><span class="hub-ico"><img src="images/tile-de-printmedien_1.png" alt="" onerror="this.onerror=null;this.parentNode.innerHTML=this.dataset.fb" data-fb='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5Z"/><path d="M19 9h2v8a2 2 0 0 1-2 2M7 9h8M7 12h8M7 15h5"/></svg>'></span><span class="hub-txt"><b>Printmedien</b><span>Textsorten, Textsorten-Check, Beispiele und Übungen zum Test.</span></span></button></div>
+    <div class="hub-grid"><button class="hub-tile" data-goto="aufgaben"><span class="hub-ico"><img src="images/tile-de-aufgaben_1.png" alt="" onerror="this.onerror=null;this.src='assets/b22f8b6625.jpg'"></span><span class="hub-txt"><b>Ablauf der Einheit Expressionismus</b><span>Unser Weg durch die Einheit – mit allen Terminen.</span></span></button><button class="hub-tile" data-goto="expressionismus"><span class="hub-ico"><img src="images/tile-de-expressionismus_1.png" alt="" onerror="this.onerror=null;this.parentNode.innerHTML=this.dataset.fb" data-fb='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c-5 0-9 3.6-9 8 0 2.6 2 4 4 4h1.5a1.5 1.5 0 0 1 1 2.6c-.6.7-.2 2.400 1.500 2.400 5 0 9-3.600 9-8.500C20 6 16.500 3 12 3Z"/></svg>'></span><span class="hub-txt"><b>Expressionismus</b><span>Texte, Bilder und Merkmale aus unserer Einheit „Aufbruch und Untergang“.</span></span></button><a class="hub-tile" id="koffer-kachel" href="koffer/index.html" style="text-decoration:none;color:inherit"><span class="hub-ico"><img src="images/tile-de-koffer_1.png" alt="" onerror="this.onerror=null;this.src='koffer/images/koffer-zu.png'"></span><span class="hub-txt"><b>Der Koffer von 1914</b><span>Escape Room &ndash; Löse die Rätsel und öffne den Koffer!</span></span></a><button class="hub-tile" data-goto="klassenarbeiten"><span class="hub-ico"><img src="assets/b05a8353ef.jpg" alt=""></span><span class="hub-txt"><b>Klassenarbeiten</b><span>Termine und Themen deiner Klassenarbeiten.</span></span></button><button class="hub-tile" data-goto="printmedien"><span class="hub-ico"><img src="images/tile-de-printmedien_1.png" alt="" onerror="this.onerror=null;this.parentNode.innerHTML=this.dataset.fb" data-fb='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5Z"/><path d="M19 9h2v8a2 2 0 0 1-2 2M7 9h8M7 12h8M7 15h5"/></svg>'></span><span class="hub-txt"><b>Printmedien</b><span>Textsorten, Textsorten-Check, Beispiele und Übungen zum Test.</span></span></button></div>
   </section>
   <section class="panel" id="dpanel-printmedien" role="tabpanel" hidden>
     <span class="eyebrow">Deutsch</span>
@@ -2168,7 +2229,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
       <img src="assets/3fa6f4936c.png" alt="Post-it mit den Klassenarbeitsterminen" style="width:100%; display:block;">
       <div class="postit-text">
         <div class="postit-line"><strong>Mitte November</strong><br>Komplexe Leistung</div>
-        <div class="postit-line"><strong>07.01.2027</strong><br>Gedichtinterpretation</div>
+        <div class="postit-line"><strong>25.02.2027</strong><br>Gedichtinterpretation</div>
         <div class="postit-line"><strong>10.06.2027</strong><br>Inhaltsangabe</div>
       </div>
     </div>
@@ -2203,25 +2264,40 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
     </div>
   </section>
   <section class="panel" id="dpanel-aufgaben" role="tabpanel" hidden>
-    <span class="eyebrow">Wochenplan</span>
-    <h2>Aktuelle Aufgaben</h2>
-
-    <div class="card" style="margin-bottom:20px;">
-      <h3 style="font-size:1.1rem;">12.11.2026</h3>
-      <div style="display:grid; gap:12px; margin-top:12px;">
-        <div class="item" style="background:var(--surface-alt); border:1px solid var(--border); border-radius:12px; padding:12px 14px;">
-          <span style="font-size:1.05rem;"><strong>Präsentationen</strong></span>
-        </div>
-      </div>
+    <span class="eyebrow">Unser Weg</span>
+    <h2>Ablauf der Einheit Expressionismus</h2>
+    <p class="lede">Hier siehst du, wo wir gerade sind. Der heutige Tag ist hervorgehoben, was schon geschafft ist, ist abgehakt.</p>
+    <ol class="weg" id="weg-liste" aria-label="Ablauf der Einheit Expressionismus"></ol>
+  </section>
+  <section class="panel" id="dpanel-expressionismus" role="tabpanel" hidden>
+    <span class="eyebrow">Deutsch</span>
+    <h2>Expressionismus</h2>
+    <p class="lede">Unsere Einheit „Aufbruch und Untergang“: Texte, Bilder und Merkmale. Es kommt nach und nach dazu, was wir im Unterricht gemacht haben.</p>
+    <div id="exp-einstieg" class="exp-stack" hidden></div>
+    <h3 class="exp-h" id="exp-zus-h" hidden>Kurz erzählt</h3>
+    <div id="exp-zus" class="exp-stack"></div>
+    <div class="hub-grid" style="margin-top:22px">
+      <button class="hub-tile" data-goto="exp-merkmale"><span class="hub-ico"><img src="images/tile-exp-merkmale.png" alt=""></span><span class="hub-txt"><b>Merkmale des Expressionismus</b><span>Unser Poster mit den Merkmalen, die wir schon gesammelt haben.</span></span></button>
+      <button class="hub-tile" data-goto="exp-uebung"><span class="hub-ico"><img src="images/tile-exp-uebung.png" alt=""></span><span class="hub-txt"><b>Übung zu den Merkmalen des Expressionismus</b><span>Übe für den Test. Es kommen immer mehr Aufgaben dazu.</span></span></button>
+      <button class="hub-tile" data-goto="exp-gedicht"><span class="hub-ico"><img src="images/tile-exp-gedicht.png" alt=""></span><span class="hub-txt"><b>Gedichtinterpretation</b><span>Wie interpretiert man ein Gedicht? Hier kommt nach und nach alles dazu.</span></span></button>
     </div>
-    <div class="card" style="margin-bottom:20px;">
-      <h3 style="font-size:1.1rem;">16.11.2026</h3>
-      <div style="display:grid; gap:12px; margin-top:12px;">
-        <div class="item" style="background:var(--surface-alt); border:1px solid var(--border); border-radius:12px; padding:12px 14px;">
-          <span style="font-size:1.05rem;"><strong>Der Koffer von 1914</strong></span>
-        </div>
-      </div>
-    </div>
+  </section>
+  <section class="panel" id="dpanel-exp-merkmale" role="tabpanel" hidden>
+    <span class="eyebrow">Expressionismus</span>
+    <h2>Merkmale des Expressionismus</h2>
+    <p class="lede">Unser Poster. Leere Zettel kommen noch: Wir füllen sie, wenn wir das Merkmal im Unterricht besprochen haben. Tippe auf einen beschriebenen Zettel, dann bekommst du eine Erklärung.</p>
+    <div class="exp-poster" id="exp-poster"></div>
+  </section>
+  <section class="panel" id="dpanel-exp-uebung" role="tabpanel" hidden>
+    <span class="eyebrow">Expressionismus</span>
+    <h2>Übung zu den Merkmalen des Expressionismus</h2>
+    <p class="lede">So bereitest du dich auf den Test über die Merkmale vor (Do 07.01.2027). Hier stehen nur Aufgaben zu Merkmalen, die wir schon besprochen haben. Du kannst so oft üben, wie du möchtest.</p>
+    <div class="card exp-quiz" id="exp-quiz"></div>
+  </section>
+  <section class="panel" id="dpanel-exp-gedicht" role="tabpanel" hidden>
+    <span class="eyebrow">Expressionismus</span>
+    <h2>Gedichtinterpretation</h2>
+    <div class="card exp-platzhalter" id="exp-gedicht"><p style="margin:0">Hier kommt bald etwas dazu.</p></div>
   </section>
     </div>
   </div>
@@ -2234,7 +2310,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         <div class="eyebrow">English</div>
         <h2>Across the USA</h2>
       </div>
-      <div class="en-notice" role="note"><span class="en-notice-ico" aria-hidden="true">&#128226;</span><div><b>Repetition on Monday, 16th November</b><span>Vocabulary Hall Pass &ndash; 1st Lesson</span></div></div>
+      <div class="en-notice" role="note"><span class="en-notice-ico" aria-hidden="true">&#128226;</span><div><b>Repetition on Monday, 30th November</b><span>Vocabulary Hall Pass &ndash; 2nd Lesson</span></div></div>
       <div class="hub-grid"><button class="hub-tile hub-tile-now" data-goto="current"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>Our current chapter: Hall Pass</b><span>Dates, tasks, lessons and the vocabulary trainer &ndash; start here!</span></span></button><button class="hub-tile" data-goto="klassenarbeiten"><span class="hub-ico"><img src="images/tile-klassenarbeiten.png" alt=""></span><span class="hub-txt"><b>Klassenarbeiten</b><span>The dates of your tests</span></span></button><button class="hub-tile" data-goto="exercises"><span class="hub-ico"><img src="images/tile-uebungen.png" alt=""></span><span class="hub-txt"><b>Exercises &ndash; Just for &ldquo;fun&rdquo;</b><span>Tenses, dictionary and escape rooms</span></span></button></div>
     </section>
   </div>
@@ -2246,7 +2322,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         <p>Surviving Boston West High School &ndash; everything you need right now.</p>
       </div>
       <h3 class="hub-sub">Our lessons</h3>
-      <div class="hub-grid"><button class="hub-tile" data-goto="hp1"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>1st Lesson</b><span>Listening: Hannah's first message from Boston</span><span class="hub-date">November 10th, 2026</span></span></button><button class="hub-tile" data-goto="hp2"><span class="hub-ico"><img src="images/tile-hp2.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>2nd Lesson</b><span>Reading: The Boston West student handbook</span></span></button><button class="hub-tile" data-goto="hp3"><span class="hub-ico"><img src="images/tile-hp3.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>3rd Lesson</b><span>Reading: A freshman's first week</span></span></button><button class="hub-tile" data-goto="hp4"><span class="hub-ico"><img src="images/tile-hp4.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>4th Lesson</b><span>Grammar: Hannah's likes and dislikes</span></span></button></div>
+      <div class="hub-grid"><button class="hub-tile" data-goto="hp1"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>1st Lesson</b><span>Listening: Hannah's first message from Boston</span><span class="hub-date">November 10th, 2026</span></span></button><button class="hub-tile" data-goto="hp2"><span class="hub-ico"><img src="images/tile-hp2.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>2nd Lesson</b><span>Reading: The Boston West student handbook</span><span class="hub-date">November 23rd, 2026</span></span></button><button class="hub-tile" data-goto="hp3"><span class="hub-ico"><img src="images/tile-hp3.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>3rd Lesson</b><span>Reading: A freshman's first week</span><span class="hub-date">November 26th, 2026</span></span></button></div>
       <h3 class="hub-sub">Practise the words</h3>
       <div class="hub-grid"><button class="hub-tile" data-goto="vokabeln" data-vtset="hp"><span class="hub-ico"><img src="images/tile-vokabeln-hp.png" alt="" onerror="this.onerror=null;this.src='images/tile-vokabeln.png'"></span><span class="hub-txt"><b>Vocabulary Trainer Hall Pass</b><span>New words after every lesson &ndash; flashcards &amp; quiz</span></span></button></div>
     </section>
@@ -2417,7 +2493,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   <div class="panel" id="epanel-hp2">
     <section class="hp1 hp2">
       <div class="section-head">
-        <div class="eyebrow">Hall Pass</div>
+        <div class="eyebrow">Hall Pass &middot; November 23rd, 2026</div>
         <h2>2nd Lesson &middot; Reading</h2>
         <p class="hp-bigq">The student handbook of Boston West High School. What does a student need to know?</p>
       </div>
@@ -2456,7 +2532,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   <div class="panel" id="epanel-hp3">
     <section class="hp1 hp3">
       <div class="section-head">
-        <div class="eyebrow">Hall Pass</div>
+        <div class="eyebrow">Hall Pass &middot; November 26th, 2026</div>
         <h2>3rd Lesson &middot; Reading</h2>
         <p class="hp-bigq">Hannah writes about her first week at Boston West for the school newspaper The Lion.</p>
       </div>
@@ -2481,37 +2557,6 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
       <div id="hp3Outlook" hidden>
         <div class="hp-imgwrap hp-narrow"><img src="images/hp3-outlook.jpg" alt="A girl in a school hallway with a happy and a gloomy thought bubble" onerror="this.onerror=null;this.parentNode.style.display='none'"></div>
         <p class="hp-q">What do you love doing? What do you hate doing?</p>
-      </div>
-    </section>
-  </div>
-  <div class="panel" id="epanel-hp4">
-    <section class="hp1 hp4">
-      <div class="section-head">
-        <div class="eyebrow">Hall Pass</div>
-        <h2>4th Lesson &middot; Grammar</h2>
-        <p class="hp-bigq">Hannah introduces herself to our class: what does she love, and what does she hate?</p>
-      </div>
-
-      <div class="hp-imgwrap hp-narrow"><img src="images/hp3-outlook.jpg" alt="A girl in a school hallway with a happy and a gloomy thought bubble" onerror="this.onerror=null;this.parentNode.style.display='none'"></div>
-      <p class="hp-q">What do you love doing? What do you hate doing?</p>
-
-      <h2 class="hp-h">Vocabulary</h2>
-      <p class="hp-lead">15 new words. Read them here, then practise in the Vocabulary Trainer.</p>
-      <div class="hp-imgwrap"><img src="images/hp4-schoolyard.jpg" alt="The schoolyard of Boston West High School" onerror="this.onerror=null;this.parentNode.style.display='none'"></div>
-      <div id="hp4List"></div>
-      <p><button class="hp-btn primary" type="button" data-goto="vokabeln" data-vtset="hp">Open the Vocabulary Trainer &rarr;</button></p>
-
-      <h2 class="hp-h">Grammar tip</h2>
-      <p class="hp-lead">Our rule from today.</p>
-      <ol class="hp-tips">
-          <li>After <i>love, hate, enjoy, can't stand, don't mind</i> and <i>keep</i>, the next verb ends in <b>-ing</b>: I love drawing.</li>
-          <li>This verb form can also be the subject of a sentence: Writing for The Lion is hard work.</li>
-        </ol>
-
-      <button class="hp-btn primary hp-outlook-btn" type="button" id="hp4OutlookBtn" aria-expanded="false" aria-controls="hp4Outlook">Outlook <span id="hp4OutlookChev">&#9662;</span></button>
-      <div id="hp4Outlook" hidden>
-        <div class="hp-imgwrap hp-narrow"><img src="images/hp4-outlook.jpg" alt="A boy in front of a school door with four thought bubbles" onerror="this.onerror=null;this.parentNode.style.display='none'"></div>
-        <p class="hp-q">What advice would you give a freshman?</p>
       </div>
     </section>
   </div>
@@ -3256,7 +3301,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   </div>
 </main>
 
-<footer class="foot">Klasse 8.1 &middot; Evangelisches Schulzentrum Bad D&uuml;ben &middot; wird laufend erg&auml;nzt<span style="display:block;text-align:right;margin-top:6px;font-size:12px;">Stand: 25.11.2026</span></footer>
+<footer class="foot">Klasse 8.1 &middot; Evangelisches Schulzentrum Bad D&uuml;ben &middot; wird laufend erg&auml;nzt<span style="display:block;text-align:right;margin-top:6px;font-size:12px;">Stand: 28.11.2026</span></footer>
 
 <script>
 (function(){
@@ -3265,14 +3310,14 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   var home=$("view-home"), de=$("site-de"), en=$("site-en"), back=$("backBtn"), backLabel=$("backLabel");
   var EN_PARENT={current:"start",klassenarbeiten:"start",chapters:"start",exercises:"start",
     leistung:"current",notebook:"current",
-    guide:"chapters",trapped:"chapters",hp1:"current",hp2:"current",hp3:"current",hp4:"current",
+    guide:"chapters",trapped:"chapters",hp1:"current",hp2:"current",hp3:"current",
     tenses:"exercises",audios:"exercises",vokabeln:"exercises",searchwords:"exercises",escaperooms:"exercises",escaperoom:"escaperooms",
     "tenses-overviews":"tenses","tenses-exercises":"tenses","tense-present":"tenses-exercises","tense-past":"tenses-exercises","tense-will":"tenses-exercises","tense-would":"tenses-exercises"};
   window.__EN_PARENT=EN_PARENT;
   var EN_NAME={start:"Englisch",current:"Hall Pass",klassenarbeiten:"Klassenarbeiten",chapters:"Earlier chapters",exercises:"Exercises",escaperooms:"Escape Rooms",tenses:"Tenses","tenses-exercises":"Exercises"};
   var DE_PARENT={textsorten:"printmedien",textsortencheck:"printmedien",beispiele:"printmedien",testuebung:"printmedien",unterrichtsstunden:"printmedien",checkliste:"printmedien",
-    zeitformen:"unterrichtsstunden",bindewoerter:"unterrichtsstunden",komma:"unterrichtsstunden",reportage:"unterrichtsstunden",interview:"unterrichtsstunden",faktmeinung:"unterrichtsstunden",kommentar:"unterrichtsstunden"};
-  var DE_NAME={printmedien:"Printmedien",unterrichtsstunden:"Unterrichtsstunden"};
+    zeitformen:"unterrichtsstunden",bindewoerter:"unterrichtsstunden",komma:"unterrichtsstunden",reportage:"unterrichtsstunden",interview:"unterrichtsstunden",faktmeinung:"unterrichtsstunden",kommentar:"unterrichtsstunden","exp-merkmale":"expressionismus","exp-uebung":"expressionismus","exp-gedicht":"expressionismus"};
+  var DE_NAME={printmedien:"Printmedien",unterrichtsstunden:"Unterrichtsstunden",expressionismus:"Expressionismus"};
   var state={site:"home",name:""};
   function scrollTop(){ try{ window.scrollTo({top:0,behavior:"instant"}); }catch(e){} }
   function render(){
@@ -3336,6 +3381,10 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
     checkliste: document.getElementById("dpanel-checkliste"),
     klassenarbeiten: document.getElementById("dpanel-klassenarbeiten"),
     aufgaben: document.getElementById("dpanel-aufgaben"),
+    expressionismus: document.getElementById("dpanel-expressionismus"),
+    "exp-merkmale": document.getElementById("dpanel-exp-merkmale"),
+    "exp-uebung": document.getElementById("dpanel-exp-uebung"),
+    "exp-gedicht": document.getElementById("dpanel-exp-gedicht"),
     testuebung: document.getElementById("dpanel-testuebung")
   };
   var US_AREAS = ["zeitformen", "bindewoerter", "komma", "reportage", "interview", "faktmeinung", "kommentar"];
@@ -3347,6 +3396,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
     Object.keys(panels).forEach(function(k){ panels[k].hidden = (k !== name); });
     if(name === "textsorten"){ showTsView("overview"); }
     if(name === "unterrichtsstunden"){ showUsArea(usArea || "overview"); }
+    if(window.__expShow){ window.__expShow(name); }
     if(!skipHash){
       if(window.__NS) window.__NS.shown("de", usArea || name);
     }
@@ -4615,24 +4665,6 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         { en: "artistic", de: "künstlerisch", ex: "Tyler is ... : he draws and takes beautiful photos." },
         { en: "try hard", de: "sich sehr bemühen", ex: "You have to ... if you want to win." }
       ]
-    },
-    { id: "hp-4", name: "4th Lesson", words: [
-        { en: "likes and dislikes", de: "Vorlieben und Abneigungen", ex: "Hannah writes about her ... in her profile." },
-        { en: "in some ways", de: "in mancher Hinsicht", ex: "Tyler and Hannah are different ... ." },
-        { en: "argue", de: "argumentieren, sich streiten", ex: "Tyler and Hannah often ... about music." },
-        { en: "ignore", de: "nicht beachten, ignorieren", ex: "Tyler ... his sister when he has his headphones on." },
-        { en: "discuss", de: "diskutieren, besprechen", ex: "We ... the new rules in class." },
-        { en: "communicate", de: "(mit jm.) kommunizieren, sich verständigen (communicate with sb.)", ex: "Hannah and our class ... by video call." },
-        { en: "suggest", de: "vorschlagen", ex: "Ms. Alvarez ... writing a letter to the class." },
-        { en: "dream", de: "träumen (von) (dream about sth.)", ex: "I ... about becoming a journalist." },
-        { en: "improve", de: "verbessern", ex: "You can ... your English by reading more." },
-        { en: "give up", de: "aufgeben", ex: "Never ... trying!" },
-        { en: "keep", de: "(immer wieder) weitermachen (keep doing sth.)", ex: "Tyler ... losing his locker key." },
-        { en: "advantage", de: "Vorteil", ex: "Speaking two languages is an ... ." },
-        { en: "community service", de: "gemeinnützige Arbeit", ex: "Some students do ... after school." },
-        { en: "avoid", de: "vermeiden", ex: "Hannah ... talking about her first day." },
-        { en: "smoke", de: "rauchen", ex: "People are not allowed to ... on school grounds." }
-      ]
     }
   ];
   var vtSetName = 'nyc', vtChosen = false;
@@ -5786,37 +5818,996 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   renderList();
 })();
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
+<script>
+window.EXPRESSIONISMUS = {
+ "stand": "2026-11-28",
+ "hinweis": "frei=true: sichtbar für die Kinder. frei=false: versteckt. Anka sagt, was freigeschaltet wird.",
+ "einstieg": [
+  {
+   "id": "bild1",
+   "titel": "Bild 1",
+   "bild": "images/exp-bild1-kuebelreiter-satz.jpg",
+   "alt": "Ein Mann fliegt auf einem Kübel über verschneite Dächer. Darüber der Satz: Der Mann bittet um Kohle und niemand hört ihn. Wie fühlt sich das an?",
+   "frei": true,
+   "geplant": "Mo 30.11."
+  },
+  {
+   "id": "bild2",
+   "titel": "Bild 2",
+   "bild": "images/exp-bild2-vermutungen.jpg",
+   "alt": "Eine Küche bei Nacht: Lampe, Tisch, Teller mit Brot, Messer, Krümel.",
+   "frei": true,
+   "geplant": "Mo 30.11.",
+   "hinweis": "Ohne Titel und ohne Hinweis auf den Text zeigen. Die Kinder sollen Vermutungen anstellen."
+  }
+ ],
+ "zusammenfassungen": [
+  {
+   "id": "kuebelreiter",
+   "titel": "Der Kübelreiter",
+   "autor": "Franz Kafka",
+   "bild": "images/exp-zusammenfassung-kuebelreiter.jpg",
+   "alt": "Ein Mann fliegt auf einem Kübel über verschneite Dächer.",
+   "frei": true,
+   "text": [
+    "Es ist Winter und bitterkalt. Ein Mann hat keine Kohle mehr. Der Ofen ist kalt und sein Kohleeimer, der Kübel, ist leer.",
+    "Der Mann setzt sich auf den Kübel und fliegt los. Er will zum Kohlenhändler. Er hofft, dass der Händler Mitleid hat und ihm wenigstens eine Schaufel Kohle gibt.",
+    "Der Händler sitzt im Warmen. Der Mann bittet um Kohle. Aber die Frau des Händlers sagt: „Ich höre gar nichts.“ Sie wedelt mit der Schürze und weht den Mann einfach weg.",
+    "Der Kübel steigt hoch hinauf in die eisige Ferne. Der Mann verschwindet in den Eisgebirgen und kommt nie wieder zurück. Er hat keine Kohle bekommen. Niemand hat ihm zugehört."
+   ]
+  },
+  {
+   "id": "brot",
+   "titel": "Das Brot",
+   "autor": "Wolfgang Borchert",
+   "bild": "images/exp-zusammenfassung-brot.jpg",
+   "alt": "Eine Küche bei Nacht: Lampe, Tisch, Teller mit Brot, Messer, Krümel.",
+   "frei": true,
+   "geplant": "Mo 30.11.",
+   "text": [
+    "Mitten in der Nacht wacht eine Frau auf. Das Bett neben ihr ist leer. Sie geht in die Küche. Dort steht ihr Mann, barfuß auf den kalten Fliesen.",
+    "Auf dem Tisch liegen Brotkrümel und das Messer. Die Frau versteht: Er hat heimlich Brot gegessen, weil er Hunger hat. Der Mann tut so, als hätte er nur ein Geräusch gehört.",
+    "Beide wissen, dass es nicht stimmt. Aber die Frau sagt nichts. Sie sagt nur: „Es war wohl die Dachrinne.“ Dann gehen sie zusammen ins Bett.",
+    "Am nächsten Abend gibt die Frau ihrem Mann vier Scheiben Brot. Sie sagt, sie könne das Brot abends nicht so gut vertragen. Damit gibt sie ihm von ihrem Brot ab, ohne dass er sich schämen muss."
+   ]
+  }
+ ],
+ "merkmale": {
+  "bereiche": [
+   {
+    "id": "zeit",
+    "titel": "Zeit und Welt"
+   },
+   {
+    "id": "inhalt",
+    "titel": "Inhalt"
+   },
+   {
+    "id": "sprache",
+    "titel": "Sprache"
+   },
+   {
+    "id": "farbe",
+    "titel": "Farbe"
+   },
+   {
+    "id": "form",
+    "titel": "Form"
+   }
+  ],
+  "eintraege": [
+   {
+    "nr": 1,
+    "bereich": "zeit",
+    "label": "Zeit: etwa 1910–1925",
+    "postit": [
+     "Zeit: 1910–1925",
+     "Erster Weltkrieg",
+     "(Koffer: 1914)"
+    ],
+    "erklaerung": "Ungefähr 1910 bis 1925: kurz vor und während des Ersten Weltkriegs (Beginn 1914).",
+    "frei": false
+   },
+   {
+    "nr": 2,
+    "bereich": "zeit",
+    "label": "Aufbruch und Untergang",
+    "postit": [
+     "Aufbruch:",
+     "Hoffnung, dann",
+     "Angst, Untergang"
+    ],
+    "erklaerung": "Viele Künstler wollen etwas Neues schaffen. Gleichzeitig haben sie Angst vor Krieg und Untergang.",
+    "frei": false
+   },
+   {
+    "nr": 3,
+    "bereich": "zeit",
+    "label": "Nach 1945: schlicht und nüchtern",
+    "postit": [
+     "Nach 1945:",
+     "schlicht, nüchtern",
+     "(Borchert)"
+    ],
+    "erklaerung": "Nach dem Zweiten Weltkrieg klingt es anders: einfache, nüchterne Sprache ohne wilde Bilder und ohne Traumwelt.",
+    "frei": false
+   },
+   {
+    "nr": 4,
+    "bereich": "inhalt",
+    "label": "Großstadt: laut, kalt, anonym",
+    "postit": [
+     "Großstadt: laut,",
+     "kalt, anonym",
+     "(Gott der Stadt)"
+    ],
+    "erklaerung": "Die Stadt ist nicht schön, sondern laut, kalt und bedrohlich. Der Mensch ist ein kleiner Teil der Masse.",
+    "frei": false
+   },
+   {
+    "nr": 5,
+    "bereich": "inhalt",
+    "label": "Krieg und Weltuntergang",
+    "postit": [
+     "Krieg und",
+     "Weltuntergang",
+     "(Heym: Der Krieg)"
+    ],
+    "erklaerung": "Der Krieg erscheint als große, unheimliche Macht. Die Welt geht unter.",
+    "frei": false
+   },
+   {
+    "nr": 6,
+    "bereich": "inhalt",
+    "label": "Angst, Einsamkeit, niemand hört mich",
+    "postit": [
+     "Angst, allein,",
+     "niemand hört mich:",
+     "„Ich höre nichts“"
+    ],
+    "erklaerung": "Der Mensch ist allein und kann nichts ändern. Niemand hört ihn.",
+    "frei": false,
+    "beleg": "„Ich höre gar nichts“ (Kübelreiter)"
+   },
+   {
+    "nr": 7,
+    "bereich": "sprache",
+    "label": "Dinge handeln wie Menschen",
+    "postit": [
+     "Dinge handeln",
+     "wie Menschen",
+     "(Personifikation)"
+    ],
+    "erklaerung": "Gegenstände, Natur oder Ideen tun etwas, was sonst nur Menschen tun.",
+    "frei": false,
+    "beleg": "„Kälte atmend der Ofen“ (Kübelreiter)",
+    "fachbegriff": "Personifikation"
+   },
+   {
+    "nr": 8,
+    "bereich": "sprache",
+    "label": "Starke Bilder und Vergleiche",
+    "postit": [
+     "Starke Bilder:",
+     "Kübel wie Kamel",
+     "(Metapher)"
+    ],
+    "erklaerung": "Die Texte malen Bilder mit Wörtern. Etwas wird mit etwas ganz anderem gleichgesetzt oder verglichen.",
+    "frei": false,
+    "fachbegriff": "Metapher / Vergleich"
+   },
+   {
+    "nr": 9,
+    "bereich": "sprache",
+    "label": "Kurze, abgehackte Sätze",
+    "postit": [
+     "Kurze Sätze:",
+     "„Verbraucht alle",
+     "Kohle; leer der Kübel; …“"
+    ],
+    "erklaerung": "Die Sprache klingt hastig, gepresst oder aufgeregt: oft nur Wortgruppen, Ausrufe, Strichpunkte.",
+    "frei": false,
+    "beleg": "„Verbraucht alle Kohle; leer der Kübel; …“ (Kübelreiter)",
+    "fachbegriff": "Ellipse"
+   },
+   {
+    "nr": 10,
+    "bereich": "sprache",
+    "label": "Unwirkliches, Traumhaftes, Übertriebenes",
+    "postit": [
+     "Unwirklich: Kübel",
+     "fliegt, Eisgebirge",
+     "(wie im Traum)"
+    ],
+    "erklaerung": "Es passiert etwas, das es in der Wirklichkeit nicht gibt, oder es wird stark übertrieben.",
+    "frei": false,
+    "beleg": "Der Mann fliegt auf einem Kübel über die Dächer (Kübelreiter)"
+   },
+   {
+    "nr": 11,
+    "bereich": "sprache",
+    "label": "Harte Wörter und Gegensätze",
+    "postit": [
+     "Harte Wörter und",
+     "Gegensätze: warm –",
+     "kalt (Antithese)"
+    ],
+    "erklaerung": "Heftige Wörter und starke Gegensätze, zum Beispiel warm und kalt oder Hoffnung und Verzweiflung.",
+    "frei": false,
+    "fachbegriff": "Antithese"
+   },
+   {
+    "nr": 12,
+    "bereich": "farbe",
+    "label": "Farbe zeigt das Gefühl",
+    "postit": [
+     "Farbe zeigt das Gefühl,",
+     "nicht wie etwas",
+     "aussieht (Rot, Blau …)"
+    ],
+    "erklaerung": "Maler wählen Farben nach dem Gefühl: Rot, Gelb, Blau, Schwarz und Grün erzählen, wie sich etwas anfühlt.",
+    "frei": true
+   },
+   {
+    "nr": 13,
+    "bereich": "form",
+    "label": "Gedichtbau: Strophen, Verse, Reim",
+    "postit": [
+     "Strophen, Verse, Reim,",
+     "Metrum, z. B. Paarreim",
+     "(Heym: Der Krieg)"
+    ],
+    "erklaerung": "So ist ein Gedicht gebaut: Zahl der Strophen und Verse, Reim und Takt. Oft ist die Form streng und der Inhalt wild.",
+    "frei": false,
+    "fachbegriff": "Strophe, Vers, Reimschema, Metrum"
+   }
+  ],
+  "hinweis": "Nur Einträge mit frei=true erscheinen als Post-it auf dem Poster. Alle anderen werden als leeres, nummeriertes Post-it gezeigt. Fachbegriffe (fachbegriff) nur anzeigen, wenn Anka sie freigibt."
+ },
+ "uebung": {
+  "titel": "Übung zu den Merkmalen des Expressionismus",
+  "ziel": "Vorbereitung auf den Test über die Merkmale am Do 07.01.2027 (13 Merkmale)",
+  "hinweis": "Es erscheinen nur Aufgaben zu Merkmalen, die frei sind (Merkmal-Nr. = merkmale.eintraege[].nr). Aufgaben vom Typ fachbegriff nur, wenn fachbegriff_frei=true. Antworten sofort prüfen, Ergebnis nicht speichern.",
+  "aufgaben": [
+   {
+    "merkmal": 1,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Der Maler stellte das Bild 1913 fertig, ein Jahr vor Beginn des Ersten Weltkriegs.",
+    "optionen": [
+     "Farbe zeigt das Gefühl",
+     "Zeit: etwa 1910–1925",
+     "Kurze, abgehackte Sätze"
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 1,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Das Gedicht entstand 1915, mitten im Ersten Weltkrieg.",
+    "optionen": [
+     "Zeit: etwa 1910–1925",
+     "Dinge handeln wie Menschen",
+     "Farbe zeigt das Gefühl"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 1,
+    "typ": "bedeutung",
+    "frage": "Was bedeutet das Merkmal „Zeit: etwa 1910–1925“?",
+    "optionen": [
+     "Die Epoche beginnt mit dem Zweiten Weltkrieg.",
+     "Die Epoche dauert nur ein einziges Jahr.",
+     "Die Epoche entsteht kurz vor und während des Ersten Weltkriegs."
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 2,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Die Künstler freuten sich auf eine neue Zeit. Doch bald hatten sie Angst vor dem Krieg.",
+    "optionen": [
+     "Nach 1945: schlicht und nüchtern",
+     "Gedichtbau: Strophen, Verse, Reim",
+     "Aufbruch und Untergang"
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 2,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Das Gedicht beginnt mit dem Wort „Aufbruch!“ und endet mit „Untergang“.",
+    "optionen": [
+     "Aufbruch und Untergang",
+     "Großstadt: laut, kalt, anonym",
+     "Gedichtbau: Strophen, Verse, Reim"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 2,
+    "typ": "bedeutung",
+    "frage": "Was bedeutet „Aufbruch und Untergang“?",
+    "optionen": [
+     "Alle Texte sind lustig und enden gut.",
+     "Erst gibt es Hoffnung auf etwas Neues, dann kommt die Angst.",
+     "Die Texte beschreiben nur das Wetter."
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 3,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Der Text spielt nach dem Zweiten Weltkrieg. Die Sätze sind einfach und nüchtern, es gibt keine wilden Bilder.",
+    "optionen": [
+     "Unwirkliches, Traumhaftes, Übertriebenes",
+     "Farbe zeigt das Gefühl",
+     "Nach 1945: schlicht und nüchtern"
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 3,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Ein Mann und eine Frau sitzen nachts in der Küche und sprechen schlicht über Hunger und Brot.",
+    "optionen": [
+     "Nach 1945: schlicht und nüchtern",
+     "Starke Bilder und Vergleiche",
+     "Harte Wörter und Gegensätze"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 3,
+    "typ": "bedeutung",
+    "frage": "Woran erkennst du, dass ein Text nach 1945 entstanden sein kann?",
+    "optionen": [
+     "Die Sprache ist schlicht und nüchtern, ohne wilde Bilder.",
+     "Er enthält viele Reime und Zaubersprüche.",
+     "Er hat immer genau vier Zeilen."
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 4,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Die Straßen sind laut, die Menschen hasten aneinander vorbei und keiner kennt den anderen.",
+    "optionen": [
+     "Unwirkliches, Traumhaftes, Übertriebenes",
+     "Großstadt: laut, kalt, anonym",
+     "Gedichtbau: Strophen, Verse, Reim"
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 4,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Hohe Häuser drücken auf die kleinen Menschen. Zwischen Straßenbahnen und Mauern fühlt sich niemand zu Hause.",
+    "optionen": [
+     "Farbe zeigt das Gefühl",
+     "Aufbruch und Untergang",
+     "Großstadt: laut, kalt, anonym"
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 4,
+    "typ": "bedeutung",
+    "frage": "Wie wird die Großstadt im Expressionismus dargestellt?",
+    "optionen": [
+     "Als stille, gemütliche Heimat.",
+     "Laut, kalt und anonym: Der Mensch ist klein.",
+     "Als Ort ohne Menschen und ohne Häuser."
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 5,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Am Himmel brennt alles. Die Welt geht unter und die Soldaten ziehen in den Krieg.",
+    "optionen": [
+     "Krieg und Weltuntergang",
+     "Farbe zeigt das Gefühl",
+     "Kurze, abgehackte Sätze"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 5,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Ein riesiger Schatten liegt über dem Land: Der Krieg frisst die Städte und die Sonne erlischt.",
+    "optionen": [
+     "Nach 1945: schlicht und nüchtern",
+     "Gedichtbau: Strophen, Verse, Reim",
+     "Krieg und Weltuntergang"
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 5,
+    "typ": "bedeutung",
+    "frage": "Was heißt „Krieg und Weltuntergang“?",
+    "optionen": [
+     "Der Krieg ist ein kleiner Streit unter Freunden.",
+     "Der Krieg wirkt wie eine große, unheimliche Macht, die die Welt zerstört.",
+     "Es geht um einen schönen Urlaub am Meer."
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 6,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "„Hilfe!“, ruft er, aber niemand antwortet. Er ist ganz allein.",
+    "optionen": [
+     "Angst, Einsamkeit, niemand hört mich",
+     "Gedichtbau: Strophen, Verse, Reim",
+     "Nach 1945: schlicht und nüchtern"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 6,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Sie schreit in die leere Straße. Keiner dreht sich um. Sie kann nichts tun.",
+    "optionen": [
+     "Zeit: etwa 1910–1925",
+     "Gedichtbau: Strophen, Verse, Reim",
+     "Angst, Einsamkeit, niemand hört mich"
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 6,
+    "typ": "bedeutung",
+    "frage": "Was zeigt „Angst, Einsamkeit, niemand hört mich“?",
+    "optionen": [
+     "Der Mensch wird laut gefeiert.",
+     "Der Mensch hat viele Freunde und viel Hilfe.",
+     "Der Mensch ist allein und kann nichts ändern."
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 7,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Der Wind pfeift ein Lied und die Häuser schauen mich böse an.",
+    "optionen": [
+     "Zeit: etwa 1910–1925",
+     "Dinge handeln wie Menschen",
+     "Gedichtbau: Strophen, Verse, Reim"
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 7,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Der Hunger schlich durch die Gassen und klopfte an jede Tür.",
+    "optionen": [
+     "Dinge handeln wie Menschen",
+     "Farbe zeigt das Gefühl",
+     "Nach 1945: schlicht und nüchtern"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 7,
+    "typ": "bedeutung",
+    "frage": "Was ist gemeint mit „Dinge handeln wie Menschen“?",
+    "optionen": [
+     "Menschen verwandeln sich in Steine.",
+     "Gegenstände oder Natur tun etwas, was sonst nur Menschen tun.",
+     "Der Text hat keine Verben."
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 7,
+    "typ": "fachbegriff",
+    "frage": "Dinge handeln wie Menschen heißt mit Fachwort:",
+    "optionen": [
+     "Strophe",
+     "Reimschema",
+     "Personifikation"
+    ],
+    "richtig": 2,
+    "fachbegriff_frei": false
+   },
+   {
+    "merkmal": 8,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Seine Stimme war scharf wie ein Messer und kalt wie Eis.",
+    "optionen": [
+     "Starke Bilder und Vergleiche",
+     "Zeit: etwa 1910–1925",
+     "Gedichtbau: Strophen, Verse, Reim"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 8,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Der Himmel ist ein dunkler Deckel über der Stadt.",
+    "optionen": [
+     "Farbe zeigt das Gefühl",
+     "Starke Bilder und Vergleiche",
+     "Nach 1945: schlicht und nüchtern"
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 8,
+    "typ": "bedeutung",
+    "frage": "Was sind „starke Bilder und Vergleiche“?",
+    "optionen": [
+     "Der Text enthält nur Zahlen.",
+     "Der Text steht auf einem Bild und nicht auf Papier.",
+     "Etwas wird mit etwas ganz anderem gleichgesetzt oder verglichen."
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 8,
+    "typ": "fachbegriff",
+    "frage": "Starke Bilder und Vergleiche heißen mit Fachwort:",
+    "optionen": [
+     "Metapher und Vergleich",
+     "Strophe",
+     "Überschrift"
+    ],
+    "richtig": 0,
+    "fachbegriff_frei": false
+   },
+   {
+    "merkmal": 9,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Kalt. Dunkel. Leer. Kein Brot. Kein Licht. Kein Wort.",
+    "optionen": [
+     "Zeit: etwa 1910–1925",
+     "Kurze, abgehackte Sätze",
+     "Gedichtbau: Strophen, Verse, Reim"
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 9,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Hilfe! Schnell! Weg hier! Nur weg!",
+    "optionen": [
+     "Kurze, abgehackte Sätze",
+     "Großstadt: laut, kalt, anonym",
+     "Aufbruch und Untergang"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 9,
+    "typ": "bedeutung",
+    "frage": "Was sind „kurze, abgehackte Sätze“?",
+    "optionen": [
+     "Der Satz geht über eine ganze Buchseite.",
+     "Alle Sätze sind Fragen.",
+     "Die Sprache klingt hastig: oft nur Wortgruppen, Ausrufe, Strichpunkte."
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 9,
+    "typ": "fachbegriff",
+    "frage": "Kurze, abgehackte Sätze ohne vollständigen Aufbau heißen mit Fachwort:",
+    "optionen": [
+     "Personifikation",
+     "Reimschema",
+     "Ellipse"
+    ],
+    "richtig": 2,
+    "fachbegriff_frei": false
+   },
+   {
+    "merkmal": 10,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Ein Mann fliegt auf einem Eimer über die Dächer, als wäre es ein Traum.",
+    "optionen": [
+     "Unwirkliches, Traumhaftes, Übertriebenes",
+     "Nach 1945: schlicht und nüchtern",
+     "Gedichtbau: Strophen, Verse, Reim"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 10,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Die Sonne stand so riesig am Himmel, dass die Berge schmolzen und die Straßen zu fliegen begannen.",
+    "optionen": [
+     "Zeit: etwa 1910–1925",
+     "Unwirkliches, Traumhaftes, Übertriebenes",
+     "Kurze, abgehackte Sätze"
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 10,
+    "typ": "bedeutung",
+    "frage": "Was ist „unwirklich, traumhaft, übertrieben“?",
+    "optionen": [
+     "Alles wird genau wie in einer Zeitung berichtet.",
+     "Es kommen nur Zahlen und Tabellen vor.",
+     "Es passiert etwas, das es in der Wirklichkeit nicht gibt."
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 11,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Im Zimmer war es warm und hell, draußen eisig und dunkel. Sein Herz brannte, sein Atem erfror.",
+    "optionen": [
+     "Harte Wörter und Gegensätze",
+     "Zeit: etwa 1910–1925",
+     "Gedichtbau: Strophen, Verse, Reim"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 11,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Frost, Schrecken, zerreißen, schwarz: So heißen die Wörter dieses Gedichts.",
+    "optionen": [
+     "Harte Wörter und Gegensätze",
+     "Großstadt: laut, kalt, anonym",
+     "Nach 1945: schlicht und nüchtern"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 11,
+    "typ": "bedeutung",
+    "frage": "Was bedeuten „harte Wörter und Gegensätze“?",
+    "optionen": [
+     "Nur weiche, freundliche Wörter.",
+     "Heftige Wörter und starke Gegensätze wie warm und kalt.",
+     "Alle Wörter sind gleich."
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 11,
+    "typ": "fachbegriff",
+    "frage": "Ein starker Gegensatz (zum Beispiel warm und kalt) heißt mit Fachwort:",
+    "optionen": [
+     "Strophe",
+     "Metapher",
+     "Antithese"
+    ],
+    "richtig": 2,
+    "fachbegriff_frei": false
+   },
+   {
+    "merkmal": 12,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Der Maler malt den Himmel rot, weil er wütend ist, nicht weil der Himmel rot war.",
+    "optionen": [
+     "Kurze, abgehackte Sätze",
+     "Farbe zeigt das Gefühl",
+     "Gedichtbau: Strophen, Verse, Reim"
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 12,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Das Gesicht ist grün und gelb gemalt, denn so fühlt sich die Angst an.",
+    "optionen": [
+     "Farbe zeigt das Gefühl",
+     "Zeit: etwa 1910–1925",
+     "Nach 1945: schlicht und nüchtern"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 12,
+    "typ": "bedeutung",
+    "frage": "Wie benutzen die Maler Farbe?",
+    "optionen": [
+     "Sie malen alles genau in den echten Farben.",
+     "Sie malen nur mit Bleistift.",
+     "Sie wählen Farbe nach dem Gefühl, nicht danach, wie etwas aussieht."
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 13,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "Das Gedicht hat drei Strophen. Immer zwei Zeilen hintereinander reimen sich.",
+    "optionen": [
+     "Dinge handeln wie Menschen",
+     "Gedichtbau: Strophen, Verse, Reim",
+     "Farbe zeigt das Gefühl"
+    ],
+    "richtig": 1
+   },
+   {
+    "merkmal": 13,
+    "typ": "erkennen",
+    "frage": "Welches Merkmal passt zu diesem Text?",
+    "text": "In jeder Strophe klingen die Zeilenenden gleich: Nacht, Macht, Wacht.",
+    "optionen": [
+     "Gedichtbau: Strophen, Verse, Reim",
+     "Krieg und Weltuntergang",
+     "Großstadt: laut, kalt, anonym"
+    ],
+    "richtig": 0
+   },
+   {
+    "merkmal": 13,
+    "typ": "bedeutung",
+    "frage": "Was gehört zum Gedichtbau?",
+    "optionen": [
+     "Kapitel, Seitenzahl und Inhaltsverzeichnis.",
+     "Szenen und Regieanweisungen.",
+     "Strophen, Verse, Reim und Takt."
+    ],
+    "richtig": 2
+   },
+   {
+    "merkmal": 13,
+    "typ": "fachbegriff",
+    "frage": "Eine Zeilengruppe im Gedicht heißt:",
+    "optionen": [
+     "Personifikation",
+     "Antithese",
+     "Strophe"
+    ],
+    "richtig": 2,
+    "fachbegriff_frei": false
+   }
+  ]
+ },
+ "gedichtinterpretation": {
+  "titel": "Gedichtinterpretation",
+  "frei": false,
+  "hinweis": "Inhalte kommen nach und nach. Bis dahin Kachel mit Platzhalter („Hier kommt bald etwas dazu“).",
+  "abschnitte": []
+ }
+};
+
+</script>
 <script>
 (function(){
-  var root = document.getElementById('epanel-hp4');
-  if(!root) return;
-  function $$(s){ return Array.prototype.slice.call(root.querySelectorAll(s)); }
-  var ob = document.getElementById('hp4OutlookBtn');
-  if(ob) ob.addEventListener('click', function(){
-    var o = document.getElementById('hp4Outlook'), open = o.hidden;
-    o.hidden = !open; ob.setAttribute('aria-expanded', String(open));
-    document.getElementById('hp4OutlookChev').innerHTML = open ? '&#9652;' : '&#9662;';
-  });
-  function renderList(){
-    var box = document.getElementById('hp4List');
-    var lessons = window.__vtHallPass || [];
-    var l = null; for(var i=0;i<lessons.length;i++){ if(lessons[i].id==='hp-4') l = lessons[i]; }
-    if(!l || !box) return;
-    var t = document.createElement('table'); t.className = 'hp-table';
-    t.innerHTML = '<thead><tr><th>English</th><th>Deutsch</th><th class="ex">Example</th></tr></thead>';
-    var tb = document.createElement('tbody');
-    l.words.forEach(function(w){
-      var tr = document.createElement('tr');
-      var a = document.createElement('td'); a.textContent = w.en;
-      var b = document.createElement('td'); b.textContent = w.de;
-      var c = document.createElement('td'); c.className = 'ex'; c.textContent = w.ex.replace('...', '____');
-      tr.appendChild(a); tr.appendChild(b); tr.appendChild(c); tb.appendChild(tr);
-    });
-    t.appendChild(tb); box.innerHTML = ''; box.appendChild(t);
+  "use strict";
+  var $=function(id){return document.getElementById(id);};
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+  var D=window.EXPRESSIONISMUS||{};
+
+  /* ---------- Ablauf als Weg ---------- */
+  var WEG=[
+    {f:"2026-11-23",t:"2026-11-23",d:"Montag, 23.11.2026",x:"Escape Room Expressionismus"},
+    {f:"2026-11-26",t:"2026-11-26",d:"Donnerstag, 26.11.2026",x:"Kafka „Der Kübelreiter“"},
+    {f:"2026-11-30",t:"2026-11-30",d:"Montag, 30.11.2026",x:"„Der Kübelreiter“ und „Das Brot“"},
+    {f:"2026-12-03",t:"2026-12-03",d:"Donnerstag, 03.12.2026",x:"Expressionismus"},
+    {f:"2026-12-07",t:"2026-12-07",d:"Montag, 07.12.2026",x:"Expressionismus"},
+    {f:"2026-12-10",t:"2026-12-10",d:"Donnerstag, 10.12.2026",x:"Expressionismus"},
+    {f:"2026-12-14",t:"2026-12-17",d:"Montag, 14.12.2026, und Donnerstag, 17.12.2026",x:"Ausfall wegen Skifreizeit",k:"ausfall"},
+    {f:"2026-12-18",t:"2027-01-03",d:"18.12.2026 bis 03.01.2027",x:"Weihnachtsferien",k:"ferien"},
+    {f:"2027-01-04",t:"2027-01-04",d:"Montag, 04.01.2027",x:"Expressionismus"},
+    {f:"2027-01-07",t:"2027-01-07",d:"Donnerstag, 07.01.2027",x:"Test über Merkmale des Expressionismus",k:"test",g:"Test"},
+    {f:"2027-01-11",t:"2027-01-11",d:"Montag, 11.01.2027",x:"Expressionismus"},
+    {f:"2027-01-14",t:"2027-01-14",d:"Donnerstag, 14.01.2027",x:"Expressionismus"},
+    {f:"2027-01-18",t:"2027-01-18",d:"Montag, 18.01.2027",x:"Expressionismus"},
+    {f:"2027-01-21",t:"2027-01-21",d:"Donnerstag, 21.01.2027",x:"Expressionismus"},
+    {f:"2027-01-25",t:"2027-01-25",d:"Montag, 25.01.2027",x:"Expressionismus"},
+    {f:"2027-01-28",t:"2027-01-28",d:"Donnerstag, 28.01.2027",x:"Expressionismus"},
+    {f:"2027-02-01",t:"2027-02-01",d:"Montag, 01.02.2027",x:"Expressionismus"},
+    {f:"2027-02-04",t:"2027-02-04",d:"Donnerstag, 04.02.2027",x:"Expressionismus"},
+    {f:"2027-02-08",t:"2027-02-19",d:"08.02.2027 bis 19.02.2027",x:"Winterferien",k:"ferien"},
+    {f:"2027-02-22",t:"2027-02-22",d:"Montag, 22.02.2027",x:"Wiederholung aller wichtigen Aspekte zum Expressionismus und zur Gedichtinterpretation"},
+    {f:"2027-02-25",t:"2027-02-25",d:"Donnerstag, 25.02.2027",x:"Klassenarbeit Gedichtinterpretation",k:"ka",g:"Klassenarbeit"}
+  ];
+  function todayStr(){
+    if(window.__WEG_TODAY) return window.__WEG_TODAY;
+    var n=new Date(),m=n.getMonth()+1,d=n.getDate();
+    return n.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(d<10?"0":"")+d;
   }
-  renderList();
+  function wegRender(){
+    var ol=$("weg-liste"); if(!ol) return;
+    var today=todayStr(), cur=-1, nxt=-1, i;
+    for(i=0;i<WEG.length;i++){ if(WEG[i].f<=today && today<=WEG[i].t){cur=i;break;} }
+    if(cur<0){ for(i=0;i<WEG.length;i++){ if(WEG[i].f>today){nxt=i;break;} } }
+    ol.textContent="";
+    WEG.forEach(function(w,idx){
+      var li=el("li","st"+(w.k?" "+w.k:""));
+      if(idx===cur) li.className+=" now"; else if(idx===nxt) li.className+=" next"; else if(w.t<today) li.className+=" done";
+      var bd=el("span","bd", idx===cur ? (w.f===w.t ? "Heute" : "Gerade jetzt") : "Als Nächstes");
+      li.appendChild(bd);
+      li.appendChild(el("span","dt",w.d));
+      var tx=el("span","tx",w.x);
+      if(w.g){ tx.appendChild(el("span","tag",w.g)); }
+      li.appendChild(tx);
+      if(w.t<today && idx!==cur) li.setAttribute("aria-label",w.d+": "+w.x+" (schon geschafft)");
+      ol.appendChild(li);
+    });
+    var focus=ol.querySelector(".st.now")||ol.querySelector(".st.next");
+    if(focus && Array.prototype.indexOf.call(ol.children,focus)>2){
+      setTimeout(function(){ try{ focus.scrollIntoView({block:"center",behavior:"instant"}); }catch(e){ focus.scrollIntoView(); } },60);
+    }
+  }
+
+  /* ---------- Expressionismus-Startseite ---------- */
+  function mkDet(titel,autor){
+    var d=el("details","exp-det"), s=el("summary");
+    var t=el("span"); t.appendChild(document.createTextNode(titel)); if(autor){ t.appendChild(el("span","autor",autor)); }
+    s.appendChild(t); d.appendChild(s); return d;
+  }
+  function expStart(){
+    var ein=$("exp-einstieg"), zus=$("exp-zus"), zh=$("exp-zus-h"), n=0;
+    ein.textContent=""; zus.textContent="";
+    (D.einstieg||[]).forEach(function(b){
+      if(!b.frei) return; n++;
+      var d=mkDet(b.titel), inh=el("div","inh"), im=el("img"); im.src=b.bild; im.alt=b.alt||b.titel; im.loading="lazy";
+      inh.appendChild(im); d.appendChild(inh); ein.appendChild(d);
+    });
+    ein.hidden=!n;
+    var z=0;
+    (D.zusammenfassungen||[]).forEach(function(b){
+      if(!b.frei) return; z++;
+      var d=mkDet(b.titel, b.autor?("· "+b.autor):""), inh=el("div","inh");
+      if(b.bild){ var im=el("img"); im.src=b.bild; im.alt=b.alt||b.titel; im.loading="lazy"; inh.appendChild(im); }
+      (b.text||[]).forEach(function(p){ inh.appendChild(el("p",null,p)); });
+      d.appendChild(inh); zus.appendChild(d);
+    });
+    zh.hidden=!z;
+  }
+
+  /* ---------- Poster ---------- */
+  var modal=null;
+  function closeModal(){ if(modal){ modal.hidden=true; if(modal.__opener){ try{modal.__opener.focus();}catch(e){} } } }
+  function openModal(e,opener){
+    if(!modal){
+      modal=el("div","exp-modal"); modal.hidden=true; modal.setAttribute("role","dialog"); modal.setAttribute("aria-modal","true");
+      modal.addEventListener("click",function(ev){ if(ev.target===modal) closeModal(); });
+      document.addEventListener("keydown",function(ev){ if(ev.key==="Escape" && !modal.hidden) closeModal(); });
+      $("site-de").appendChild(modal);
+    }
+    modal.textContent=""; modal.__opener=opener;
+    var box=el("div","box"); box.appendChild(el("h4",null,e.label));
+    box.appendChild(el("p",null,e.erklaerung));
+    if(e.beleg){ box.appendChild(el("p","beleg",e.beleg)); }
+    if(e.fachbegriff && e.fachbegriff_frei){ box.appendChild(el("p",null,"Fachwort: "+e.fachbegriff)); }
+    var c=el("button","reveal-btn","Schließen"); c.type="button"; c.addEventListener("click",closeModal); box.appendChild(c);
+    modal.appendChild(box); modal.hidden=false; c.focus();
+  }
+  var ROT=[-2.2,1.6,-1.2,2.4,-.6,1.1,-2,.8,1.9,-1.5,.5,-2.4,1.3];
+  function expPoster(){
+    var P=$("exp-poster"); P.textContent="";
+    var M=D.merkmale||{bereiche:[],eintraege:[]};
+    M.bereiche.forEach(function(b){
+      var items=M.eintraege.filter(function(e){return e.bereich===b.id;});
+      if(!items.length) return;
+      var sec=el("div"); sec.appendChild(el("h3",null,b.titel));
+      var g=el("div","exp-notes");
+      items.forEach(function(e){
+        var rot=ROT[(e.nr-1)%ROT.length];
+        if(e.frei){
+          var bt=el("button","pi"); bt.type="button"; bt.style.setProperty("--rot",rot+"deg");
+          bt.setAttribute("aria-label","Merkmal "+e.nr+": "+e.label);
+          bt.appendChild(el("span","nr",String(e.nr)));
+          e.postit.forEach(function(l){ bt.appendChild(el("span",null,l)); });
+          bt.addEventListener("click",function(){ openModal(e,bt); });
+          g.appendChild(bt);
+        } else {
+          var d=el("div","pi leer",String(e.nr)); d.style.setProperty("--rot",rot+"deg"); d.setAttribute("aria-label","Merkmal "+e.nr+": noch leer"); g.appendChild(d);
+        }
+      });
+      sec.appendChild(g); P.appendChild(sec);
+    });
+  }
+
+  /* ---------- Übung ---------- */
+  var Q={list:[],i:0,ok:0,wrong:{}};
+  function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+  function aufgaben(){
+    var fr={}, lab={}, fb={};
+    (D.merkmale.eintraege||[]).forEach(function(e){ fr[e.nr]=!!e.frei; lab[e.nr]=e.label; fb[e.nr]=!!e.fachbegriff_frei; });
+    return (D.uebung.aufgaben||[]).filter(function(a){
+      if(!fr[a.merkmal]) return false;
+      if(a.typ==="fachbegriff") return !!(a.fachbegriff_frei || fb[a.merkmal]);
+      return true;
+    });
+  }
+  function expQuiz(){
+    var box=$("exp-quiz"); box.textContent="";
+    var list=aufgaben();
+    if(!list.length){ box.appendChild(el("p",null,"Hier kommen bald Aufgaben dazu.")); return; }
+    box.appendChild(el("p",null,"Zurzeit gibt es "+list.length+" Aufgaben zu den Merkmalen, die wir schon besprochen haben."));
+    var b=el("button","reveal-btn","Übung starten"); b.type="button";
+    b.addEventListener("click",function(){ Q={list:shuffle(list),i:0,ok:0,wrong:{}}; qShow(); });
+    box.appendChild(b);
+  }
+  function labelOf(nr){ var r=""; (D.merkmale.eintraege||[]).forEach(function(e){ if(e.nr===nr) r=e.label; }); return r; }
+  function qShow(){
+    var box=$("exp-quiz"); box.textContent="";
+    if(Q.i>=Q.list.length){ qEnd(); return; }
+    var a=Q.list[Q.i];
+    box.appendChild(el("div","q-count","Aufgabe "+(Q.i+1)+" von "+Q.list.length));
+    if(a.text) box.appendChild(el("p","q-text",a.text));
+    box.appendChild(el("p","q-frage",a.frage));
+    var opts=el("div","opts"), fb=el("p","fb"); fb.setAttribute("aria-live","polite");
+    var done=false, btns=[];
+    a.optionen.forEach(function(o,idx){
+      var bt=el("button","opt",o); bt.type="button"; btns.push(bt);
+      bt.addEventListener("click",function(){
+        if(done) return; done=true;
+        btns.forEach(function(x,j){ x.disabled=true; if(j===a.richtig) x.classList.add("ok"); });
+        if(idx===a.richtig){ Q.ok++; fb.textContent="Richtig!"; }
+        else { bt.classList.add("no"); fb.textContent="Nicht ganz. Die richtige Antwort ist markiert."; Q.wrong[a.merkmal]=true; }
+        var nx=el("button","reveal-btn",Q.i+1>=Q.list.length?"Ergebnis ansehen":"Weiter"); nx.type="button";
+        nx.addEventListener("click",function(){ Q.i++; qShow(); });
+        var row=el("div","row"); row.appendChild(nx); box.appendChild(row); nx.focus();
+      });
+      opts.appendChild(bt);
+    });
+    box.appendChild(opts); box.appendChild(fb);
+  }
+  function qEnd(){
+    var box=$("exp-quiz"); box.textContent="";
+    box.appendChild(el("h3",null,Q.ok+" von "+Q.list.length+" richtig"));
+    var w=Object.keys(Q.wrong);
+    if(w.length){
+      box.appendChild(el("p",null,"Schau dir diese Merkmale noch einmal auf dem Poster an:"));
+      var ul=el("ul"); w.forEach(function(n){ ul.appendChild(el("li",null,"Merkmal "+n+": "+labelOf(parseInt(n,10)))); }); box.appendChild(ul);
+    } else { box.appendChild(el("p",null,"Sehr gut, alles richtig!")); }
+    var row=el("div","row");
+    var again=el("button","reveal-btn","Noch einmal üben"); again.type="button";
+    again.addEventListener("click",function(){ Q={list:shuffle(aufgaben()),i:0,ok:0,wrong:{}}; qShow(); });
+    row.appendChild(again); box.appendChild(row);
+  }
+
+  /* ---------- Gedichtinterpretation ---------- */
+  function expGedicht(){
+    var g=D.gedichtinterpretation||{}, box=$("exp-gedicht");
+    if(g.frei && g.abschnitte && g.abschnitte.length){
+      box.textContent="";
+      g.abschnitte.forEach(function(a){
+        var d=mkDet(a.titel||"Abschnitt"), inh=el("div","inh");
+        [].concat(a.text||[]).forEach(function(p){ inh.appendChild(el("p",null,p)); });
+        d.appendChild(inh); box.appendChild(d);
+      });
+    }
+  }
+
+  window.__expShow=function(name){
+    if(name==="aufgaben") wegRender();
+    else if(name==="expressionismus") expStart();
+    else if(name==="exp-merkmale") expPoster();
+    else if(name==="exp-uebung") expQuiz();
+    else if(name==="exp-gedicht") expGedicht();
+  };
 })();
+
 </script>
-<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 </body></html>
 
