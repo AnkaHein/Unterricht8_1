@@ -2322,7 +2322,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         <p>Surviving Boston West High School &ndash; everything you need right now.</p>
       </div>
       <h3 class="hub-sub">Our lessons</h3>
-      <div class="hub-grid"><button class="hub-tile" data-goto="hp1"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>1st Lesson</b><span>Listening: Hannah's first message from Boston</span><span class="hub-date">November 10th, 2026</span></span></button><button class="hub-tile" data-goto="hp2"><span class="hub-ico"><img src="images/tile-hp2.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>2nd Lesson</b><span>Reading: The Boston West student handbook</span><span class="hub-date">November 23rd, 2026</span></span></button><button class="hub-tile" data-goto="hp3"><span class="hub-ico"><img src="images/tile-hp3.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>3rd Lesson</b><span>Reading: A freshman's first week</span><span class="hub-date">November 26th, 2026</span></span></button></div>
+      <div class="hub-grid"><button class="hub-tile" data-goto="hp1"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>1st Lesson</b><span>Listening: Hannah's first message from Boston</span><span class="hub-date">November 10th, 2026</span></span></button><button class="hub-tile" data-goto="hp2"><span class="hub-ico"><img src="images/tile-hp2.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>2nd Lesson</b><span>Reading: The Boston West student handbook</span><span class="hub-date">November 23rd, 2026</span></span></button><button class="hub-tile" data-goto="hp3"><span class="hub-ico"><img src="images/tile-hp3.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>3rd Lesson</b><span>Reading: A freshman's first week</span><span class="hub-date">November 26th, 2026</span></span></button><button class="hub-tile" data-goto="hp4"><span class="hub-ico"><img src="images/tile-hp4.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>4th Lesson</b><span>Grammar: Hannah's likes and dislikes</span><span class="hub-date">November 30th, 2026</span></span></button></div>
       <h3 class="hub-sub">Practise the words</h3>
       <div class="hub-grid"><button class="hub-tile" data-goto="vokabeln" data-vtset="hp"><span class="hub-ico"><img src="images/tile-vokabeln-hp.png" alt="" onerror="this.onerror=null;this.src='images/tile-vokabeln.png'"></span><span class="hub-txt"><b>Vocabulary Trainer Hall Pass</b><span>New words after every lesson &ndash; flashcards &amp; quiz</span></span></button></div>
     </section>
@@ -2557,6 +2557,37 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
       <div id="hp3Outlook" hidden>
         <div class="hp-imgwrap hp-narrow"><img src="images/hp3-outlook.jpg" alt="A girl in a school hallway with a happy and a gloomy thought bubble" onerror="this.onerror=null;this.parentNode.style.display='none'"></div>
         <p class="hp-q">What do you love doing? What do you hate doing?</p>
+      </div>
+    </section>
+  </div>
+  <div class="panel" id="epanel-hp4">
+    <section class="hp1 hp4">
+      <div class="section-head">
+        <div class="eyebrow">Hall Pass &middot; November 30th, 2026</div>
+        <h2>4th Lesson &middot; Grammar</h2>
+        <p class="hp-bigq">Hannah introduces herself to our class: what does she love, and what does she hate?</p>
+      </div>
+
+      <div class="hp-imgwrap hp-narrow"><img src="images/hp3-outlook.jpg" alt="A girl in a school hallway with a happy and a gloomy thought bubble" onerror="this.onerror=null;this.parentNode.style.display='none'"></div>
+      <p class="hp-q">What do you love doing? What do you hate doing?</p>
+
+      <h2 class="hp-h">Vocabulary</h2>
+      <p class="hp-lead">15 new words. Read them here, then practise in the Vocabulary Trainer.</p>
+      <div class="hp-imgwrap"><img src="images/hp4-schoolyard.jpg" alt="The schoolyard of Boston West High School" onerror="this.onerror=null;this.parentNode.style.display='none'"></div>
+      <div id="hp4List"></div>
+      <p><button class="hp-btn primary" type="button" data-goto="vokabeln" data-vtset="hp">Open the Vocabulary Trainer &rarr;</button></p>
+
+      <h2 class="hp-h">Grammar tip</h2>
+      <p class="hp-lead">Our rule from today.</p>
+      <ol class="hp-tips">
+          <li>After <i>love, hate, enjoy, can't stand, don't mind</i> and <i>keep</i>, the next verb ends in <b>-ing</b>: I love drawing.</li>
+          <li>This verb form can also be the subject of a sentence: Writing for The Lion is hard work.</li>
+        </ol>
+
+      <button class="hp-btn primary hp-outlook-btn" type="button" id="hp4OutlookBtn" aria-expanded="false" aria-controls="hp4Outlook">Outlook <span id="hp4OutlookChev">&#9662;</span></button>
+      <div id="hp4Outlook" hidden>
+        <div class="hp-imgwrap hp-narrow"><img src="images/hp4-outlook.jpg" alt="A boy in front of a school door with four thought bubbles" onerror="this.onerror=null;this.parentNode.style.display='none'"></div>
+        <p class="hp-q">What advice would you give a freshman?</p>
       </div>
     </section>
   </div>
@@ -3310,7 +3341,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   var home=$("view-home"), de=$("site-de"), en=$("site-en"), back=$("backBtn"), backLabel=$("backLabel");
   var EN_PARENT={current:"start",klassenarbeiten:"start",chapters:"start",exercises:"start",
     leistung:"current",notebook:"current",
-    guide:"chapters",trapped:"chapters",hp1:"current",hp2:"current",hp3:"current",
+    guide:"chapters",trapped:"chapters",hp1:"current",hp2:"current",hp3:"current",hp4:"current",
     tenses:"exercises",audios:"exercises",vokabeln:"exercises",searchwords:"exercises",escaperooms:"exercises",escaperoom:"escaperooms",
     "tenses-overviews":"tenses","tenses-exercises":"tenses","tense-present":"tenses-exercises","tense-past":"tenses-exercises","tense-will":"tenses-exercises","tense-would":"tenses-exercises"};
   window.__EN_PARENT=EN_PARENT;
@@ -4665,6 +4696,24 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         { en: "artistic", de: "künstlerisch", ex: "Tyler is ... : he draws and takes beautiful photos." },
         { en: "try hard", de: "sich sehr bemühen", ex: "You have to ... if you want to win." }
       ]
+    },
+    { id: "hp-4", name: "4th Lesson", words: [
+        { en: "likes and dislikes", de: "Vorlieben und Abneigungen", ex: "Hannah writes about her ... in her profile." },
+        { en: "in some ways", de: "in mancher Hinsicht", ex: "Tyler and Hannah are different ... ." },
+        { en: "argue", de: "argumentieren, sich streiten", ex: "Tyler and Hannah often ... about music." },
+        { en: "ignore", de: "nicht beachten, ignorieren", ex: "Tyler ... his sister when he has his headphones on." },
+        { en: "discuss", de: "diskutieren, besprechen", ex: "We ... the new rules in class." },
+        { en: "communicate", de: "(mit jm.) kommunizieren, sich verständigen (communicate with sb.)", ex: "Hannah and our class ... by video call." },
+        { en: "suggest", de: "vorschlagen", ex: "Ms. Alvarez ... writing a letter to the class." },
+        { en: "dream", de: "träumen (von) (dream about sth.)", ex: "I ... about becoming a journalist." },
+        { en: "improve", de: "verbessern", ex: "You can ... your English by reading more." },
+        { en: "give up", de: "aufgeben", ex: "Never ... trying!" },
+        { en: "keep", de: "(immer wieder) weitermachen (keep doing sth.)", ex: "Tyler ... losing his locker key." },
+        { en: "advantage", de: "Vorteil", ex: "Speaking two languages is an ... ." },
+        { en: "community service", de: "gemeinnützige Arbeit", ex: "Some students do ... after school." },
+        { en: "avoid", de: "vermeiden", ex: "Hannah ... talking about her first day." },
+        { en: "smoke", de: "rauchen", ex: "People are not allowed to ... on school grounds." }
+      ]
     }
   ];
   var vtSetName = 'nyc', vtChosen = false;
@@ -5802,6 +5851,37 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
     var box = document.getElementById('hp3List');
     var lessons = window.__vtHallPass || [];
     var l = null; for(var i=0;i<lessons.length;i++){ if(lessons[i].id==='hp-3') l = lessons[i]; }
+    if(!l || !box) return;
+    var t = document.createElement('table'); t.className = 'hp-table';
+    t.innerHTML = '<thead><tr><th>English</th><th>Deutsch</th><th class="ex">Example</th></tr></thead>';
+    var tb = document.createElement('tbody');
+    l.words.forEach(function(w){
+      var tr = document.createElement('tr');
+      var a = document.createElement('td'); a.textContent = w.en;
+      var b = document.createElement('td'); b.textContent = w.de;
+      var c = document.createElement('td'); c.className = 'ex'; c.textContent = w.ex.replace('...', '____');
+      tr.appendChild(a); tr.appendChild(b); tr.appendChild(c); tb.appendChild(tr);
+    });
+    t.appendChild(tb); box.innerHTML = ''; box.appendChild(t);
+  }
+  renderList();
+})();
+</script>
+<script>
+(function(){
+  var root = document.getElementById('epanel-hp4');
+  if(!root) return;
+  function $$(s){ return Array.prototype.slice.call(root.querySelectorAll(s)); }
+  var ob = document.getElementById('hp4OutlookBtn');
+  if(ob) ob.addEventListener('click', function(){
+    var o = document.getElementById('hp4Outlook'), open = o.hidden;
+    o.hidden = !open; ob.setAttribute('aria-expanded', String(open));
+    document.getElementById('hp4OutlookChev').innerHTML = open ? '&#9652;' : '&#9662;';
+  });
+  function renderList(){
+    var box = document.getElementById('hp4List');
+    var lessons = window.__vtHallPass || [];
+    var l = null; for(var i=0;i<lessons.length;i++){ if(lessons[i].id==='hp-4') l = lessons[i]; }
     if(!l || !box) return;
     var t = document.createElement('table'); t.className = 'hp-table';
     t.innerHTML = '<thead><tr><th>English</th><th>Deutsch</th><th class="ex">Example</th></tr></thead>';
