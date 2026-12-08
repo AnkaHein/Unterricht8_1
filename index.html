@@ -1,5 +1,10 @@
 <!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#006364"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}#site-en .en-notice{display:flex;align-items:center;gap:14px;margin:0 0 18px;padding:14px 18px;border-radius:16px;background:#e3f4f1;border:1.5px solid #0f8b7e;color:#0b2a26}
+#site-de .en-notice{display:flex;align-items:center;gap:14px;margin:0 0 18px;padding:14px 18px;border-radius:16px;background:#e3f4f1;border:1.5px solid #0f8b7e;color:#0b2a26}
+.en-notice[hidden]{display:none !important}
+#site-de .en-notice-ico{font-size:1.6rem;line-height:1}
+#site-de .en-notice b{display:block;font-size:1.05rem;color:#00574f}
+#site-de .en-notice span:not(.en-notice-ico){display:block;font-size:.98rem;color:#12332f;margin-top:2px}
 #site-en .en-notice-ico{font-size:1.6rem;line-height:1}
 #site-en .en-notice b{display:block;font-size:1.05rem;color:#00574f}
 #site-en .en-notice span:not(.en-notice-ico){display:block;font-size:.98rem;color:#12332f;margin-top:2px}
@@ -370,6 +375,61 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
 #site-de .exp-quiz .fb{margin:12px 0 0;font-weight:700}
 #site-de .exp-quiz .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 #site-de .exp-quiz ul{margin:8px 0 0;padding-left:20px}
+/* ===== Escape Room Wiederholung (Expressionismus) ===== */
+#site-de .esc-locks{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px}
+#site-de .esc-lockwrap{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.78rem;color:var(--text-muted)}
+#site-de .esc-lock{width:46px;height:46px;color:var(--text-muted);opacity:.55}
+#site-de .esc-lock.open{color:var(--good);opacity:1}
+#site-de .esc-lock.cur{color:var(--red);opacity:1;filter:drop-shadow(0 0 7px rgba(200,16,46,.65));animation:escPulse 1.6s ease-in-out infinite}
+@keyframes escPulse{50%{filter:drop-shadow(0 0 14px rgba(200,16,46,.95))}}
+@media (prefers-reduced-motion:reduce){#site-de .esc-lock.cur{animation:none}}
+#site-de .esc-words{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;min-height:34px;margin:8px 0 0}
+#site-de .esc-wordchip{font-family:var(--display);font-weight:700;letter-spacing:.08em;background:#f4e8c8;color:#2b2113;border:1px solid #b8a06a;border-radius:6px;padding:4px 10px;transform:rotate(-1.5deg);box-shadow:0 2px 4px rgba(0,0,0,.25)}
+#site-de .esc-wordchip:nth-child(even){transform:rotate(1.5deg)}
+#site-de .esc-stage{margin-top:14px;border-radius:18px;padding:18px 14px 20px;color:#f3ead7;background:linear-gradient(160deg,#2a2a2e 0%,#3b2a2c 55%,#5a1f26 100%);background-size:cover;background-position:center;box-shadow:var(--shadow)}
+#site-de .esc-stage[data-room="2"]{background-image:linear-gradient(160deg,#26292d 0%,#34302c 55%,#6a2a22 100%)}
+#site-de .esc-stage[data-room="3"]{background-image:linear-gradient(160deg,#2b2a26 0%,#3d3829 55%,#5b4a22 100%)}
+#site-de .esc-stage[data-room="4"]{background-image:linear-gradient(160deg,#222428 0%,#2f2d33 55%,#4c2030 100%)}
+#site-de .esc-stage[data-room="5"]{background-image:linear-gradient(160deg,#1f2124 0%,#2c2527 55%,#7a1c24 100%)}
+#site-de .esc-stage.hasimg{background-blend-mode:normal}
+#site-de .esc-roomname{font-family:var(--display);font-size:1.15rem;margin:0 0 12px;text-align:center;color:#f3ead7;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+#site-de .esc-roomname small{display:block;color:#f3ead7;font-family:var(--body);font-size:.82rem;opacity:.85;letter-spacing:.06em;text-transform:uppercase}
+#site-de .esc-card{background:#f4e8c8;color:#2b2113;border:1px solid #c9b27a;border-radius:6px;padding:18px 16px;max-width:640px;margin:0 auto;box-shadow:0 6px 18px rgba(0,0,0,.45);background-image:radial-gradient(rgba(120,90,30,.08) 1px,transparent 1px);background-size:6px 6px}
+#site-de .esc-count{font-size:.85rem;color:#6b5a38;margin:0 0 6px}
+#site-de .esc-q{font-size:1.2rem;font-weight:700;line-height:1.4;margin:0 0 14px}
+#site-de .esc-opts{display:grid;gap:10px}
+#site-de .esc-opt{font:inherit;font-size:1.05rem;line-height:1.4;text-align:left;min-height:52px;background:#fffaf0;color:#2b2113;border:2px solid #b8a06a;border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start}
+#site-de .esc-opt .bu{font-weight:700;color:#7a1c24;min-width:1.2em}
+#site-de .esc-opt:hover:not(:disabled){border-color:#7a1c24}
+#site-de .esc-opt.grau{background:#d8d2c3;color:#8a8372;border-color:#bdb6a3;text-decoration:line-through;cursor:default}
+#site-de .esc-opt.ok{background:#dff1e2;border-color:#1f7a3a;color:#12331c;cursor:default}
+#site-de .esc-opt.ok .bu::before{content:"\2713\00a0";color:#1f7a3a}
+#site-de .esc-fb{min-height:1.5em;margin:12px 0 0;font-weight:700}
+#site-de .esc-fb.no{color:#8f1d14}
+#site-de .esc-fb.yes{color:#1f6a34}
+#site-de .esc-btn{font:inherit;font-weight:700;font-size:1.05rem;background:var(--teal);color:var(--on-teal);border:0;border-radius:12px;padding:12px 22px;cursor:pointer;min-height:48px}
+#site-de .esc-btn.alt{background:transparent;color:var(--text);border:2px solid var(--border)}
+#site-de .esc-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;justify-content:center}
+#site-de .esc-bigl{display:grid;justify-items:center;gap:12px;text-align:center}
+#site-de .esc-bigl svg{width:104px;height:104px;color:#f3ead7}
+#site-de .esc-bigl .shackle{transition:transform .8s ease;transform-origin:16px 11px}
+#site-de .esc-bigl.open svg{color:#9ee0b0}
+#site-de .esc-hint{font-size:.85rem;color:#6b5a38;margin:0}
+#site-de .esc-hintword{font-family:var(--display);font-size:1.9rem;font-weight:700;letter-spacing:.14em;margin:0}
+#site-de .esc-koffer{width:150px;height:auto;color:#f3ead7}
+#site-de .esc-code{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:8px 0}
+#site-de .esc-code .esc-wordchip{font-size:1.25rem;padding:8px 14px}
+#site-de .esc-res{max-width:640px;margin:0 auto;display:grid;gap:12px;text-align:left}
+#site-de .esc-bar{display:grid;gap:3px}
+#site-de .esc-bar .t{font-weight:700}
+#site-de .esc-bar .tr{background:#e1d6b3;border-radius:8px;height:18px;overflow:hidden;border:1px solid #c9b27a}
+#site-de .esc-bar .fl{height:100%;background:#1f7a3a}
+#site-de .esc-bar.b2 .fl{background:#c58a12}
+#site-de .esc-bar.b3 .fl{background:#a83232}
+#site-de .esc-satz{font-weight:700;font-size:1.1rem;margin:4px 0}
+#site-de .esc-res ul{margin:4px 0 0;padding-left:20px}
+@media (max-width:480px){#site-de .esc-stage{padding:14px 8px 16px}#site-de .esc-card{padding:14px 12px}}
+#exp-escape-kachel[hidden]{display:none !important}
 
 /* ===== Englisch ===== */
 .nd-list{list-style:none;margin:0 auto;padding:0 0 0 22px;max-width:640px;border-left:3px solid var(--teal);display:grid;gap:14px}
@@ -1458,6 +1518,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   <div id="site-de" hidden>
     <div class="wrap">
   <section class="panel" id="dpanel-start" role="tabpanel">
+    <div class="en-notice" role="note" data-bis="2027-01-07"><span class="en-notice-ico" aria-hidden="true">&#128226;</span><div><b>Test am Donnerstag, 07.01.2027</b><span>Über die Merkmale des Expressionismus. Üben kannst du unter „Expressionismus“ bei „Übung zu den Merkmalen“.</span></div></div>
     <div class="hub-grid"><button class="hub-tile" data-goto="aufgaben"><span class="hub-ico"><img src="images/tile-de-aufgaben_1.png" alt="" onerror="this.onerror=null;this.src='assets/b22f8b6625.jpg'"></span><span class="hub-txt"><b>Ablauf der Einheit Expressionismus</b><span>Unser Weg durch die Einheit – mit allen Terminen.</span></span></button><button class="hub-tile" data-goto="expressionismus"><span class="hub-ico"><img src="images/tile-de-expressionismus_1.png" alt="" onerror="this.onerror=null;this.parentNode.innerHTML=this.dataset.fb" data-fb='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c-5 0-9 3.6-9 8 0 2.6 2 4 4 4h1.5a1.5 1.5 0 0 1 1 2.6c-.6.7-.2 2.400 1.500 2.400 5 0 9-3.600 9-8.500C20 6 16.500 3 12 3Z"/></svg>'></span><span class="hub-txt"><b>Expressionismus</b><span>Texte, Bilder und Merkmale aus unserer Einheit „Aufbruch und Untergang“.</span></span></button><a class="hub-tile" id="koffer-kachel" href="koffer/index.html" style="text-decoration:none;color:inherit"><span class="hub-ico"><img src="images/tile-de-koffer_1.png" alt="" onerror="this.onerror=null;this.src='koffer/images/koffer-zu.png'"></span><span class="hub-txt"><b>Der Koffer von 1914</b><span>Escape Room &ndash; Löse die Rätsel und öffne den Koffer!</span></span></a><button class="hub-tile" data-goto="klassenarbeiten"><span class="hub-ico"><img src="assets/b05a8353ef.jpg" alt=""></span><span class="hub-txt"><b>Klassenarbeiten</b><span>Termine und Themen deiner Klassenarbeiten.</span></span></button><button class="hub-tile" data-goto="printmedien"><span class="hub-ico"><img src="images/tile-de-printmedien_1.png" alt="" onerror="this.onerror=null;this.parentNode.innerHTML=this.dataset.fb" data-fb='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5Z"/><path d="M19 9h2v8a2 2 0 0 1-2 2M7 9h8M7 12h8M7 15h5"/></svg>'></span><span class="hub-txt"><b>Printmedien</b><span>Textsorten, Textsorten-Check, Beispiele und Übungen zum Test.</span></span></button></div>
   </section>
   <section class="panel" id="dpanel-printmedien" role="tabpanel" hidden>
@@ -2283,6 +2344,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
       <button class="hub-tile" data-goto="exp-merkmale"><span class="hub-ico"><img src="images/tile-exp-merkmale.png" alt=""></span><span class="hub-txt"><b>Merkmale des Expressionismus</b><span>Unser Poster mit den Merkmalen, die wir schon gesammelt haben.</span></span></button>
       <button class="hub-tile" data-goto="exp-uebung"><span class="hub-ico"><img src="images/tile-exp-uebung.png" alt=""></span><span class="hub-txt"><b>Übung zu den Merkmalen des Expressionismus</b><span>Übe für den Test. Es kommen immer mehr Aufgaben dazu.</span></span></button>
       <button class="hub-tile" data-goto="exp-gedicht"><span class="hub-ico"><img src="images/tile-exp-gedicht.png" alt=""></span><span class="hub-txt"><b>Gedichtinterpretation</b><span>Wie interpretiert man ein Gedicht? Hier kommt nach und nach alles dazu.</span></span></button>
+      <button class="hub-tile" id="exp-escape-kachel" data-goto="exp-escape" hidden><span class="hub-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M12 15v2.5M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span class="hub-txt"><b>Der Koffer von 1914: Wiederholung</b><span>Escape Room: Öffne fünf Schlösser und wiederhole, was wir gelernt haben.</span></span></button>
     </div>
   </section>
   <section class="panel" id="dpanel-exp-merkmale" role="tabpanel" hidden>
@@ -2296,6 +2358,12 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
     <h2>Übung zu den Merkmalen des Expressionismus</h2>
     <p class="lede">So bereitest du dich auf den Test über die Merkmale vor (Do 07.01.2027). Hier stehen nur Aufgaben zu Merkmalen, die wir schon besprochen haben. Du kannst so oft üben, wie du möchtest.</p>
     <div class="card exp-quiz" id="exp-quiz"></div>
+  </section>
+  <section class="panel" id="dpanel-exp-escape" role="tabpanel" hidden>
+    <span class="eyebrow">Expressionismus</span>
+    <h2>Der Koffer von 1914: Wiederholung</h2>
+    <p class="lede">Fünf Räume, fünf Schlösser. In jedem Raum musst du vier Fragen richtig beantworten, dann geht das Schloss auf. Wenn alle Schlösser offen sind, öffnet sich der Koffer. Du kannst es so oft versuchen, wie du möchtest.</p>
+    <div id="esc-app"></div>
   </section>
   <section class="panel" id="dpanel-exp-gedicht" role="tabpanel" hidden>
     <span class="eyebrow">Expressionismus</span>
@@ -2313,7 +2381,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         <div class="eyebrow">English</div>
         <h2>Across the USA</h2>
       </div>
-      <div class="en-notice" role="note"><span class="en-notice-ico" aria-hidden="true">&#128226;</span><div><b>Repetition on Monday, 30th November</b><span>Vocabulary Hall Pass &ndash; 2nd Lesson</span></div></div>
+      <div class="en-notice" role="note" data-bis="2027-01-18"><span class="en-notice-ico" aria-hidden="true">&#128226;</span><div><b>Klassenarbeit on Monday, 18th January 2027</b><span>Topic: American High School</span></div></div>
       <div class="hub-grid"><button class="hub-tile hub-tile-now" data-goto="current"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>Our current chapter: Hall Pass</b><span>Dates, tasks, lessons and the vocabulary trainer &ndash; start here!</span></span></button><button class="hub-tile" data-goto="klassenarbeiten"><span class="hub-ico"><img src="images/tile-klassenarbeiten.png" alt=""></span><span class="hub-txt"><b>Klassenarbeiten</b><span>The dates of your tests</span></span></button><button class="hub-tile" data-goto="exercises"><span class="hub-ico"><img src="images/tile-uebungen.png" alt=""></span><span class="hub-txt"><b>Exercises &ndash; Just for &ldquo;fun&rdquo;</b><span>Tenses, dictionary and escape rooms</span></span></button></div>
     </section>
   </div>
@@ -2325,9 +2393,56 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         <p>Surviving Boston West High School &ndash; everything you need right now.</p>
       </div>
       <h3 class="hub-sub">Our lessons</h3>
-      <div class="hub-grid"><button class="hub-tile" data-goto="hp1"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>1st Lesson</b><span>Listening: Hannah's first message from Boston</span><span class="hub-date">November 10th, 2026</span></span></button><button class="hub-tile" data-goto="hp2"><span class="hub-ico"><img src="images/tile-hp2.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>2nd Lesson</b><span>Reading: The Boston West student handbook</span><span class="hub-date">November 23rd, 2026</span></span></button><button class="hub-tile" data-goto="hp3"><span class="hub-ico"><img src="images/tile-hp3.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>3rd Lesson</b><span>Reading: A freshman's first week</span><span class="hub-date">November 26th, 2026</span></span></button><button class="hub-tile" data-goto="hp4"><span class="hub-ico"><img src="images/tile-hp4.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>4th Lesson</b><span>Grammar: Hannah's likes and dislikes</span><span class="hub-date">November 30th, 2026</span></span></button><button class="hub-tile" data-goto="hp5"><span class="hub-ico"><img src="images/tile-hp5.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>5th Lesson</b><span>Grammar: Hannah's letter to our class</span><span class="hub-date">December 1st, 2026</span></span></button></div>
+      <div class="hub-grid"><button class="hub-tile" data-goto="hp1"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>1st Lesson</b><span>Listening: Hannah's first message from Boston</span><span class="hub-date">November 10th, 2026</span></span></button><button class="hub-tile" data-goto="hp2"><span class="hub-ico"><img src="images/tile-hp2.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>2nd Lesson</b><span>Reading: The Boston West student handbook</span><span class="hub-date">November 23rd, 2026</span></span></button><button class="hub-tile" data-goto="hp3"><span class="hub-ico"><img src="images/tile-hp3.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>3rd Lesson</b><span>Reading: A freshman's first week</span><span class="hub-date">November 26th, 2026</span></span></button><button class="hub-tile" data-goto="hp4"><span class="hub-ico"><img src="images/tile-hp4.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>4th Lesson</b><span>Grammar: Hannah's likes and dislikes</span><span class="hub-date">November 30th, 2026</span></span></button><button class="hub-tile" data-goto="hp5"><span class="hub-ico"><img src="images/tile-hp5.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp1.png'"></span><span class="hub-txt"><b>5th Lesson</b><span>Grammar: Hannah's letter to our class</span><span class="hub-date">December 1st, 2026</span></span></button><button class="hub-tile" data-goto="hp6"><span class="hub-ico"><img src="images/tile-hp6.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp5.png'"></span><span class="hub-txt"><b>6th Lesson</b><span>Practice: exercises and new words for your letter</span><span class="hub-date">December 7th, 2026</span></span></button><button class="hub-tile" data-goto="hp7"><span class="hub-ico"><img src="images/tile-hp7.png" alt="" onerror="this.onerror=null;this.src='images/tile-hp5.png'"></span><span class="hub-txt"><b>7th Lesson</b><span>Writing: A letter to Hannah</span><span class="hub-date">December 8th, 2026</span></span></button></div>
       <h3 class="hub-sub">Practise the words</h3>
       <div class="hub-grid"><button class="hub-tile" data-goto="vokabeln" data-vtset="hp"><span class="hub-ico"><img src="images/tile-vokabeln-hp.png" alt="" onerror="this.onerror=null;this.src='images/tile-vokabeln.png'"></span><span class="hub-txt"><b>Vocabulary Trainer Hall Pass</b><span>New words after every lesson &ndash; flashcards &amp; quiz</span></span></button></div>
+    </section>
+  </div>
+  <div class="panel" id="epanel-hp6">
+    <section class="hp1 hp6">
+      <div class="section-head">
+        <div class="eyebrow">Hall Pass &middot; December 7th, 2026</div>
+        <h2>6th Lesson &middot; Practice</h2>
+        <p class="hp-bigq">Check your exercises. Then learn the words you need for your letter to Hannah.</p>
+      </div>
+      <h2 class="hp-h">Vocabulary</h2>
+      <p class="hp-lead">15 words for the letter. Read them here, then practise in the Vocabulary Trainer. These words are not in a vocabulary test.</p>
+      <div id="hp6List"></div>
+      <p><button class="hp-btn primary" type="button" data-goto="vokabeln" data-vtset="hp">Open the Vocabulary Trainer &rarr;</button></p>
+    </section>
+  </div>
+  <div class="panel" id="epanel-hp7">
+    <section class="hp1 hp7">
+      <div class="section-head">
+        <div class="eyebrow">Hall Pass &middot; December 8th, 2026</div>
+        <h2>7th Lesson &middot; Writing</h2>
+        <p class="hp-bigq">A letter to Hannah</p>
+      </div>
+      <p class="hp-lead">Hannah has asked you: &ldquo;How is your school different from Boston West?&rdquo; Write her a letter. Tell her about your school, the ESZ Bad D&uuml;ben. About 100 words.</p>
+
+      <h2 class="hp-h">Your letter must have</h2>
+      <ol class="hp-tips">
+        <li>&ldquo;Dear Hannah,&rdquo; at the beginning and &ldquo;Sincerely,&rdquo; and your name at the end.</li>
+        <li>Two differences between your school and Boston West.</li>
+        <li>One thing that is the same.</li>
+        <li>Three sentences with a verb + -ing (for example: I enjoy &hellip;, I'm good at &hellip;, I'm looking forward to &hellip;).</li>
+        <li>Three new words from our vocabulary list.</li>
+        <li>Linking words: so, for example, as a result, to sum up.</li>
+      </ol>
+
+      <h2 class="hp-h">Plan first (3 minutes)</h2>
+      <p class="hp-lead">Make two columns: &ldquo;My school (ESZ)&rdquo; and &ldquo;Boston West&rdquo;. Write three notes in each column.</p>
+
+      <h2 class="hp-h">Phrase box</h2>
+      <p class="hp-lead">To start with, &hellip; &middot; In my school we &hellip; &middot; At Boston West students &hellip; &middot; In some ways &hellip; &middot; For example, &hellip; &middot; so that &hellip; &middot; during the break &middot; while we &hellip; &middot; The school spirit is &hellip; &middot; Our teachers are &hellip; &middot; The lessons are tough &hellip; &middot; the whole day &middot; I'm interested in &hellip;-ing &middot; I'm good at &hellip;-ing &middot; I'm looking forward to &hellip;-ing &middot; I enjoy &hellip;-ing &middot; As a result, &hellip; &middot; To sum up, &hellip; &middot; Please explain &hellip; to me. &middot; Sincerely,</p>
+
+      <h2 class="hp-h">When you are finished</h2>
+      <ol class="hp-tips">
+        <li>Read your letter once more. Underline your -ing forms.</li>
+        <li>Count your words and write the number.</li>
+        <li>Give your letter to your partner. They fill in the Partner check.</li>
+        <li>Hand in the letter and the Partner check together.</li>
+      </ol>
     </section>
   </div>
   <div class="panel" id="epanel-klassenarbeiten">
@@ -3370,7 +3485,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   </div>
 </main>
 
-<footer class="foot">Klasse 8.1 &middot; Evangelisches Schulzentrum Bad D&uuml;ben &middot; wird laufend erg&auml;nzt<span style="display:block;text-align:right;margin-top:6px;font-size:12px;">Stand: 28.11.2026</span></footer>
+<footer class="foot">Klasse 8.1 &middot; Evangelisches Schulzentrum Bad D&uuml;ben &middot; wird laufend erg&auml;nzt<span style="display:block;text-align:right;margin-top:6px;font-size:12px;">Stand: 08.12.2026</span></footer>
 
 <script>
 (function(){
@@ -3379,13 +3494,13 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   var home=$("view-home"), de=$("site-de"), en=$("site-en"), back=$("backBtn"), backLabel=$("backLabel");
   var EN_PARENT={current:"start",klassenarbeiten:"start",chapters:"start",exercises:"start",
     leistung:"current",notebook:"current",
-    guide:"chapters",trapped:"chapters",hp1:"current",hp2:"current",hp3:"current",hp4:"current",hp5:"current",
+    guide:"chapters",trapped:"chapters",hp1:"current",hp2:"current",hp3:"current",hp4:"current",hp5:"current",hp6:"current",hp7:"current",
     tenses:"exercises",audios:"exercises",vokabeln:"exercises",searchwords:"exercises",escaperooms:"exercises",escaperoom:"escaperooms",
     "tenses-overviews":"tenses","tenses-exercises":"tenses","tense-present":"tenses-exercises","tense-past":"tenses-exercises","tense-will":"tenses-exercises","tense-would":"tenses-exercises"};
   window.__EN_PARENT=EN_PARENT;
   var EN_NAME={start:"Englisch",current:"Hall Pass",klassenarbeiten:"Klassenarbeiten",chapters:"Earlier chapters",exercises:"Exercises",escaperooms:"Escape Rooms",tenses:"Tenses","tenses-exercises":"Exercises"};
   var DE_PARENT={textsorten:"printmedien",textsortencheck:"printmedien",beispiele:"printmedien",testuebung:"printmedien",unterrichtsstunden:"printmedien",checkliste:"printmedien",
-    zeitformen:"unterrichtsstunden",bindewoerter:"unterrichtsstunden",komma:"unterrichtsstunden",reportage:"unterrichtsstunden",interview:"unterrichtsstunden",faktmeinung:"unterrichtsstunden",kommentar:"unterrichtsstunden","exp-merkmale":"expressionismus","exp-uebung":"expressionismus","exp-gedicht":"expressionismus"};
+    zeitformen:"unterrichtsstunden",bindewoerter:"unterrichtsstunden",komma:"unterrichtsstunden",reportage:"unterrichtsstunden",interview:"unterrichtsstunden",faktmeinung:"unterrichtsstunden",kommentar:"unterrichtsstunden","exp-merkmale":"expressionismus","exp-uebung":"expressionismus","exp-gedicht":"expressionismus","exp-escape":"expressionismus"};
   var DE_NAME={printmedien:"Printmedien",unterrichtsstunden:"Unterrichtsstunden",expressionismus:"Expressionismus"};
   var state={site:"home",name:""};
   function scrollTop(){ try{ window.scrollTo({top:0,behavior:"instant"}); }catch(e){} }
@@ -3454,6 +3569,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
     "exp-merkmale": document.getElementById("dpanel-exp-merkmale"),
     "exp-uebung": document.getElementById("dpanel-exp-uebung"),
     "exp-gedicht": document.getElementById("dpanel-exp-gedicht"),
+    "exp-escape": document.getElementById("dpanel-exp-escape"),
     testuebung: document.getElementById("dpanel-testuebung")
   };
   var US_AREAS = ["zeitformen", "bindewoerter", "komma", "reportage", "interview", "faktmeinung", "kommentar"];
@@ -4751,6 +4867,24 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         { en: "community service", de: "gemeinnützige Arbeit", ex: "Some students do ... after school." },
         { en: "avoid", de: "vermeiden", ex: "Hannah ... talking about her first day." },
         { en: "smoke", de: "rauchen", ex: "People are not allowed to ... on school grounds." }
+      ]
+    },
+    { id: "hp-6", name: "6th Lesson", words: [
+        { en: "To start with, …", de: "Erstens …; Zunächst …", ex: "..., I want to tell you about my school." },
+        { en: "so that", de: "sodass, damit", ex: "I speak slowly ... everybody understands me." },
+        { en: "during", de: "während (vor einem Nomen)", ex: "Please be quiet ... the lesson." },
+        { en: "while", de: "während (vor einem Nebensatz)", ex: "I listen to music ... I walk to school." },
+        { en: "polite", de: "höflich", ex: "Say please and thank you. It is ... ." },
+        { en: "manners (pl)", de: "Manieren", ex: "Good ... are important at school." },
+        { en: "common", de: "häufig; weit verbreitet", ex: "Backpacks are very ... . Everybody has one." },
+        { en: "explain sth. (to sb.)", de: "(jm.) etwas erklären", ex: "Can you ... the rules to me?" },
+        { en: "need to do sth.", de: "etwas tun müssen", ex: "Students ... show a hall pass." },
+        { en: "spirit", de: "Geist, Stimmung (school spirit)", ex: "Spirit Week shows great school ... ." },
+        { en: "smart", de: "schick; schlau, clever", ex: "The students look very ... in their uniforms." },
+        { en: "tough", de: "(knall)hart", ex: "The test was ... . I needed a lot of time." },
+        { en: "the only one", de: "der/die/das Einzige", ex: "I am ... in my class who plays the drums." },
+        { en: "whole", de: "ganze(r, s), gesamte(r, s)", ex: "I was at school the ... day." },
+        { en: "Sincerely, …", de: "Mit freundlichen Grüßen (Briefschluss, AE)", ex: "Dear Hannah, thank you for your letter. ..., Tom" }
       ]
     }
   ];
@@ -6937,6 +7071,264 @@ window.EXPRESSIONISMUS = {
   };
 })();
 
+</script>
+<script>
+(function(){
+  /* Freigabe: auf true setzen, wenn die Kinder den Escape Room sehen sollen (nach Do 10.12.).
+     Zum Testen ohne Freigabe: Seite mit ?vorschau am Ende der Adresse öffnen. */
+  var ESC_FREI = false;
+  var VORSCHAU = false;
+  try { VORSCHAU = /[?&]vorschau/.test(location.search); } catch(e){}
+
+  var ROOMS = [
+    { name: "Das Poster", sub: "Merkmale", word: "DER", qs: [
+      { q: "Aus welcher Zeit stammt der Expressionismus ungefähr?", o: ["1650 bis 1700", "1910 bis 1925", "1960 bis 1980"], c: 1 },
+      { q: "Was passt zu „Aufbruch und Untergang“?", o: ["Erst Hoffnung auf Neues, dann Angst", "Nur Freude über den Frieden", "Nur Langeweile im Alltag", "Ein Ausflug ans Meer"], c: 0 },
+      { q: "Wie sieht die Großstadt in den Gedichten aus?", o: ["gemütlich und ruhig", "laut, kalt und bedrohlich", "bunt wie ein Märchen"], c: 1 },
+      { q: "Wie benutzen Maler die Farbe im Expressionismus?", o: ["Die Farbe zeigt, wie sich etwas anfühlt", "Die Farbe zeigt genau, wie etwas aussieht", "Es werden nur Grautöne benutzt", "Farbe wird nicht benutzt"], c: 0 }
+    ]},
+    { name: "Der Kübelreiter", sub: "Franz Kafka", word: "KRIEG", qs: [
+      { q: "Warum macht sich der Mann auf den Weg?", o: ["Er will Kohle holen, weil er friert", "Er will einkaufen gehen", "Er will zur Schule", "Er will ein Bild malen"], c: 0 },
+      { q: "Womit reitet er?", o: ["mit einem Pferd", "mit einem Auto", "mit einem leeren Kohlenkübel"], c: 2 },
+      { q: "Was sagt die Frau, als er ruft?", o: ["„Komm herein, es ist warm.“", "„Ich höre gar nichts.“", "„Wie schön, dass du da bist.“"], c: 1 },
+      { q: "Welches Merkmal zeigt sich, weil ein Eimer fliegt?", o: ["Starke Zahlen und Tabellen", "Alltagssprache ohne Bilder", "Ein Bericht über echte Ereignisse", "Unwirkliches, Traumhaftes"], c: 3 }
+    ]},
+    { name: "Das Brot", sub: "Wolfgang Borchert", word: "HÖRT", qs: [
+      { q: "Wann spielt „Das Brot“ von Wolfgang Borchert?", o: ["in der Zeit nach dem Zweiten Weltkrieg", "im Mittelalter", "in der Zukunft"], c: 0 },
+      { q: "Was passiert in der Geschichte?", o: ["Eine Frau hört nachts ein Geräusch. Der Mann isst heimlich Brot, und sie tut so, als hätte sie nichts bemerkt.", "Eine Familie feiert ein Fest mit viel Essen.", "Ein Kind verliert seinen Hund."], c: 0 },
+      { q: "Wie ist die Sprache in „Das Brot“?", o: ["Kurze, klare, schlichte Sätze", "Lange, wilde Bilder und Traumwelten", "Nur Reime", "Nur Zahlen"], c: 0 },
+      { q: "Was ist in „Das Brot“ anders als im Kübelreiter?", o: ["Die Not ist überall nur erfunden.", "Alles passiert im Alltag, es gibt keine Traumwelt.", "Es wird geflogen."], c: 1 }
+    ]},
+    { name: "Stramm „Vernichtung“", sub: "August Stramm", word: "NICHT", qs: [
+      { q: "Wie klingt das Gedicht beim Vorlesen?", o: ["leise und fröhlich", "langsam und ruhig", "hart und stampfend"], c: 2 },
+      { q: "Welches Wort steht in jeder Strophe in der letzten Zeile ganz vorne?", o: ["Tausend", "Sommer", "Zucker", "Montag"], c: 0 },
+      { q: "Hat das Gedicht Reime am Zeilenende?", o: ["Ja, alle Zeilen reimen sich.", "Nein, nichts reimt sich.", "Ja, aber nur in der ersten Strophe."], c: 1 },
+      { q: "Wovon handelt das Gedicht?", o: ["vom Krieg", "vom Urlaub am Meer", "von der Ernte auf dem Feld"], c: 0 }
+    ]},
+    { name: "Heym „Der Krieg“", sub: "Georg Heym", word: "AUF", qs: [
+      { q: "Wer ist „er“ in dem Gedicht?", o: ["der Krieg", "der Bäcker", "der Mond"], c: 0 },
+      { q: "Wie ist das Gedicht gebaut?", o: ["3 Strophen mit je 8 Zeilen", "11 Strophen mit je 4 Zeilen", "1 Strophe mit 44 Zeilen"], c: 1 },
+      { q: "Wie wirkt der Satz „Es wird still. Sie sehn sich um. Und keiner weiß.“?", o: ["laut und hektisch", "lustig und leicht", "als würden alle den Atem anhalten"], c: 2 },
+      { q: "Der Krieg „zerdrückt den Mond“ und tanzt auf den Bergen. Wie nennt man das, wenn ein Ding wie ein Mensch handelt?", o: ["Personifikation", "Reim", "Strophe", "Überschrift"], c: 0 }
+    ]}
+  ];
+  var LET = ["A", "B", "C", "D"];
+  var app = null, S = null;
+
+  function el(tag, cls, txt){ var e = document.createElement(tag); if(cls) e.className = cls; if(txt != null) e.textContent = txt; return e; }
+  function lockSvg(open){
+    var ns = "http://www.w3.org/2000/svg";
+    var s = document.createElementNS(ns, "svg");
+    s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("fill", "none"); s.setAttribute("stroke", "currentColor");
+    s.setAttribute("stroke-width", "1.8"); s.setAttribute("stroke-linecap", "round"); s.setAttribute("stroke-linejoin", "round");
+    s.setAttribute("aria-hidden", "true");
+    var b = document.createElementNS(ns, "rect"); b.setAttribute("x", "5"); b.setAttribute("y", "11"); b.setAttribute("width", "14"); b.setAttribute("height", "10"); b.setAttribute("rx", "2");
+    var k = document.createElementNS(ns, "path"); k.setAttribute("d", "M12 15v2.5"); 
+    var sh = document.createElementNS(ns, "path"); sh.setAttribute("class", "shackle");
+    sh.setAttribute("d", open ? "M8 11V7a4 4 0 0 1 7.5-2" : "M8 11V7a4 4 0 0 1 8 0v4");
+    s.appendChild(b); s.appendChild(k); s.appendChild(sh);
+    return s;
+  }
+  function kofferSvg(){
+    var ns = "http://www.w3.org/2000/svg";
+    var s = document.createElementNS(ns, "svg");
+    s.setAttribute("viewBox", "0 0 64 52"); s.setAttribute("class", "esc-koffer"); s.setAttribute("fill", "none"); s.setAttribute("stroke", "currentColor");
+    s.setAttribute("stroke-width", "2.2"); s.setAttribute("stroke-linecap", "round"); s.setAttribute("stroke-linejoin", "round"); s.setAttribute("aria-hidden", "true");
+    [["rect", {x: 6, y: 18, width: 52, height: 30, rx: 3}], ["path", {d: "M22 18v-5a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v5"}], ["path", {d: "M6 31h52"}], ["rect", {x: 28, y: 28, width: 8, height: 7, rx: 1.5}], ["path", {d: "M14 18v30M50 18v30"}]].forEach(function(p){
+      var n = document.createElementNS(ns, p[0]); for(var k in p[1]) n.setAttribute(k, p[1][k]); s.appendChild(n);
+    });
+    return s;
+  }
+  function newState(){
+    var tries = []; ROOMS.forEach(function(r){ tries.push(r.qs.map(function(){ return 0; })); });
+    return { room: 0, qi: 0, phase: "frage", tries: tries, words: [], bad: {} };
+  }
+
+  function bg(stage, n){
+    stage.setAttribute("data-room", String(n + 1));
+    var img = new Image();
+    img.onload = function(){
+      if(stage.getAttribute("data-room") !== String(n + 1)) return;
+      stage.style.backgroundImage = "linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55)),url('images/escape-raum-" + (n + 1) + ".jpg')";
+    };
+    img.src = "images/escape-raum-" + (n + 1) + ".jpg";
+  }
+
+  function render(){
+    if(!app) return;
+    app.innerHTML = "";
+    var locks = el("div", "esc-locks"); locks.setAttribute("role", "img");
+    var done = (S.phase === "ende") ? 5 : S.room + (S.phase === "schloss" ? 0 : 0);
+    locks.setAttribute("aria-label", "Schlösser: " + S.words.length + " von 5 geöffnet");
+    ROOMS.forEach(function(r, i){
+      var w = el("div", "esc-lockwrap");
+      var open = i < S.words.length;
+      var cur = !open && i === S.room && S.phase !== "ende";
+      var sv = lockSvg(open); sv.setAttribute("class", "esc-lock" + (open ? " open" : "") + (cur ? " cur" : ""));
+      w.appendChild(sv); w.appendChild(el("span", null, "Raum " + (i + 1)));
+      locks.appendChild(w);
+    });
+    app.appendChild(locks);
+    var wr = el("div", "esc-words"); wr.setAttribute("aria-label", "Gefundene Wörter");
+    S.words.forEach(function(w){ wr.appendChild(el("span", "esc-wordchip", w)); });
+    app.appendChild(wr);
+
+    var stage = el("div", "esc-stage");
+    app.appendChild(stage);
+    if(S.phase === "ende"){ bg(stage, 4); renderEnde(stage); return; }
+    bg(stage, S.room);
+    var r = ROOMS[S.room];
+    var h = el("h3", "esc-roomname"); h.appendChild(el("small", null, "Raum " + (S.room + 1) + " von 5")); h.appendChild(document.createTextNode(r.name + " · " + r.sub));
+    stage.appendChild(h);
+    if(S.phase === "schloss") renderSchloss(stage, r); else renderFrage(stage, r);
+  }
+
+  function renderFrage(stage, r){
+    var q = r.qs[S.qi];
+    var card = el("div", "esc-card");
+    card.appendChild(el("p", "esc-count", "Frage " + (S.qi + 1) + " von 4"));
+    card.appendChild(el("p", "esc-q", q.q));
+    var opts = el("div", "esc-opts");
+    var fb = el("p", "esc-fb"); fb.setAttribute("aria-live", "polite");
+    var row = el("div", "esc-row"); row.style.justifyContent = "flex-start";
+    var solved = false;
+    q.o.forEach(function(t, i){
+      var b = el("button", "esc-opt"); b.type = "button";
+      b.appendChild(el("span", "bu", LET[i])); b.appendChild(el("span", null, t));
+      b.addEventListener("click", function(){
+        if(solved || b.classList.contains("grau")) return;
+        S.tries[S.room][S.qi]++;
+        if(i === q.c){
+          solved = true; b.classList.add("ok");
+          Array.prototype.forEach.call(opts.children, function(o){ if(o !== b) { o.disabled = true; } });
+          fb.className = "esc-fb yes"; fb.textContent = "Richtig!";
+          setTimeout(function(){
+            var last = S.qi === r.qs.length - 1;
+            var nb = el("button", "esc-btn", last ? "Schloss öffnen" : "Weiter"); nb.type = "button";
+            nb.addEventListener("click", function(){
+              if(last){ S.phase = "schloss"; } else { S.qi++; }
+              render(); try { window.scrollTo({top: app.getBoundingClientRect().top + window.pageYOffset - 10, behavior: "smooth"}); } catch(e){}
+            });
+            row.appendChild(nb); nb.focus();
+          }, 1000);
+        } else {
+          b.classList.add("grau"); b.disabled = true; b.setAttribute("aria-disabled", "true");
+          fb.className = "esc-fb no"; fb.textContent = "Das passt nicht. Lies noch einmal.";
+        }
+      });
+      opts.appendChild(b);
+    });
+    card.appendChild(opts); card.appendChild(fb); card.appendChild(row);
+    stage.appendChild(card);
+  }
+
+  function renderSchloss(stage, r){
+    var card = el("div", "esc-card");
+    var wrap = el("div", "esc-bigl");
+    wrap.style.color = "#2b2113";
+    var sv = lockSvg(false); sv.style.color = "#7a1c24"; wrap.appendChild(sv);
+    var msg = el("p", "esc-q", "Alle vier Antworten stimmen. Das Schloss springt auf …"); msg.style.margin = "0";
+    wrap.appendChild(msg);
+    card.appendChild(wrap); stage.appendChild(card);
+    var last = S.room === ROOMS.length - 1;
+    setTimeout(function(){
+      wrap.classList.add("open"); sv.style.color = "#1f7a3a";
+      var sh = sv.querySelector(".shackle"); if(sh) sh.setAttribute("d", "M8 11V7a4 4 0 0 1 7.5-2");
+      msg.textContent = "Klick! Das Schloss ist offen. Hinter der Tür liegt eine Karte:";
+      wrap.appendChild(el("p", "esc-hint", "Dein Hinweis aus Raum " + (S.room + 1))); 
+      wrap.appendChild(el("p", "esc-hintword", r.word));
+      var b = el("button", "esc-btn", last ? "Koffer öffnen" : "Weiter zu Raum " + (S.room + 2)); b.type = "button";
+      b.addEventListener("click", function(){
+        S.words.push(r.word);
+        if(last){ S.phase = "ende"; } else { S.room++; S.qi = 0; S.phase = "frage"; }
+        render(); try { window.scrollTo({top: app.getBoundingClientRect().top + window.pageYOffset - 10, behavior: "smooth"}); } catch(e){}
+      });
+      wrap.appendChild(b); b.focus();
+    }, 700);
+  }
+
+  function renderEnde(stage){
+    var card = el("div", "esc-card");
+    var top = el("div", "esc-bigl"); top.style.color = "#2b2113"; top.style.marginBottom = "10px";
+    var ko = kofferSvg(); ko.style.color = "#1f7a3a"; top.appendChild(ko);
+    top.appendChild(el("p", "esc-q", "Der Koffer ist offen! Das sind die fünf Wörter, die du gefunden hast:"));
+    var code = el("div", "esc-code"); S.words.forEach(function(w){ code.appendChild(el("span", "esc-wordchip", w)); });
+    top.appendChild(code);
+    card.appendChild(top);
+
+    var n1 = 0, n2 = 0, n3 = 0, mehr = [];
+    S.tries.forEach(function(rt, ri){
+      var cnt = 0;
+      rt.forEach(function(t){ if(t <= 1) n1++; else if(t === 2) n2++; else n3++; if(t > 1) cnt++; });
+      if(cnt) mehr.push(ROOMS[ri].name + " (" + cnt + (cnt === 1 ? " Frage" : " Fragen") + ")");
+    });
+    var res = el("div", "esc-res");
+    res.appendChild(el("h4", null, "Deine Auswertung")); res.lastChild.style.margin = "0";
+    [[n1, "Beim ersten Mal", "b1"], [n2, "Beim zweiten Versuch", "b2"], [n3, "Erst ab dem dritten Versuch", "b3"]].forEach(function(x){
+      var bar = el("div", "esc-bar " + x[2]);
+      bar.appendChild(el("span", "t", x[1] + ": " + x[0] + " von 20"));
+      var tr = el("div", "tr"); var fl = el("div", "fl"); fl.style.width = (x[0] / 20 * 100) + "%"; tr.appendChild(fl); bar.appendChild(tr);
+      res.appendChild(bar);
+    });
+    var satz = n1 >= 16 ? "Stark! Du kennst die Einheit." : (n1 >= 10 ? "Gut. Schau dir die Fragen mit mehr Versuchen noch einmal an." : "Nicht schlimm. Wiederhole mit dem Poster und versuche es nochmal.");
+    res.appendChild(el("p", "esc-satz", satz));
+    if(mehr.length){
+      res.appendChild(el("p", null, "Hier hast du mehr als einen Versuch gebraucht:")); res.lastChild.style.margin = "4px 0 0";
+      var ul = el("ul"); mehr.forEach(function(m){ ul.appendChild(el("li", null, m)); }); res.appendChild(ul);
+    }
+    card.appendChild(res);
+    var row = el("div", "esc-row");
+    var again = el("button", "esc-btn", "Nochmal spielen"); again.type = "button";
+    again.addEventListener("click", function(){ S = newState(); render(); });
+    row.appendChild(again); card.appendChild(row);
+    stage.appendChild(card);
+  }
+
+  function escStart(){
+    app = document.getElementById("esc-app");
+    if(!app) return;
+    if(!(ESC_FREI || VORSCHAU)){ app.innerHTML = ""; app.appendChild(el("p", null, "Dieser Escape Room ist noch nicht freigeschaltet.")); return; }
+    if(!S) S = newState();
+    render();
+  }
+
+  var prev = window.__expShow;
+  window.__expShow = function(name){
+    if(prev) prev(name);
+    if(name === "expressionismus"){
+      var t = document.getElementById("exp-escape-kachel");
+      if(t) t.hidden = !(ESC_FREI || VORSCHAU);
+    }
+    if(name === "exp-escape") escStart();
+  };
+})();
+</script>
+<script>
+(function(){
+  var box = document.getElementById('hp6List');
+  if(box){
+    var l = null, ls = window.__vtHallPass || [];
+    for(var i = 0; i < ls.length; i++){ if(ls[i].id === 'hp-6') l = ls[i]; }
+    if(l){
+      var t = document.createElement('table'); t.className = 'hp-table';
+      t.innerHTML = '<thead><tr><th>English</th><th>Deutsch</th><th class="ex">Example</th></tr></thead>';
+      var tb = document.createElement('tbody');
+      l.words.forEach(function(w){
+        var tr = document.createElement('tr');
+        var a = document.createElement('td'); a.textContent = w.en;
+        var b = document.createElement('td'); b.textContent = w.de;
+        var c = document.createElement('td'); c.className = 'ex'; c.textContent = w.ex.replace('...', '____');
+        tr.appendChild(a); tr.appendChild(b); tr.appendChild(c); tb.appendChild(tr);
+      });
+      t.appendChild(tb); box.innerHTML = ''; box.appendChild(t);
+    }
+  }
+  /* Hinweise mit data-bis (Datum JJJJ-MM-TT) verschwinden nach diesem Tag */
+  try {
+    var d = new Date(), h = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    Array.prototype.forEach.call(document.querySelectorAll('.en-notice[data-bis]'), function(n){ if(h > n.getAttribute('data-bis')) n.hidden = true; });
+  } catch(e){}
+})();
 </script>
 </body></html>
 
