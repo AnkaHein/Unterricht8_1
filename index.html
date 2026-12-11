@@ -429,6 +429,51 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
 #site-de .esc-satz{font-weight:700;font-size:1.1rem;margin:4px 0}
 #site-de .esc-res ul{margin:4px 0 0;padding-left:20px}
 @media (max-width:480px){#site-de .esc-stage{padding:14px 8px 16px}#site-de .esc-card{padding:14px 12px}}
+/* ===== Test-Training Merkmale ===== */
+#exp-training-kachel[hidden]{display:none !important}
+#site-de .tt-modes{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+#site-de .tt-chip{font:inherit;font-weight:700;background:var(--surface);color:var(--text);border:2px solid var(--border);border-radius:999px;padding:8px 16px;cursor:pointer;min-height:44px}
+#site-de .tt-chip[aria-pressed="true"]{background:var(--teal);color:var(--on-teal);border-color:var(--teal)}
+#site-de .tt-cards{display:grid;gap:14px;margin:14px 0}
+#site-de .tt-card{background:var(--surface);border:2px solid var(--text);border-radius:14px;padding:16px 18px;display:grid;gap:8px;box-shadow:var(--shadow)}
+#site-de .tt-card h3{font-family:var(--display);margin:0;font-size:1.25rem;color:var(--teal-deep)}
+#site-de .tt-card p{margin:0;line-height:1.5}
+#site-de .tt-card .cnt{font-size:.9rem;color:var(--text-muted)}
+#site-de .tt-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+#site-de .tt-btn{font:inherit;font-weight:700;background:var(--teal);color:var(--on-teal);border:0;border-radius:12px;padding:12px 20px;cursor:pointer;min-height:48px}
+#site-de .tt-btn.alt{background:transparent;color:var(--text);border:2px solid var(--border)}
+#site-de details.tt-spick{background:var(--surface);border:1px solid var(--border);border-radius:14px;margin:14px 0;overflow:hidden}
+#site-de details.tt-spick>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--teal-deep)}
+#site-de details.tt-spick ol{margin:0;padding:0 18px 14px 36px;display:grid;gap:6px;line-height:1.45}
+#site-de .tt-run{background:var(--surface);border:2px solid var(--text);border-radius:14px;padding:16px;box-shadow:var(--shadow);margin-top:14px}
+#site-de .tt-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.9rem;color:var(--text-muted);margin-bottom:8px}
+#site-de .tt-q{font-size:1.1rem;line-height:1.5;margin:6px 0 12px;font-weight:700}
+#site-de .tt-quelle{font-size:.85rem;color:var(--text-muted);margin:0}
+#site-de .tt-zitat{border-left:4px solid var(--text);padding:6px 12px;margin:6px 0 12px;font-style:italic;line-height:1.5;background:var(--surface-alt);border-radius:0 8px 8px 0}
+#site-de .tt-opts{display:grid;gap:10px}
+#site-de .tt-opt{font:inherit;line-height:1.4;text-align:left;min-height:48px;background:var(--surface-alt);color:var(--text);border:2px solid var(--border);border-radius:12px;padding:11px 14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start}
+#site-de .tt-opt .bu{font-weight:700;min-width:1.3em;color:var(--teal-deep)}
+#site-de .tt-opt:hover:not(:disabled){border-color:var(--teal)}
+#site-de .tt-opt.grau{background:var(--surface);color:var(--text-muted);border-style:dashed;text-decoration:line-through;cursor:default;opacity:.7}
+#site-de .tt-opt.ok{border-color:#2e8b57;background:rgba(46,139,87,.18);cursor:default}
+#site-de .tt-opt.ok .bu::before{content:"\2713\00a0";color:#2e8b57}
+#site-de .tt-fb{margin:12px 0 0;font-weight:700;min-height:1.4em;line-height:1.45}
+#site-de .tt-fb.no{color:var(--bad)}
+#site-de .tt-fb.yes{color:var(--good)}
+#site-de .tt-warum{margin:6px 0 0;font-weight:400;color:var(--text)}
+#site-de .tt-bild{display:block;width:100%;max-width:420px;height:auto;aspect-ratio:1/1;object-fit:cover;margin:0 auto 12px;border:2px solid var(--text);border-radius:8px;background:#fff}
+#site-de .tt-trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:10px}
+#site-de .tt-trio button{padding:0;border:3px solid var(--border);border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+#site-de .tt-trio button img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+#site-de .tt-trio button.grau{opacity:.35;cursor:default}
+#site-de .tt-trio button.ok{border-color:#2e8b57}
+#site-de .tt-area{width:100%;min-height:80px;font:inherit;border:2px solid var(--border);border-radius:10px;padding:10px;background:var(--surface);color:var(--text)}
+#site-de .tt-bar{display:grid;gap:3px;margin:8px 0}
+#site-de .tt-bar .tr{background:var(--surface-alt);border-radius:8px;height:16px;overflow:hidden;border:1px solid var(--border)}
+#site-de .tt-bar .fl{height:100%;background:#2e8b57}
+#site-de .tt-bar.b2 .fl{background:#c58a12}
+#site-de .tt-bar.b3 .fl{background:#a83232}
+#site-de .tt-res ul{margin:6px 0 0;padding-left:20px;display:grid;gap:4px}
 #exp-escape-kachel[hidden]{display:none !important}
 
 /* ===== Englisch ===== */
@@ -2345,6 +2390,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
       <button class="hub-tile" data-goto="exp-uebung"><span class="hub-ico"><img src="images/tile-exp-uebung.png" alt=""></span><span class="hub-txt"><b>Übung zu den Merkmalen des Expressionismus</b><span>Übe für den Test. Es kommen immer mehr Aufgaben dazu.</span></span></button>
       <button class="hub-tile" data-goto="exp-gedicht"><span class="hub-ico"><img src="images/tile-exp-gedicht.png" alt=""></span><span class="hub-txt"><b>Gedichtinterpretation</b><span>Wie interpretiert man ein Gedicht? Hier kommt nach und nach alles dazu.</span></span></button>
       <button class="hub-tile" id="exp-escape-kachel" data-goto="exp-escape" hidden><span class="hub-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M12 15v2.5M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span class="hub-txt"><b>Der Koffer von 1914: Wiederholung</b><span>Escape Room: Öffne fünf Schlösser und wiederhole, was wir gelernt haben.</span></span></button>
+      <button class="hub-tile" id="exp-training-kachel" data-goto="exp-training" hidden><span class="hub-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11"/></svg></span><span class="hub-txt"><b>Test-Training: Merkmale</b><span>Übe genau so, wie du im Test dran kommst: Textstellen, wahr oder falsch, Bilder.</span></span></button>
     </div>
   </section>
   <section class="panel" id="dpanel-exp-merkmale" role="tabpanel" hidden>
@@ -2364,6 +2410,12 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
     <h2>Der Koffer von 1914: Wiederholung</h2>
     <p class="lede">Fünf Räume, fünf Schlösser. In jedem Raum musst du vier Fragen richtig beantworten, dann geht das Schloss auf. Wenn alle Schlösser offen sind, öffnet sich der Koffer. Du kannst es so oft versuchen, wie du möchtest.</p>
     <div id="esc-app"></div>
+  </section>
+  <section class="panel" id="dpanel-exp-training" role="tabpanel" hidden>
+    <span class="eyebrow">Expressionismus</span>
+    <h2>Test-Training: Merkmale des Expressionismus</h2>
+    <p class="lede">Hier übst du genau so, wie du im Test dran kommst: Textstellen zuordnen, wahr oder falsch, Bilder. Die Aufgaben sind anders als im Test. Dein Ergebnis bleibt nur in deinem Browser.</p>
+    <div id="tt-app"></div>
   </section>
   <section class="panel" id="dpanel-exp-gedicht" role="tabpanel" hidden>
     <span class="eyebrow">Expressionismus</span>
@@ -3485,7 +3537,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   </div>
 </main>
 
-<footer class="foot">Klasse 8.1 &middot; Evangelisches Schulzentrum Bad D&uuml;ben &middot; wird laufend erg&auml;nzt<span style="display:block;text-align:right;margin-top:6px;font-size:12px;">Stand: 08.12.2026</span></footer>
+<footer class="foot">Klasse 8.1 &middot; Evangelisches Schulzentrum Bad D&uuml;ben &middot; wird laufend erg&auml;nzt<span style="display:block;text-align:right;margin-top:6px;font-size:12px;">Stand: 11.12.2026</span></footer>
 
 <script>
 (function(){
@@ -3500,7 +3552,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   window.__EN_PARENT=EN_PARENT;
   var EN_NAME={start:"Englisch",current:"Hall Pass",klassenarbeiten:"Klassenarbeiten",chapters:"Earlier chapters",exercises:"Exercises",escaperooms:"Escape Rooms",tenses:"Tenses","tenses-exercises":"Exercises"};
   var DE_PARENT={textsorten:"printmedien",textsortencheck:"printmedien",beispiele:"printmedien",testuebung:"printmedien",unterrichtsstunden:"printmedien",checkliste:"printmedien",
-    zeitformen:"unterrichtsstunden",bindewoerter:"unterrichtsstunden",komma:"unterrichtsstunden",reportage:"unterrichtsstunden",interview:"unterrichtsstunden",faktmeinung:"unterrichtsstunden",kommentar:"unterrichtsstunden","exp-merkmale":"expressionismus","exp-uebung":"expressionismus","exp-gedicht":"expressionismus","exp-escape":"expressionismus"};
+    zeitformen:"unterrichtsstunden",bindewoerter:"unterrichtsstunden",komma:"unterrichtsstunden",reportage:"unterrichtsstunden",interview:"unterrichtsstunden",faktmeinung:"unterrichtsstunden",kommentar:"unterrichtsstunden","exp-merkmale":"expressionismus","exp-uebung":"expressionismus","exp-gedicht":"expressionismus","exp-escape":"expressionismus","exp-training":"expressionismus"};
   var DE_NAME={printmedien:"Printmedien",unterrichtsstunden:"Unterrichtsstunden",expressionismus:"Expressionismus"};
   var state={site:"home",name:""};
   function scrollTop(){ try{ window.scrollTo({top:0,behavior:"instant"}); }catch(e){} }
@@ -3570,6 +3622,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
     "exp-uebung": document.getElementById("dpanel-exp-uebung"),
     "exp-gedicht": document.getElementById("dpanel-exp-gedicht"),
     "exp-escape": document.getElementById("dpanel-exp-escape"),
+    "exp-training": document.getElementById("dpanel-exp-training"),
     testuebung: document.getElementById("dpanel-testuebung")
   };
   var US_AREAS = ["zeitformen", "bindewoerter", "komma", "reportage", "interview", "faktmeinung", "kommentar"];
@@ -7328,6 +7381,314 @@ window.EXPRESSIONISMUS = {
     var d = new Date(), h = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
     Array.prototype.forEach.call(document.querySelectorAll('.en-notice[data-bis]'), function(n){ if(h > n.getAttribute('data-bis')) n.hidden = true; });
   } catch(e){}
+})();
+</script>
+<script>
+window.TESTTRAINING = {"merkmale": {"1": "Die Zeit: ungefähr 1910 bis 1925, vor und im Ersten Weltkrieg.", "2": "Aufbruch und Untergang: erst Hoffnung auf etwas Neues, dann Angst.", "3": "Die Epochengrenze: nach 1945 klingt es anders (Borchert).", "4": "Die Großstadt: laut, kalt, anonym.", "5": "Krieg und Weltuntergang.", "6": "Angst, Einsamkeit, Verzweiflung, Ohnmacht („niemand hört mich“).", "7": "Dinge handeln wie Menschen.", "8": "Starke Bilder und Vergleiche.", "9": "Kurze, abgehackte Sätze und Ausrufe.", "10": "Unwirkliches, Traumhaftes, Übertriebenes.", "11": "Harte, starke Wörter und Gegensätze.", "12": "Farbe zeigt, wie sich etwas anfühlt.", "13": "Gedichtbau: Strophen, Verse, Reim."}, "T": [{"id": "T01", "q": "Kafka, Der Kübelreiter", "t": "„Kälte atmend der Ofen“", "m": 7, "alt": [], "hint": "Was kann ein Ofen eigentlich nicht?", "why": "Ein Ofen atmet wie ein Mensch.", "spaeter": false}, {"id": "T02", "q": "Kafka, Der Kübelreiter", "t": "Der Mann reitet auf einem leeren Kohlenkübel durch die Luft.", "m": 10, "alt": [], "hint": "Gibt es das in Wirklichkeit?", "why": "Es ist unwirklich, wie im Traum.", "spaeter": false}, {"id": "T03", "q": "Kafka, Der Kübelreiter", "t": "„herrlich, herrlich“", "m": 9, "alt": [], "hint": "Achte auf die Satzzeichen und die Wiederholung.", "why": "Ausruf, kurz und aufgeregt.", "spaeter": false}, {"id": "T04", "q": "Kafka, Der Kübelreiter", "t": "Die Frau sagt: „Ich höre gar nichts.“", "m": 6, "alt": [], "hint": "Hört sie ihn? Wie fühlt er sich dabei?", "why": "Er ist allein, niemand hört ihn.", "spaeter": false}, {"id": "T05", "q": "Kafka, Der Kübelreiter", "t": "Der Kübel steigt auf wie ein Kamel.", "m": 8, "alt": [], "hint": "Womit wird der Kübel verglichen?", "why": "Ein Vergleich mit etwas ganz anderem.", "spaeter": false}, {"id": "T06", "q": "Kafka, Der Kübelreiter", "t": "Erst „herrlich, herrlich“, am Ende „auf Nimmerwiedersehn“ in den Eisgebirgen.", "m": 2, "alt": [], "hint": "Was ändert sich vom Anfang zum Ende?", "why": "Erst Hoffnung, dann Absturz und Verzweiflung.", "spaeter": false}, {"id": "T07", "q": "Kafka, Der Kübelreiter", "t": "Der Händler sitzt warm, der Mann friert.", "m": 11, "alt": [], "hint": "Welche zwei Dinge stehen gegeneinander?", "why": "Gegensatz: warm und kalt.", "spaeter": false}, {"id": "T08", "q": "Borchert, Das Brot", "t": "„Es war halb drei. Sie sah etwas Weißes am Küchenschrank stehen.“", "m": 3, "alt": [], "hint": "Wie sind die Sätze gebaut? Gibt es wilde Bilder?", "why": "Kurze, klare Sätze, nüchtern. So schreibt Borchert nach 1945.", "spaeter": false}, {"id": "T09", "q": "Borchert, Das Brot", "t": "Eine Frau und ein Mann treffen sich nachts in der Küche, es gibt Brot und Krümel.", "m": 3, "alt": [], "hint": "Ist das Traum oder Alltag?", "why": "Alltag, schlicht erzählt, nach dem Krieg.", "spaeter": false}, {"id": "T10", "q": "Borchert, Das Brot", "t": "Der Text entstand 1946/47.", "m": 3, "alt": [1], "hint": "Vor oder nach dem Ersten Weltkrieg? Und nach dem Zweiten?", "why": "Er klingt anders als der Expressionismus.", "spaeter": false}, {"id": "T11", "q": "Stramm, Vernichtung", "t": "„Blut marschiert … Tausend Füßen“", "m": 5, "alt": [], "hint": "Wovon handelt das Gedicht?", "why": "Der Krieg und seine Zerstörung.", "spaeter": false}, {"id": "T12", "q": "Stramm, Vernichtung", "t": "Jede Strophe beginnt mit „Die Himmel wehen“ und endet mit „Tausend …“, es gibt keine Endreime.", "m": 13, "alt": [], "hint": "Es geht um den Bau des Gedichts.", "why": "Strophen, Zeilen, Reim.", "spaeter": false}, {"id": "T13", "q": "Stramm, Vernichtung", "t": "„zerstürmt“, „zerrinnt“, „zerwebt“", "m": 11, "alt": [], "hint": "Wie fühlen sich diese Wörter an?", "why": "Harte, starke Wörter.", "spaeter": false}, {"id": "T14", "q": "Heym, Der Krieg, Z. 1", "t": "„Aufgestanden ist er, welcher lange schlief“", "m": 5, "alt": [], "hint": "Wer ist ER?", "why": "Der Krieg erwacht.", "spaeter": false}, {"id": "T15", "q": "Heym, Der Krieg, Z. 4", "t": "„Und den Mond zerdrückt er in der schwarzen Hand.“", "m": 7, "alt": [10], "hint": "Was tut der Krieg? Kann er das?", "why": "Der Krieg handelt wie ein Mensch.", "spaeter": false}, {"id": "T16", "q": "Heym, Der Krieg, Z. 6", "t": "„Frost und Schatten einer fremden Dunkelheit“", "m": 6, "alt": [], "hint": "Wie fühlt sich das an?", "why": "Kälte, Schrecken, Angst.", "spaeter": false}, {"id": "T17", "q": "Heym, Der Krieg, Z. 8", "t": "„Es wird still. Sie sehn sich um. Und keiner weiß.“", "m": 9, "alt": [6], "hint": "Wie sind die Sätze gebaut?", "why": "Kurze, abgehackte Sätze.", "spaeter": false}, {"id": "T18", "q": "Heym, Der Krieg, Z. 13", "t": "„Auf den Bergen hebt er schon zu tanzen an“", "m": 7, "alt": [], "hint": "Wer tanzt hier?", "why": "Der Krieg handelt wie ein Mensch.", "spaeter": false}, {"id": "T19", "q": "Heym, Der Krieg, Z. 37", "t": "„Eine große Stadt versank in gelbem Rauch“", "m": 12, "alt": [5], "hint": "Welche Farbe steht im Text?", "why": "Farbe zeigt Gefühl.", "spaeter": false}, {"id": "T20", "q": "Heym, Der Krieg, Z. 1 bis 4", "t": "Zeile 1 und 2 reimen sich (schlief, tief), Zeile 3 und 4 reimen sich (unerkannt, Hand).", "m": 13, "alt": [], "hint": "Wie sind die Strophen gebaut?", "why": "Paarreim: Gedichtbau.", "spaeter": false}, {"id": "T21", "q": "Heym, Der Krieg, Z. 34", "t": "„Gelbe Fledermäuse, zackig in das Laub gekrallt“", "m": 8, "alt": [12], "hint": "Was sind die Fledermäuse in Wirklichkeit?", "why": "Starkes Bild: die Flammen sind Fledermäuse.", "spaeter": false}, {"id": "T22", "q": "Heym, Der Krieg, Z. 44", "t": "„Pech und Feuer träufet unten auf Gomorrh.“", "m": 5, "alt": [], "hint": "Was geht hier unter?", "why": "Weltuntergang, Gomorrha wie in der Bibel.", "spaeter": false}, {"id": "T23", "q": "Heym, Der Krieg", "t": "Das Gedicht entstand 1911, vor dem Krieg.", "m": 1, "alt": [2], "hint": "Wann entstand es im Vergleich zu 1914?", "why": "Es gehört in die Zeit des Expressionismus.", "spaeter": false}, {"id": "T24", "q": "Koffer von 1914", "t": "Bahnhof, Briefe, Abschied: Männer müssen in den Krieg.", "m": 1, "alt": [5], "hint": "Welches Jahr?", "why": "Die Zeit des Ersten Weltkriegs.", "spaeter": false}, {"id": "T25", "q": "Fundstücke", "t": "Ein Bild von Edvard Munch zeigt einen Menschen, der schreit.", "m": 6, "alt": [], "hint": "Wie fühlt sich der Mensch?", "why": "Angst und Verzweiflung.", "spaeter": false}, {"id": "T26", "q": "Heym, Der Gott der Stadt", "t": "„Auf einem Häuserblocke sitzt er breit“", "m": 4, "alt": [7], "hint": "Wo sitzt er, und wer ist er?", "why": "Die Stadt als Gott: groß, bedrohlich.", "spaeter": true}, {"id": "T27", "q": "Heym, Der Gott der Stadt", "t": "„Die großen Städte knien um ihn her“", "m": 4, "alt": [7], "hint": "Wer kniet?", "why": "Die Stadt ist übermächtig.", "spaeter": true}, {"id": "T28", "q": "Heym, Der Gott der Stadt", "t": "Kirchenglocken wogen „in ein Meer von Rauch“", "m": 8, "alt": [4], "hint": "Womit wird der Rauch verglichen?", "why": "Starkes Bild: Rauch wie ein Meer.", "spaeter": true}, {"id": "T29", "q": "Heym, Der Gott der Stadt", "t": "Die Verse reimen sich über Kreuz (breit, Stirn, Einsamkeit, verirrn).", "m": 13, "alt": [], "hint": "Wie ist die Strophe gebaut?", "why": "Kreuzreim: Gedichtbau.", "spaeter": true}], "W": [{"id": "W01", "s": "Der Expressionismus entstand ungefähr zwischen 1910 und 1925.", "wahr": true}, {"id": "W02", "s": "Expressionistische Gedichte beschreiben die Natur immer ruhig und friedlich.", "wahr": false, "ok": "Sie zeigen oft Angst, Untergang und die bedrohliche Großstadt.", "no": ["Sie zeigen nur Urlaub und Ferien.", "Sie handeln nur von Tieren."]}, {"id": "W03", "s": "Maler im Expressionismus wählen Farben, um Gefühle zu zeigen.", "wahr": true}, {"id": "W04", "s": "Im „Kübelreiter“ bekommt der Mann am Ende von der Frau Kohle.", "wahr": false, "ok": "Die Frau hört ihn nicht und weht ihn weg, er verschwindet im Eis.", "no": ["Die Frau lädt ihn zum Essen ein.", "Der Mann fährt mit dem Auto nach Hause."]}, {"id": "W05", "s": "Stramms Gedicht „Vernichtung“ reimt sich in jeder Strophe.", "wahr": false, "ok": "Es gibt keinen Endreim. Das Gedicht klingt wie ein Marsch.", "no": ["Jede Zeile reimt sich auf „Brot“.", "Das Gedicht besteht nur aus einem Wort."]}, {"id": "W06", "s": "Borchert schreibt in „Das Brot“ schlicht und nüchtern, ohne Traumwelt.", "wahr": true}, {"id": "W07", "s": "Heyms „Der Krieg“ hat 11 Strophen mit je 4 Zeilen.", "wahr": true}, {"id": "W08", "s": "In Heyms „Der Krieg“ ist der Krieg ein Mensch aus der Nachbarschaft.", "wahr": false, "ok": "Der Krieg ist wie ein Riese, ein Mensch-Bild (er steht auf, tanzt, schreit).", "no": ["Der Krieg ist ein kleines Haustier.", "Der Krieg ist eine Torte."]}, {"id": "W09", "s": "Im Expressionismus gibt es nur Zeichnungen, keine Gedichte.", "wahr": false, "ok": "Es gibt Gedichte, Geschichten und Bilder.", "no": ["Es gibt nur Musik.", "Es gibt nur Filme im Fernsehen."]}, {"id": "W10", "s": "„Der Kübelreiter“ erzählt von einer Hochzeit.", "wahr": false, "ok": "Er erzählt von einem Mann, der mit einem leeren Kohlenkübel Kohle holen will.", "no": ["Er erzählt von einem Fußballspiel.", "Er erzählt von einem Urlaub am Strand."]}, {"id": "W11", "s": "Der Expressionismus ist mehr als 100 Jahre alt.", "wahr": true}, {"id": "W12", "s": "Stramms „Vernichtung“ beginnt und endet mit marschierenden Füßen.", "wahr": true}, {"id": "W13", "s": "„Das Brot“ spielt in der Zeit nach dem Zweiten Weltkrieg.", "wahr": true}, {"id": "W14", "s": "In expressionistischen Bildern sind die Farben immer wie in der Wirklichkeit.", "wahr": false, "ok": "Die Farben zeigen, wie sich etwas anfühlt (zum Beispiel Rot für Wut).", "no": ["Die Farben sind immer grau.", "Es gibt keine Farben."]}, {"id": "W15", "s": "Heym schrieb „Der Krieg“ 1911, schon vor dem Ersten Weltkrieg.", "wahr": true}, {"id": "W16", "s": "Die Großstadt wird im Expressionismus oft als kalt und bedrohlich gezeigt.", "wahr": true}, {"id": "W17", "s": "In „Der Krieg“ von Heym ist die Stadt am Ende schöner als vorher.", "wahr": false, "ok": "Die Stadt versinkt im Rauch und im Feuer.", "no": ["Die Stadt bekommt einen Zoo.", "Die Stadt wird zum Dorf."]}, {"id": "W18", "s": "In Stramms „Vernichtung“ erfindet der Dichter neue Wörter wie „zerwebt“.", "wahr": true}], "N": [{"id": "n01", "motiv": "Ein Mensch steht allein auf einer riesigen leeren Brücke, die Schatten sind verzerrt", "passt": true, "m": 6, "why": "Einsamkeit, Verzweiflung."}, {"id": "n02", "motiv": "Soldaten-Silhouetten marschieren durch brennende Felder unter einer schwarzen Sonne", "passt": true, "m": 5, "why": "Krieg, Untergang."}, {"id": "n03", "motiv": "Eine Menge gedrängter, fratzenhafter Gesichter in einem Schacht", "passt": true, "m": 4, "why": "Großstadt, anonym, bedrohlich."}, {"id": "n04", "motiv": "Fabrikschlote und Maschinen, die wie Monster aussehen", "passt": true, "m": 10, "why": "Übertrieben, unwirklich."}, {"id": "n05", "motiv": "Strand mit Sandburg, Kinder, Sonne", "passt": false, "m": null, "why": "Fröhlich, ruhig, wirklichkeitsgetreu."}, {"id": "n06", "motiv": "Bäckerei-Auslage mit Brötchen", "passt": false, "m": null, "why": "Alltag, ruhig, genau gezeichnet."}, {"id": "n07", "motiv": "Ein Schmetterling auf einer Blüte, sehr genau", "passt": false, "m": null, "why": "Genaue Naturstudie, keine Gefühle verzerrt."}, {"id": "n08", "motiv": "Fußballspiel auf dem Schulhof, fröhlich", "passt": false, "m": null, "why": "Freude und Spaß, keine Angst."}, {"id": "n09", "motiv": "Eine Frau hält die Hände vors Gesicht in einer Gasse, die Häuser kippen auf sie zu", "passt": true, "m": 6, "why": "Angst, Ohnmacht."}, {"id": "n10", "motiv": "Ein Mond mit riesiger Hand greift nach einer Stadt", "passt": true, "m": 7, "why": "Dinge handeln wie Menschen."}, {"id": "n11", "motiv": "Verhüllte Gestalten vor einem Abgrund, in den eine Stadt stürzt", "passt": true, "m": 5, "why": "Weltuntergang."}, {"id": "n12", "motiv": "Ein Baum mit Gesichtern unter schwarzem Himmel, Vögel wie Zacken", "passt": true, "m": 10, "why": "Unwirklich, traumhaft."}, {"id": "n13", "motiv": "Ein Hund schläft im Garten", "passt": false, "m": null, "why": "Ruhig, friedlich."}, {"id": "n14", "motiv": "Ein lachendes Brautpaar vor einer Kirche", "passt": false, "m": null, "why": "Freude, wirklichkeitsgetreu."}, {"id": "n15", "motiv": "Porträt eines älteren Herrn, sehr genau", "passt": false, "m": null, "why": "Genau wie in Wirklichkeit, ohne starke Gefühle."}, {"id": "n16", "motiv": "Ein Segelboot auf ruhigem See bei Sonnenuntergang", "passt": false, "m": null, "why": "Ruhe, Harmonie."}]};
+</script>
+<script>
+(function(){
+  /* Freigabe: auf true setzen, wenn die Kinder das Training sehen sollen (ab Do 10.12.).
+     Textstellen zu „Der Gott der Stadt“ (SPÄTER) kommen automatisch ab Mo 04.01.2027.
+     Zum Testen ohne Freigabe: ?vorschau an die Adresse hängen. */
+  var TT_FREI = true;
+  var SPAETER_AB = "2027-01-04";
+  var VORSCHAU = false;
+  try { VORSCHAU = /[?&]vorschau/.test(location.search); } catch(e){}
+  var D = window.TESTTRAINING;
+  var MER = D.merkmale;
+  var app = null, hilfe = true, S = null;
+  var BILD_NEG = [1, 3, 9, 13];   /* Merkmale, die zu keinem Bild passen (für die Auswahl bei „passt“) */
+
+  function el(tag, cls, txt){ var e = document.createElement(tag); if(cls) e.className = cls; if(txt != null) e.textContent = txt; return e; }
+  function shuffle(a){ a = a.slice(); for(var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function sample(a, n){ return shuffle(a).slice(0, n); }
+  function heute(){ var d = new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  function spaeterOK(){ return VORSCHAU || heute() >= SPAETER_AB; }
+  function frei(){ return TT_FREI || VORSCHAU; }
+  function abwechselnd(flags){ if(flags.length < 4) return false; for(var i = 1; i < flags.length; i++){ if(flags[i] === flags[i - 1]) return false; } return true; }
+  function dreiGleiche(flags){ for(var i = 2; i < flags.length; i++){ if(flags[i] === flags[i - 1] && flags[i] === flags[i - 2]) return true; } return false; }
+  function mischeUnregelmaessig(items, key){
+    var best = shuffle(items), n = 0;
+    while((abwechselnd(best.map(function(x){ return !!x[key]; })) || dreiGleiche(best.map(function(x){ return !!x[key]; }))) && n < 50){ best = shuffle(items); n++; }
+    return best;
+  }
+  var COUNT_KEY = "tt_runden_v1";
+  function zaehler(){ try { return JSON.parse(localStorage.getItem(COUNT_KEY)) || {}; } catch(e){ return {}; } }
+  function zaehlen(a){ try { var c = zaehler(); c[a] = (c[a] || 0) + 1; localStorage.setItem(COUNT_KEY, JSON.stringify(c)); } catch(e){} }
+
+  function spick(offen){
+    var d = el("details", "tt-spick"); if(offen) d.open = false;
+    d.appendChild(el("summary", null, "Spickzettel: die 13 Merkmale"));
+    var ol = el("ol");
+    Object.keys(MER).sort(function(a, b){ return a - b; }).forEach(function(k){ ol.appendChild(el("li", null, MER[k])); });
+    d.appendChild(ol); return d;
+  }
+
+  /* ---------- Start ---------- */
+  function start(){
+    S = null; app.innerHTML = "";
+    var modes = el("div", "tt-modes"); modes.setAttribute("role", "group"); modes.setAttribute("aria-label", "Wie möchtest du üben?");
+    [["Mit Hilfe (Spickzettel)", true], ["Wie im Test (ohne Poster)", false]].forEach(function(m){
+      var b = el("button", "tt-chip", m[0]); b.type = "button"; b.setAttribute("aria-pressed", String(hilfe === m[1]));
+      b.addEventListener("click", function(){ hilfe = m[1]; start(); });
+      modes.appendChild(b);
+    });
+    app.appendChild(modes);
+    app.appendChild(spick());
+    var c = zaehler();
+    var cards = el("div", "tt-cards");
+    function karte(titel, text, key, buttons){
+      var k = el("div", "tt-card"); k.appendChild(el("h3", null, titel)); k.appendChild(el("p", null, text));
+      var n = c[key] || 0; k.appendChild(el("p", "cnt", n === 1 ? "1 Runde geübt" : n + " Runden geübt"));
+      var row = el("div", "tt-row");
+      buttons.forEach(function(b){ var x = el("button", "tt-btn" + (b[2] ? " alt" : ""), b[0]); x.type = "button"; x.addEventListener("click", b[1]); row.appendChild(x); });
+      k.appendChild(row); cards.appendChild(k);
+    }
+    karte("Textstellen", "Sieben Textstellen, acht Merkmale. Welches Merkmal passt zu welcher Textstelle?", "t",
+      [["Runde starten", function(){ rundeT(false); }], ["Mit allen 13 Merkmalen", function(){ rundeT(true); }, true]]);
+    karte("Wahr oder falsch", "Sechs Aussagen. Stimmt die Aussage? Wenn nicht: Wie müsste sie richtig heißen?", "w",
+      [["Runde starten", function(){ rundeW(false); }], ["Richtigstellung selbst schreiben", function(){ rundeW(true); }, true]]);
+    karte("Bilder", "Acht Bilder. Passt das Bild zum Expressionismus? Und welches Merkmal erkennst du?", "n",
+      [["Runde starten", function(){ rundeN(); }], ["Fehlersuche (3 Bilder)", function(){ rundeF(); }, true]]);
+    app.appendChild(cards);
+  }
+
+  /* ---------- gemeinsame Runde ---------- */
+  function neueRunde(area, titel, n, extra){
+    S = { area: area, n: n, i: 0, wrong: [], tries: [], items: extra.items, extra: extra, titel: titel };
+    for(var k = 0; k < n; k++) S.wrong.push(0);
+    zeige();
+  }
+  function rahmen(kopf){
+    app.innerHTML = "";
+    var run = el("div", "tt-run");
+    var top = el("div", "tt-top"); top.appendChild(el("span", null, S.titel)); top.appendChild(el("span", null, kopf)); run.appendChild(top);
+    if(hilfe) run.appendChild(spick());
+    app.appendChild(run); return run;
+  }
+  function weiterBtn(run, row, fn){
+    setTimeout(function(){
+      var last = S.i === S.n - 1;
+      var b = el("button", "tt-btn", last ? "Auswertung" : "Weiter"); b.type = "button";
+      b.addEventListener("click", function(){ if(last){ ende(); } else { S.i++; zeige(); } try { window.scrollTo({top: app.getBoundingClientRect().top + window.pageYOffset - 10, behavior: "smooth"}); } catch(e){} });
+      row.appendChild(b); b.focus();
+    }, 700);
+  }
+  function opt(label, text, fn){
+    var b = el("button", "tt-opt"); b.type = "button";
+    if(label) b.appendChild(el("span", "bu", label));
+    b.appendChild(el("span", null, text)); b.addEventListener("click", function(){ if(b.classList.contains("grau") || b.classList.contains("ok")) return; fn(b); }); return b;
+  }
+  function grau(b){ b.classList.add("grau"); b.disabled = true; }
+  function setFb(fb, ok, text, warum){
+    fb.className = "tt-fb " + (ok ? "yes" : "no"); fb.textContent = text;
+    if(warum){ var w = el("p", "tt-warum", warum); fb.appendChild(w); }
+  }
+
+  /* ---------- Bereich 1: Textstellen ---------- */
+  function rundeT(alle){
+    var pool = D.T.filter(function(t){ return !t.spaeter || spaeterOK(); });
+    var items = sample(pool, 7);
+    var box;
+    if(alle){ box = Object.keys(MER).map(Number); }
+    else {
+      var richtig = []; items.forEach(function(t){ if(richtig.indexOf(t.m) < 0) richtig.push(t.m); });
+      var verboten = richtig.slice(); items.forEach(function(t){ t.alt.forEach(function(a){ if(verboten.indexOf(a) < 0) verboten.push(a); }); });
+      var extras = shuffle(Object.keys(MER).map(Number).filter(function(m){ return verboten.indexOf(m) < 0; }));
+      box = richtig.slice();
+      while(box.length < 8 && extras.length) box.push(extras.shift());
+    }
+    box = shuffle(box);
+    neueRunde("t", "Textstellen", 7, { items: items, box: box });
+  }
+  function zeigeT(){
+    var t = S.items[S.i], run = rahmen("Textstelle " + (S.i + 1) + " von " + S.n);
+    run.appendChild(el("p", "tt-quelle", t.q));
+    run.appendChild(el("p", "tt-zitat", t.t));
+    run.appendChild(el("p", "tt-q", "Welches Merkmal passt?"));
+    var opts = el("div", "tt-opts"), fb = el("p", "tt-fb"); fb.setAttribute("aria-live", "polite");
+    var row = el("div", "tt-row"), fertig = false;
+    S.extra.box.forEach(function(m, idx){
+      opts.appendChild(opt(String.fromCharCode(65 + idx), MER[m], function(b){
+        if(fertig) return;
+        if(m === t.m || t.alt.indexOf(m) >= 0){
+          fertig = true; b.classList.add("ok");
+          Array.prototype.forEach.call(opts.children, function(o){ if(o !== b) o.disabled = true; });
+          var warum = t.why + (m !== t.m ? " Gemeint war: " + MER[t.m] : "");
+          setFb(fb, true, "Richtig!", warum); weiterBtn(run, row);
+        } else { S.wrong[S.i]++; grau(b); setFb(fb, false, "Das passt nicht. Hinweis: " + t.hint); }
+      }));
+    });
+    run.appendChild(opts); run.appendChild(fb); run.appendChild(row);
+  }
+
+  /* ---------- Bereich 2: Wahr oder falsch ---------- */
+  function rundeW(schreiben){
+    var wahr = D.W.filter(function(w){ return w.wahr; }), falsch = D.W.filter(function(w){ return !w.wahr; });
+    var nw = [2, 3, 3, 4][Math.floor(Math.random() * 4)];
+    var items = mischeUnregelmaessig(sample(wahr, nw).concat(sample(falsch, 6 - nw)), "wahr");
+    neueRunde("w", schreiben ? "Wahr oder falsch (mit Schreiben)" : "Wahr oder falsch", 6, { items: items, schreiben: schreiben });
+  }
+  function zeigeW(){
+    var w = S.items[S.i], run = rahmen("Aussage " + (S.i + 1) + " von " + S.n);
+    run.appendChild(el("p", "tt-q", w.s));
+    var opts = el("div", "tt-opts"), fb = el("p", "tt-fb"); fb.setAttribute("aria-live", "polite");
+    var row = el("div", "tt-row"), stage = el("div");
+    function schritt2(){
+      stage.innerHTML = "";
+      if(S.extra.schreiben){
+        stage.appendChild(el("p", "tt-q", "Schreibe die Aussage so um, dass sie richtig ist. (Das ist nur zum Üben und wird nicht bewertet.)"));
+        var ta = el("textarea", "tt-area"); ta.setAttribute("aria-label", "Richtige Fassung"); stage.appendChild(ta);
+        var vb = el("button", "tt-btn", "Vergleichen"); vb.type = "button";
+        vb.addEventListener("click", function(){ vb.disabled = true; setFb(fb, true, "So kann es richtig heißen:", w.ok); weiterBtn(run, row); });
+        var r2 = el("div", "tt-row"); r2.appendChild(vb); stage.appendChild(r2);
+      } else {
+        stage.appendChild(el("p", "tt-q", "Welcher Satz macht die Aussage richtig?"));
+        var o2 = el("div", "tt-opts"), done2 = false;
+        shuffle([w.ok].concat(w.no)).forEach(function(x){
+          o2.appendChild(opt("", x, function(b){
+            if(done2) return;
+            if(x === w.ok){ done2 = true; b.classList.add("ok"); Array.prototype.forEach.call(o2.children, function(o){ if(o !== b) o.disabled = true; }); setFb(fb, true, "Richtig!"); weiterBtn(run, row); }
+            else { S.wrong[S.i]++; grau(b); setFb(fb, false, "Das passt nicht. Lies noch einmal."); }
+          }));
+        });
+        stage.appendChild(o2);
+      }
+    }
+    var fertig1 = false;
+    var order = shuffle([true, false]);
+    order.forEach(function(v){
+      opts.appendChild(opt("", v ? "wahr" : "falsch", function(b){
+        if(fertig1) return;
+        if(v === w.wahr){
+          fertig1 = true; b.classList.add("ok"); Array.prototype.forEach.call(opts.children, function(o){ if(o !== b) o.disabled = true; });
+          if(w.wahr){ setFb(fb, true, "Richtig! Die Aussage stimmt."); weiterBtn(run, row); }
+          else { setFb(fb, true, "Richtig, die Aussage ist falsch."); schritt2(); }
+        } else { S.wrong[S.i]++; grau(b); setFb(fb, false, "Das stimmt nicht. Lies die Aussage noch einmal genau."); }
+      }));
+    });
+    run.appendChild(opts); run.appendChild(stage); run.appendChild(fb); run.appendChild(row);
+  }
+
+  /* ---------- Bereich 3: Bilder ---------- */
+  function rundeN(){
+    var ja = D.N.filter(function(n){ return n.passt; }), nein = D.N.filter(function(n){ return !n.passt; });
+    var p = Math.random() < 0.5 ? 4 : 5;
+    var items = mischeUnregelmaessig(sample(ja, p).concat(sample(nein, 8 - p)), "passt");
+    neueRunde("n", "Bilder", 8, { items: items });
+  }
+  function bildSrc(n){ return "images/bild_" + n.id + ".png"; }
+  function zeigeN(){
+    var n = S.items[S.i], run = rahmen("Bild " + (S.i + 1) + " von " + S.n);
+    var img = el("img", "tt-bild"); img.src = bildSrc(n); img.alt = n.motiv; run.appendChild(img);
+    run.appendChild(el("p", "tt-q", "Passt das Bild zum Expressionismus?"));
+    var opts = el("div", "tt-opts"), fb = el("p", "tt-fb"); fb.setAttribute("aria-live", "polite");
+    var row = el("div", "tt-row"), stage = el("div"), fertig1 = false;
+    function schritt2(){
+      stage.appendChild(el("p", "tt-q", "Welches Merkmal erkennst du?"));
+      var o2 = el("div", "tt-opts"), done2 = false;
+      var falsche = sample(BILD_NEG, 3);
+      shuffle([n.m].concat(falsche)).forEach(function(m){
+        o2.appendChild(opt("", MER[m], function(b){
+          if(done2) return;
+          if(m === n.m){ done2 = true; b.classList.add("ok"); Array.prototype.forEach.call(o2.children, function(o){ if(o !== b) o.disabled = true; }); setFb(fb, true, "Richtig!", n.why); weiterBtn(run, row); }
+          else { S.wrong[S.i]++; grau(b); setFb(fb, false, "Das passt nicht. Schau noch einmal auf das Bild."); }
+        }));
+      });
+      stage.appendChild(o2);
+    }
+    shuffle([true, false]).forEach(function(v){
+      opts.appendChild(opt("", v ? "passt" : "passt nicht", function(b){
+        if(fertig1) return;
+        if(v === n.passt){
+          fertig1 = true; b.classList.add("ok"); Array.prototype.forEach.call(opts.children, function(o){ if(o !== b) o.disabled = true; });
+          if(n.passt){ setFb(fb, true, "Richtig, das Bild passt."); schritt2(); }
+          else { setFb(fb, true, "Richtig, das Bild passt nicht.", n.why); weiterBtn(run, row); }
+        } else { S.wrong[S.i]++; grau(b); setFb(fb, false, "Das stimmt nicht. Schau genau hin: Was zeigt das Bild, Angst und Untergang oder ruhigen Alltag?"); }
+      }));
+    });
+    run.appendChild(opts); run.appendChild(stage); run.appendChild(fb); run.appendChild(row);
+  }
+
+  /* ---------- Fehlersuche ---------- */
+  function rundeF(){
+    var ja = shuffle(D.N.filter(function(n){ return n.passt; })), nein = sample(D.N.filter(function(n){ return !n.passt; }), 5);
+    var items = nein.map(function(x, i){ return { fremd: x, passend: [ja[i * 2], ja[i * 2 + 1]] }; });
+    items.forEach(function(it){ it.reihe = shuffle([it.fremd, it.passend[0], it.passend[1]]); });
+    neueRunde("n", "Fehlersuche", 5, { items: items, fehler: true });
+  }
+  function zeigeF(){
+    var it = S.items[S.i], run = rahmen("Satz " + (S.i + 1) + " von " + S.n);
+    run.appendChild(el("p", "tt-q", "Zwei Bilder passen zum Expressionismus, eines nicht. Welches passt nicht?"));
+    var trio = el("div", "tt-trio"), fb = el("p", "tt-fb"), row = el("div", "tt-row"), fertig = false;
+    fb.setAttribute("aria-live", "polite");
+    it.reihe.forEach(function(n){
+      var b = el("button"); b.type = "button"; var im = el("img"); im.src = bildSrc(n); im.alt = n.motiv; b.appendChild(im);
+      b.addEventListener("click", function(){
+        if(fertig || b.classList.contains("grau")) return;
+        if(n === it.fremd){ fertig = true; b.classList.add("ok"); Array.prototype.forEach.call(trio.children, function(o){ if(o !== b) o.disabled = true; }); setFb(fb, true, "Richtig!", n.why); weiterBtn(run, row); }
+        else { S.wrong[S.i]++; b.classList.add("grau"); b.disabled = true; setFb(fb, false, "Das passt zum Expressionismus. Suche weiter."); }
+      });
+      trio.appendChild(b);
+    });
+    run.appendChild(trio); run.appendChild(fb); run.appendChild(row);
+  }
+
+  function zeige(){
+    if(S.area === "t") zeigeT(); else if(S.area === "w") zeigeW(); else if(S.extra.fehler) zeigeF(); else zeigeN();
+    try { window.scrollTo({top: app.getBoundingClientRect().top + window.pageYOffset - 10, behavior: "smooth"}); } catch(e){}
+  }
+
+  /* ---------- Auswertung ---------- */
+  function ende(){
+    zaehlen(S.area);
+    var n1 = 0, n2 = 0, n3 = 0, ueben = [];
+    function merk(x){ if(x && ueben.indexOf(x) < 0) ueben.push(x); }
+    S.wrong.forEach(function(w, i){
+      if(w === 0) n1++; else if(w === 1) n2++; else n3++;
+      if(w > 0){
+        var it = S.items[i];
+        if(S.area === "t") merk(MER[it.m]);
+        else if(S.area === "w") merk(it.s);
+        else if(S.extra.fehler) merk("Bilder, die nicht zum Expressionismus passen: " + it.fremd.why.replace(/\.$/, ""));
+        else merk(it.passt ? MER[it.m] : "Bilder, die nicht zum Expressionismus passen: " + it.why.replace(/\.$/, ""));
+      }
+    });
+    app.innerHTML = "";
+    var run = el("div", "tt-run tt-res");
+    run.appendChild(el("h3", null, "Deine Auswertung: " + S.titel)); run.lastChild.style.margin = "0 0 6px";
+    [[n1, "Beim ersten Versuch", "b1"], [n2, "Beim zweiten Versuch", "b2"], [n3, "Ab dem dritten Versuch", "b3"]].forEach(function(x){
+      var bar = el("div", "tt-bar " + x[2]); bar.appendChild(el("span", null, x[1] + ": " + x[0] + " von " + S.n));
+      var tr = el("div", "tr"), fl = el("div", "fl"); fl.style.width = (x[0] / S.n * 100) + "%"; tr.appendChild(fl); bar.appendChild(tr); run.appendChild(bar);
+    });
+    var q = n1 / S.n;
+    run.appendChild(el("p", "tt-q", q >= 0.8 ? "Stark! Das sitzt schon gut." : (q >= 0.5 ? "Gut. Schau dir die Aufgaben mit mehr Versuchen noch einmal an." : "Nicht schlimm. Schau auf den Spickzettel und versuche es nochmal.")));
+    if(ueben.length){
+      run.appendChild(el("p", null, "Hier solltest du noch einmal üben:")); run.lastChild.style.margin = "4px 0 0";
+      var ul = el("ul"); ueben.forEach(function(m){ ul.appendChild(el("li", null, m)); }); run.appendChild(ul);
+    }
+    var row = el("div", "tt-row");
+    var again = el("button", "tt-btn", "Nochmal"); again.type = "button";
+    again.addEventListener("click", function(){
+      if(S.area === "t") rundeT(S.extra.box.length === 13); else if(S.area === "w") rundeW(S.extra.schreiben); else if(S.extra.fehler) rundeF(); else rundeN();
+    });
+    var back = el("button", "tt-btn alt", "Zur Übersicht"); back.type = "button"; back.addEventListener("click", start);
+    row.appendChild(again); row.appendChild(back); run.appendChild(row);
+    app.appendChild(run);
+  }
+
+  function ttStart(){
+    app = document.getElementById("tt-app"); if(!app) return;
+    if(!frei()){ app.innerHTML = ""; app.appendChild(el("p", null, "Das Test-Training ist noch nicht freigeschaltet.")); return; }
+    start();
+  }
+  var prev = window.__expShow;
+  window.__expShow = function(name){
+    if(prev) prev(name);
+    if(name === "expressionismus"){ var t = document.getElementById("exp-training-kachel"); if(t) t.hidden = !frei(); }
+    if(name === "exp-training") ttStart();
+  };
 })();
 </script>
 </body></html>
