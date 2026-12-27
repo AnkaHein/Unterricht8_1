@@ -10,7 +10,30 @@
 #site-en .en-notice-ico{font-size:1.6rem;line-height:1}
 #site-en .en-notice b{display:block;font-size:1.05rem;color:#00574f}
 #site-en .en-notice span:not(.en-notice-ico){display:block;font-size:.98rem;color:#12332f;margin-top:2px}
-</style></head><body>
+</style>
+<style id="idq-style">
+#site-en .idq-card{border:1px solid var(--border);background:var(--surface);border-radius:20px;padding:20px;margin-top:16px;box-shadow:var(--shadow)}
+#site-en .idq-bar{height:8px;background:var(--surface-alt);border-radius:8px;overflow:hidden}
+#site-en .idq-bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+#site-en .idq-meta{display:flex;justify-content:space-between;font-size:.95rem;color:var(--text-muted);margin-top:8px}
+#site-en .idq-de{font-size:clamp(22px,5vw,30px);font-weight:700;color:var(--accent-deep);margin:16px 0 4px;text-align:center;line-height:1.25}
+#site-en .idq-hint{text-align:center;color:var(--text-muted);margin:0 0 12px}
+#site-en .idq-opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--surface);color:var(--text);border:2px solid var(--surface-alt-2);border-radius:14px;padding:14px;margin:10px 0;font-size:1.05rem;cursor:pointer;font-family:inherit}
+#site-en .idq-opt b{flex:0 0 32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center}
+#site-en .idq-opt:hover:not(:disabled){background:var(--surface-alt)}
+#site-en .idq-opt:disabled{cursor:default;color:var(--text);opacity:1}
+#site-en .idq-opt.ok{background:#dff3e3;border-color:#2f9e5b;color:#12301d}
+#site-en .idq-opt.no{background:#fbe3df;border-color:#b5483a;color:#4a1a14}
+#site-en .idq-rv{display:none;margin-top:14px}#site-en .idq-rv.on{display:block}
+#site-en .idq-rv img{display:block;width:min(320px,80%);margin:0 auto 8px;border-radius:14px;background:#fff}
+#site-en .idq-rv p{margin:8px 0}
+#site-en .idq-msg{font-weight:700;font-size:1.1rem}#site-en .idq-msg.ok{color:#23814a}#site-en .idq-msg.no{color:#b5483a}
+#site-en .idq-ex{font-style:italic;background:var(--surface-alt);padding:8px 12px;border-radius:10px}
+#site-en .idq-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+#site-en .idq-btn{background:var(--accent);color:#fff;border:0;border-radius:12px;padding:12px 22px;font-size:1.02rem;cursor:pointer;font-family:inherit}
+#site-en .idq-big{font-size:3rem;text-align:center;color:var(--accent);font-weight:800}
+</style>
+</head><body>
 <title>8.1 ESZ</title>
 <script>
 (function(){
@@ -2479,7 +2502,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         <h2>Across the USA</h2>
       </div>
       <div class="en-notice" role="note" data-bis="2027-01-18"><span class="en-notice-ico" aria-hidden="true">&#128226;</span><div><b>Klassenarbeit on Monday, 18th January 2027</b><span>Topic: American High School</span></div></div>
-      <div class="hub-grid"><button class="hub-tile hub-tile-now" data-goto="current"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>Our current chapter: Hall Pass</b><span>Dates, tasks, lessons and the vocabulary trainer &ndash; start here!</span></span></button><button class="hub-tile" data-goto="klassenarbeiten"><span class="hub-ico"><img src="images/tile-klassenarbeiten.png" alt=""></span><span class="hub-txt"><b>Klassenarbeiten</b><span>The dates of your tests</span></span></button><button class="hub-tile" data-goto="exercises"><span class="hub-ico"><img src="images/tile-uebungen.png" alt=""></span><span class="hub-txt"><b>Exercises &ndash; Just for &ldquo;fun&rdquo;</b><span>Tenses, dictionary and escape rooms</span></span></button></div>
+      <div class="hub-grid"><button class="hub-tile hub-tile-now" data-goto="current"><span class="hub-ico"><img src="images/tile-hp1.png" alt=""></span><span class="hub-txt"><b>Our current chapter: Hall Pass</b><span>Dates, tasks, lessons and the vocabulary trainer &ndash; start here!</span></span></button><button class="hub-tile" data-goto="klassenarbeiten"><span class="hub-ico"><img src="images/tile-klassenarbeiten.png" alt=""></span><span class="hub-txt"><b>Klassenarbeiten</b><span>The dates of your tests</span></span></button><button class="hub-tile" data-goto="exercises"><span class="hub-ico"><img src="images/tile-uebungen.png" alt=""></span><span class="hub-txt"><b>Exercises &ndash; Just for &ldquo;fun&rdquo;</b><span>Tenses, dictionary, idioms and escape rooms</span></span></button></div>
     </section>
   </div>
   <div class="panel" id="epanel-current">
@@ -2848,7 +2871,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
         <h2>Exercises &ndash; Just for &ldquo;fun&rdquo;</h2>
         <p>Practise whenever you like.</p>
       </div>
-      <div class="hub-grid"><button class="hub-tile" data-goto="tenses"><span class="hub-ico"><img src="images/tile-tenses.png" alt=""></span><span class="hub-txt"><b>Tenses</b><span>Overview posters and exercises for every tense</span></span></button><button class="hub-tile" data-goto="vokabeln" data-vtset="nyc"><span class="hub-ico"><img src="images/tile-vokabeln.png" alt=""></span><span class="hub-txt"><b>Vocabulary Trainer New York City</b><span>Flashcards & quiz for the guide vocabulary</span></span></button><button class="hub-tile" data-goto="searchwords"><span class="hub-ico"><img src="images/tile-searchwords.png" alt=""></span><span class="hub-txt"><b>Searching for words</b><span>A dictionary for when you don't know a word</span></span></button><button class="hub-tile" data-goto="escaperooms"><span class="hub-ico"><img src="images/tile-escaperooms.png" alt=""></span><span class="hub-txt"><b>Escape Rooms</b><span>Practise in a game – can you find your way out?</span></span></button></div>
+      <div class="hub-grid"><button class="hub-tile" data-goto="tenses"><span class="hub-ico"><img src="images/tile-tenses.png" alt=""></span><span class="hub-txt"><b>Tenses</b><span>Overview posters and exercises for every tense</span></span></button><button class="hub-tile" data-goto="vokabeln" data-vtset="nyc"><span class="hub-ico"><img src="images/tile-vokabeln.png" alt=""></span><span class="hub-txt"><b>Vocabulary Trainer New York City</b><span>Flashcards & quiz for the guide vocabulary</span></span></button><button class="hub-tile" data-goto="searchwords"><span class="hub-ico"><img src="images/tile-searchwords.png" alt=""></span><span class="hub-txt"><b>Searching for words</b><span>A dictionary for when you don't know a word</span></span></button><button class="hub-tile" data-goto="idioms"><span class="hub-ico"><img src="images/tile-idioms.png" alt="" onerror="this.onerror=null;this.parentNode.innerHTML=this.dataset.fb" data-fb='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H11l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M8 10h8M8 13h5"/></svg>'></span><span class="hub-txt"><b>English Idioms Quiz</b><span>Can you find the right English saying?</span></span></button><button class="hub-tile" data-goto="escaperooms"><span class="hub-ico"><img src="images/tile-escaperooms.png" alt=""></span><span class="hub-txt"><b>Escape Rooms</b><span>Practise in a game – can you find your way out?</span></span></button></div>
     </section>
   </div>
   <div class="panel" id="epanel-notebook">
@@ -3319,6 +3342,39 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
       </div>
     </section>
   </div>
+  <div class="panel" id="epanel-idioms">
+    <section>
+      <div class="section-head">
+        <div class="eyebrow">Exercises</div>
+        <h2>English Idioms Quiz</h2>
+        <p>Translated word for word, many German sayings sound funny in English. Which English idiom is the right one?</p>
+      </div>
+      <div class="idq-card" id="idq-start">
+        <p><b>How it works:</b> You see a German saying. Choose the matching English idiom. Afterwards you get a picture, the word-for-word version, the meaning and an example sentence.</p>
+        <div class="idq-row"><button class="idq-btn" data-n="10" type="button">10 questions</button><button class="idq-btn" data-n="20" type="button">20 questions</button><button class="idq-btn" data-n="50" type="button">All 50</button></div>
+      </div>
+      <div class="idq-card" id="idq-game" hidden>
+        <div class="idq-bar"><i id="idq-pb"></i></div>
+        <div class="idq-meta"><span id="idq-cnt"></span><span id="idq-sc"></span></div>
+        <div class="idq-de" id="idq-de"></div>
+        <p class="idq-hint">Which English idiom fits?</p>
+        <div id="idq-opts"></div>
+        <div class="idq-rv" id="idq-rv">
+          <p class="idq-msg" id="idq-msg"></p>
+          <img id="idq-img" alt="">
+          <p><b>Word for word:</b> <span id="idq-lit"></span></p>
+          <p><b>Meaning:</b> <span id="idq-mean"></span></p>
+          <p class="idq-ex" id="idq-ex"></p>
+          <div class="idq-row"><button class="idq-btn" id="idq-next" type="button">Next</button></div>
+        </div>
+      </div>
+      <div class="idq-card" id="idq-end" hidden>
+        <div class="idq-big" id="idq-res"></div>
+        <p style="text-align:center" id="idq-fb"></p>
+        <div class="idq-row"><button class="idq-btn" id="idq-again" type="button">Play again</button></div>
+      </div>
+    </section>
+  </div>
   <div class="panel" id="epanel-tenses">
     <section>
       <div class="section-head">
@@ -3582,7 +3638,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   </div>
 </main>
 
-<footer class="foot">Klasse 8.1 &middot; Evangelisches Schulzentrum Bad D&uuml;ben &middot; wird laufend erg&auml;nzt<span style="display:block;text-align:right;margin-top:6px;font-size:12px;">Stand: 15.12.2026</span></footer>
+<footer class="foot">Klasse 8.1 &middot; Evangelisches Schulzentrum Bad D&uuml;ben &middot; wird laufend erg&auml;nzt<span style="display:block;text-align:right;margin-top:6px;font-size:12px;">Stand: 27.12.2026</span></footer>
 
 <script>
 (function(){
@@ -3592,7 +3648,7 @@ main.shell{max-width:1000px;margin:0 auto;padding:6px 16px 56px;position:relativ
   var EN_PARENT={current:"start",klassenarbeiten:"start",chapters:"start",exercises:"start",
     leistung:"current",notebook:"current",
     guide:"chapters",trapped:"chapters",hp1:"current",hp2:"current",hp3:"current",hp4:"current",hp5:"current",hp6:"current",hp7:"current",
-    tenses:"exercises",audios:"exercises",vokabeln:"exercises",searchwords:"exercises",escaperooms:"exercises",escaperoom:"escaperooms",
+    tenses:"exercises",audios:"exercises",vokabeln:"exercises",searchwords:"exercises",idioms:"exercises",escaperooms:"exercises",escaperoom:"escaperooms",
     "tenses-overviews":"tenses","tenses-exercises":"tenses","tense-present":"tenses-exercises","tense-past":"tenses-exercises","tense-will":"tenses-exercises","tense-would":"tenses-exercises"};
   window.__EN_PARENT=EN_PARENT;
   var EN_NAME={start:"Englisch",current:"Hall Pass",klassenarbeiten:"Klassenarbeiten",chapters:"Earlier chapters",exercises:"Exercises",escaperooms:"Escape Rooms",tenses:"Tenses","tenses-exercises":"Exercises"};
@@ -7882,6 +7938,63 @@ window.TESTTRAINING = {"merkmale": {"1": "Die Zeit: ungefähr 1910 bis 1925, vor
 </script>
 <script>
 (function(){ var t = document.getElementById("hp8-kachel"); if(t && window.__HP8_FREI) t.hidden = false; })();
+</script>
+<script>
+(function(){
+  var Q=[{"d":"Der Groschen ist gefallen.","o":["The coin has fallen.","The euro has dropped.","The penny has dropped."],"a":2,"l":"Der Groschen ist gefallen (wörtlich: The groschen has fallen.)","m":"Man versteht plötzlich etwas, was man vorher nicht kapiert hat.","e":"Why was she laughing? Oh, now the penny has dropped!","i":"redewendung-01.webp"},{"d":"Ich verstehe nur Bahnhof.","o":["I only understand train station.","It's all Spanish to me.","It's all Greek to me."],"a":2,"l":"I only understand train station.","m":"Ich verstehe überhaupt nichts.","e":"The teacher spoke so fast. It was all Greek to me.","i":"redewendung-02.webp"},{"d":"Das ist ein Katzensprung.","o":["It's a cat's jump away.","It's a stone's throw away.","It's a dog's walk away."],"a":1,"l":"That is a cat's jump.","m":"Der Ort ist ganz in der Nähe, nur ein paar Schritte entfernt.","e":"My school is a stone's throw from the bus stop.","i":"redewendung-03.webp"},{"d":"Es regnet in Strömen.","o":["It's raining cats and dogs.","It's raining in streams.","It's raining horses and cows."],"a":0,"l":"It rains in streams.","m":"Es regnet sehr stark.","e":"Take an umbrella, it's raining cats and dogs!","i":"redewendung-04.webp"},{"d":"Hals- und Beinbruch!","o":["Break your neck!","Cross your legs!","Break a leg!"],"a":2,"l":"Neck and leg break!","m":"Viel Glück! (besonders vor einem Auftritt)","e":"You have your solo tonight? Break a leg!","i":"redewendung-05.webp"},{"d":"Das ist ein Kinderspiel.","o":["It's a piece of cake.","It's a children's game.","It's a piece of bread."],"a":0,"l":"That is a children's game.","m":"Etwas ist sehr leicht.","e":"The vocabulary test was a piece of cake.","i":"redewendung-06.webp"},{"d":"Ich habe die Nase voll.","o":["I have the nose full.","I'm fed up.","I'm full up."],"a":1,"l":"I have the nose full.","m":"Ich habe genug davon, es nervt mich.","e":"I'm fed up with this rain.","i":"redewendung-07.webp"},{"d":"Das ist nicht mein Ding.","o":["It's not my cup of tea.","It's not my cup of coffee.","It's not my plate of soup."],"a":0,"l":"That is not my thing.","m":"Das gefällt mir nicht besonders, das ist nicht mein Geschmack.","e":"Horror films are not my cup of tea.","i":"redewendung-08.webp"},{"d":"Ich drücke dir die Daumen.","o":["I'll keep my fingers crossed for you.","I'll press my thumbs for you.","I'll hold my toes for you."],"a":0,"l":"I press you the thumbs.","m":"Jemandem Glück wünschen.","e":"Good luck with the test, I'll keep my fingers crossed!","i":"redewendung-09.webp"},{"d":"Um den heißen Brei herumreden.","o":["Don't talk around the hot porridge.","Don't beat around the bush.","Don't walk around the tree."],"a":1,"l":"To talk around the hot porridge.","m":"Nicht zum Punkt kommen, lange um das Thema herumreden.","e":"Stop beating around the bush and tell me what happened!","i":"redewendung-10.webp"},{"d":"Er hat Tomaten auf den Augen.","o":["He has tomatoes on his eyes.","He is as blind as a bat.","He is as blind as a fish."],"a":1,"l":"He has tomatoes on his eyes.","m":"Etwas Offensichtliches nicht sehen.","e":"You didn't see the big sign? You're as blind as a bat!","i":"redewendung-11.webp"},{"d":"Das ist Schnee von gestern.","o":["That's snow from yesterday.","That's rain under the roof.","That's water under the bridge."],"a":2,"l":"That is snow from yesterday.","m":"Das ist vorbei und nicht mehr wichtig.","e":"We argued last year, but that's water under the bridge.","i":"redewendung-12.webp"},{"d":"Jemanden auf den Arm nehmen.","o":["You're taking me on the arm.","You're pulling my ear.","You're pulling my leg."],"a":2,"l":"To take someone on the arm.","m":"Jemanden zum Spaß veralbern, ihm etwas Unwahres erzählen.","e":"I won the lottery! – Are you serious or are you pulling my leg?","i":"redewendung-13.webp"},{"d":"Zwei Fliegen mit einer Klappe schlagen.","o":["Hit two flies with one flap.","Kill two birds with one stone.","Catch two fish with one net."],"a":1,"l":"To hit two flies with one flap.","m":"Mit einer Handlung zwei Dinge auf einmal erledigen.","e":"I'll buy a present on my way to school. That's two birds with one stone.","i":"redewendung-14.webp"},{"d":"Er hat Schwein gehabt.","o":["He's a lucky dog.","He had a pig.","He's a lucky pig."],"a":0,"l":"He had pig.","m":"Er hat viel Glück gehabt.","e":"You found twenty euros? You lucky dog!","i":"redewendung-15.webp"},{"d":"Die beiden sind wie Tag und Nacht.","o":["They're like sun and moon.","They're like chalk and cheese.","They're like salt and pepper."],"a":1,"l":"They are like day and night.","m":"Zwei Menschen oder Dinge sind völlig verschieden.","e":"My brother and I are like chalk and cheese.","i":"redewendung-16.webp"},{"d":"Ins Gras beißen.","o":["He bit the grass.","He kicked the bucket.","He kicked the box."],"a":1,"l":"To bite into the grass.","m":"Sterben (salopp, umgangssprachlich).","e":"The old goldfish finally kicked the bucket.","i":"redewendung-17.webp"},{"d":"Auf dem Holzweg sein.","o":["You're barking up the wrong tree.","You're on the wooden way.","You're climbing the wrong tree."],"a":0,"l":"To be on the wood way.","m":"Sich irren, auf der falschen Spur sein.","e":"If you think he did it, you're barking up the wrong tree.","i":"redewendung-18.webp"},{"d":"Alles auf eine Karte setzen.","o":["Don't put everything on one card.","Don't put all your apples in one bag.","Don't put all your eggs in one basket."],"a":2,"l":"Put everything on one card.","m":"Nicht alles riskieren, sondern das Risiko verteilen.","e":"Apply to several schools. Don't put all your eggs in one basket.","i":"redewendung-19.webp"},{"d":"Alle Jubeljahre.","o":["Every jubilee year.","Once in a blue moon.","Once in a green sun."],"a":1,"l":"Every jubilee year.","m":"Sehr selten.","e":"We only eat out once in a blue moon.","i":"redewendung-20.webp"},{"d":"Das Leben ist kein Ponyhof.","o":["Life is not a pony farm.","Life is not a bed of roses.","Life is not a field of flowers."],"a":1,"l":"Life is no pony farm.","m":"Das Leben ist nicht immer leicht oder angenehm.","e":"Being a student is fun, but life isn't always a bed of roses.","i":"redewendung-21.webp"},{"d":"Ein Auge zudrücken.","o":["Turn a blind eye.","Press one eye shut.","Turn a deaf ear."],"a":0,"l":"To press one eye shut.","m":"Etwas absichtlich nicht beachten, nachsichtig sein.","e":"The teacher turned a blind eye when we came in one minute late.","i":"redewendung-22.webp"},{"d":"Wer wagt, gewinnt.","o":["Who dares, wins.","Nothing tried, nothing lost.","Nothing ventured, nothing gained."],"a":2,"l":"Who dares, wins.","m":"Ohne Risiko erreicht man nichts.","e":"Why not ask her? Nothing ventured, nothing gained!","i":"redewendung-23.webp"},{"d":"Aller guten Dinge sind drei.","o":["All good things are three.","Fourth time happy!","Third time lucky!"],"a":2,"l":"All good things are three.","m":"Beim dritten Versuch klappt es oft.","e":"I failed twice, but third time lucky – I passed!","i":"redewendung-24.webp"},{"d":"Morgenstund hat Gold im Mund.","o":["The early bird catches the worm.","The morning hour has gold in its mouth.","The early worm catches the bird."],"a":0,"l":"Morning hour has gold in the mouth.","m":"Wer früh aufsteht, hat Erfolg.","e":"I get up at six. The early bird catches the worm!","i":"redewendung-25.webp"},{"d":"Ein Unglück kommt selten allein.","o":["A misfortune never comes alone.","It never rains but it pours.","It never snows but it hails."],"a":1,"l":"A misfortune seldom comes alone.","m":"Wenn etwas Schlimmes passiert, folgt oft noch mehr.","e":"I missed the bus, lost my keys and got soaked. It never rains but it pours!","i":"redewendung-26.webp"},{"d":"Hunde, die bellen, beißen nicht.","o":["Loud dogs bite softly.","His bite is worse than his bark.","His bark is worse than his bite."],"a":2,"l":"Dogs that bark do not bite.","m":"Jemand tut nur streng, ist aber eigentlich harmlos.","e":"Our teacher shouts a lot, but his bark is worse than his bite.","i":"redewendung-27.webp"},{"d":"Viele Köche verderben den Brei.","o":["Many cooks spoil the porridge.","Too many cooks spoil the broth.","Too many cooks burn the soup."],"a":1,"l":"Many cooks spoil the porridge.","m":"Wenn zu viele Leute mitreden, wird es schlecht.","e":"There were six of us in one group. Too many cooks spoil the broth!","i":"redewendung-28.webp"},{"d":"Eine Hand wäscht die andere.","o":["You scratch my back and I'll scratch yours.","One hand washes the other.","You wash my hand and I'll wash yours."],"a":0,"l":"One hand washes the other.","m":"Wer mir hilft, dem helfe ich auch.","e":"You helped me with maths, so I'll help you with English. You scratch my back and I'll scratch yours!","i":"redewendung-29.webp"},{"d":"Man soll den Tag nicht vor dem Abend loben.","o":["Don't praise the day before the evening.","Don't count your eggs before they're cooked.","Don't count your chickens before they hatch."],"a":2,"l":"Do not praise the day before the evening.","m":"Freu dich nicht zu früh.","e":"We haven't won yet. Don't count your chickens before they hatch!","i":"redewendung-30.webp"},{"d":"Aus einer Mücke einen Elefanten machen.","o":["Make a mountain out of a molehill.","Make an elephant out of a mosquito.","Make a hill out of a mouse."],"a":0,"l":"To make an elephant out of a mosquito.","m":"Etwas Kleines unnötig groß machen.","e":"It's just a small scratch. Don't make a mountain out of a molehill!","i":"redewendung-31.webp"},{"d":"Auf Wolke sieben schweben.","o":["I'm on cloud seven.","I'm on cloud nine.","I'm on star nine."],"a":1,"l":"To float on cloud seven.","m":"Überglücklich sein.","e":"She got the part in the play and is on cloud nine.","i":"redewendung-32.webp"},{"d":"Mir steht das Wasser bis zum Hals.","o":["The water is up to my neck.","I'm rained on.","I'm snowed under."],"a":2,"l":"The water stands up to my neck.","m":"Sehr viel Arbeit haben.","e":"I can't come. I'm snowed under with homework.","i":"redewendung-33.webp"},{"d":"Vom Regen in die Traufe kommen.","o":["Out of the frying pan into the fire.","From the rain into the gutter.","Out of the pot into the oven."],"a":0,"l":"To come from the rain into the eaves.","m":"Von einer schlechten Lage in eine noch schlimmere geraten.","e":"He skipped the test but got double homework. Out of the frying pan into the fire!","i":"redewendung-34.webp"},{"d":"Schlafen wie ein Murmeltier.","o":["Sleep like a marmot.","Sleep like a book.","Sleep like a log."],"a":2,"l":"To sleep like a marmot.","m":"Tief und fest schlafen.","e":"After the school trip I slept like a log.","i":"redewendung-35.webp"},{"d":"Etwas ins Rollen bringen.","o":["Bring it into rolling.","Get the wheel running.","Get the ball rolling."],"a":2,"l":"To bring something into rolling.","m":"Etwas in Gang bringen, anfangen.","e":"Let's get the ball rolling. Who wants to start?","i":"redewendung-36.webp"},{"d":"Jemandem Honig um den Bart schmieren.","o":["Smear honey around his beard.","Butter someone up.","Sugar someone down."],"a":1,"l":"To smear honey around someone's beard.","m":"Jemandem schmeicheln, um etwas zu bekommen.","e":"He's buttering up the teacher to get a better grade.","i":"redewendung-37.webp"},{"d":"Ein Tropfen auf den heißen Stein.","o":["A drop on the hot stone.","A drop in the cup.","A drop in the ocean."],"a":2,"l":"A drop on the hot stone.","m":"Viel zu wenig, um wirklich etwas zu ändern.","e":"Ten euros for the trip is just a drop in the ocean.","i":"redewendung-38.webp"},{"d":"Mir fällt ein Stein vom Herzen.","o":["That's a weight off my mind.","A stone fell from my heart.","That's a weight off my foot."],"a":0,"l":"A stone falls from my heart.","m":"Große Erleichterung nach einer Sorge.","e":"I passed the test. What a weight off my mind!","i":"redewendung-39.webp"},{"d":"Sich auf die Socken machen.","o":["Let's make ourselves on the socks.","Let's hit the shoes.","Let's hit the road."],"a":2,"l":"To make oneself onto the socks.","m":"Aufbrechen, losgehen.","e":"It's late. Let's hit the road!","i":"redewendung-40.webp"},{"d":"In den sauren Apfel beißen.","o":["Bite into the sour apple.","Bite the bread.","Bite the bullet."],"a":2,"l":"To bite into the sour apple.","m":"Eine unangenehme Sache tapfer hinter sich bringen.","e":"I hate speaking in front of the class, but I'll have to bite the bullet.","i":"redewendung-41.webp"},{"d":"Hinter schwedischen Gardinen sitzen.","o":["He's behind bars.","He's behind Swedish curtains.","He's behind fences."],"a":0,"l":"To sit behind Swedish curtains.","m":"Im Gefängnis sein.","e":"The thief is now behind bars.","i":"redewendung-42.webp"},{"d":"Ins Fettnäpfchen treten.","o":["Step into the fat bowl.","Put your hand in it.","Put your foot in it."],"a":2,"l":"To step into the fat bowl.","m":"Etwas Peinliches oder Unpassendes sagen oder tun.","e":"I asked about her brother. Oops, I put my foot in it.","i":"redewendung-43.webp"},{"d":"Auf den Putz hauen.","o":["Hit the plaster.","Paint the town red.","Paint the house red."],"a":1,"l":"To hit the plaster.","m":"Ausgelassen feiern.","e":"After the exams we're going to paint the town red!","i":"redewendung-44.webp"},{"d":"Bis über beide Ohren verliebt sein.","o":["In love over both ears.","Head over heels in love.","Feet over head in love."],"a":1,"l":"To be in love up over both ears.","m":"Sehr verliebt sein.","e":"Jonas is head over heels in love with Lara.","i":"redewendung-45.webp"},{"d":"Ein Elefant im Porzellanladen.","o":["An elephant in a china shop.","A horse in a china shop.","A bull in a china shop."],"a":2,"l":"An elephant in the china shop.","m":"Ein ungeschickter Mensch, der alles kaputt macht.","e":"Don't take Max to the museum. He's a bull in a china shop!","i":"redewendung-46.webp"},{"d":"Das fünfte Rad am Wagen sein.","o":["I feel like the fifth wheel.","I feel like a third wheel.","I feel like a spare tyre."],"a":1,"l":"To be the fifth wheel on the wagon.","m":"Überflüssig sein, wenn zwei andere zusammen sind.","e":"My friends went on a date and I felt like a third wheel.","i":"redewendung-47.webp"},{"d":"Die Flinte ins Korn werfen.","o":["Throw in the towel.","Throw the rifle into the grain.","Throw in the shirt."],"a":0,"l":"To throw the rifle into the grain.","m":"Aufgeben.","e":"Don't throw in the towel. Try once more!","i":"redewendung-48.webp"},{"d":"Sich fühlen wie ein Fisch im Wasser.","o":["Like a fish in the water.","Like a cat to water.","Like a duck to water."],"a":2,"l":"To feel like a fish in the water.","m":"Sich in einer neuen Situation sofort wohlfühlen.","e":"She started at the new school and took to it like a duck to water.","i":"redewendung-49.webp"},{"d":"Das ist mir zu hoch.","o":["It's over my head.","It's too high for me.","It's under my head."],"a":0,"l":"That is too high for me.","m":"Ich verstehe das nicht, es ist zu schwierig.","e":"Quantum physics is over my head.","i":"redewendung-50.webp"}];
+  var $=function(id){return document.getElementById(id);};
+  if(!$("idq-start")) return;
+  var pool=[],i=0,score=0,locked=false;
+  function shuffle(a){a=a.slice();for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=a[k];a[k]=a[j];a[j]=t;}return a;}
+  Array.prototype.forEach.call(document.querySelectorAll("#idq-start .idq-btn"),function(b){
+    b.addEventListener("click",function(){
+      pool=shuffle(Q).slice(0,+b.getAttribute("data-n"));i=0;score=0;
+      $("idq-start").hidden=true;$("idq-end").hidden=true;$("idq-game").hidden=false;show();
+    });
+  });
+  function show(){
+    var q=pool[i];locked=false;
+    $("idq-de").textContent=q.d;
+    $("idq-cnt").textContent="Question "+(i+1)+" of "+pool.length;
+    $("idq-sc").textContent="Correct: "+score;
+    $("idq-pb").style.width=(i/pool.length*100)+"%";
+    $("idq-rv").classList.remove("on");
+    var o=$("idq-opts");o.innerHTML="";
+    q.o.forEach(function(t,k){
+      var b=document.createElement("button");b.type="button";b.className="idq-opt";
+      var l=document.createElement("b");l.textContent="abc".charAt(k);
+      var s=document.createElement("span");s.textContent=t;
+      b.appendChild(l);b.appendChild(s);
+      b.addEventListener("click",function(){pick(k,b);});
+      o.appendChild(b);
+    });
+  }
+  function pick(k,btn){
+    if(locked)return;locked=true;
+    var q=pool[i];
+    Array.prototype.forEach.call(document.querySelectorAll("#idq-opts .idq-opt"),function(b,x){
+      b.disabled=true;if(x===q.a)b.classList.add("ok");
+    });
+    var ok=(k===q.a);if(ok)score++;else btn.classList.add("no");
+    var m=$("idq-msg");m.textContent=ok?"Correct!":"Not quite. The right idiom is: "+q.o[q.a];m.className="idq-msg "+(ok?"ok":"no");
+    $("idq-img").src="images/idioms/"+q.i;
+    $("idq-lit").textContent=q.l;$("idq-mean").textContent=q.m;$("idq-ex").textContent=q.e;
+    $("idq-sc").textContent="Correct: "+score;
+    $("idq-next").textContent=(i+1<pool.length)?"Next":"See result";
+    $("idq-rv").classList.add("on");
+    try{$("idq-rv").scrollIntoView({behavior:"smooth",block:"nearest"});}catch(e){}
+  }
+  $("idq-next").addEventListener("click",function(){i++;if(i<pool.length)show();else finish();});
+  function finish(){
+    $("idq-game").hidden=true;$("idq-end").hidden=false;
+    $("idq-res").textContent=score+" / "+pool.length;
+    var p=score/pool.length;
+    $("idq-fb").textContent=p>=.9?"Wow, you are an idiom expert!":p>=.6?"Well done! Try again to get even more.":"Good start! You will get better with every round.";
+  }
+  $("idq-again").addEventListener("click",function(){$("idq-end").hidden=true;$("idq-start").hidden=false;});
+  function reset(){$("idq-game").hidden=true;$("idq-end").hidden=true;$("idq-start").hidden=false;}
+  Array.prototype.forEach.call(document.querySelectorAll('[data-goto="idioms"]'),function(el){el.addEventListener("click",reset);});
+})();
 </script>
 </body></html>
 
